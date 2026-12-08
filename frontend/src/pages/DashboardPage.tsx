@@ -8,6 +8,7 @@ import { MetricCard } from "@/components/dashboard/MetricCard"
 import { MonthComparisonCard } from "@/components/dashboard/MonthComparisonCard"
 import { ProductsTable } from "@/components/dashboard/ProductsTable"
 import { InsightsCard } from "@/components/dashboard/InsightsCard"
+import { LedgerInvestigatorCard } from "@/components/dashboard/LedgerInvestigatorCard"
 import { AnimatedNumber } from "@/components/AnimatedNumber"
 import { nairaFmt } from "@/components/dashboard/format"
 import { useAppShell } from "@/components/layout/appShell"
@@ -131,6 +132,8 @@ export default function DashboardPage() {
     return all.map((v) => Math.round((v / max) * 100) / 100)
   }, [recentDays, totalRevenue])
 
+  const isOwner = user?.role === "owner"
+
   if (loading) {
     return (
       <div className="flex min-h-[50svh] items-center justify-center">
@@ -204,6 +207,8 @@ export default function DashboardPage() {
           <MonthComparisonCard data={monthlyComparison} />
         </div>
       )}
+
+      {isOwner && <LedgerInvestigatorCard />}
 
       {!isStaff && rows.length === 0 && (
         <div className="mb-6 rounded-xl border border-primary/20 bg-primary/5 p-6 sm:flex sm:items-center sm:justify-between">

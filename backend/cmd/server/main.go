@@ -12,17 +12,18 @@ import (
 	"strings"
 	"time"
 
+	"github.com/getsentry/sentry-go"
 	"github.com/go-chi/chi/v5"
 	chimw "github.com/go-chi/chi/v5/middleware"
 	"github.com/go-chi/cors"
 	"github.com/joho/godotenv"
-	"github.com/getsentry/sentry-go"
 
 	"github.com/emanncode/ifesquare/backend/internal/analytics"
 	"github.com/emanncode/ifesquare/backend/internal/audit_log"
 	"github.com/emanncode/ifesquare/backend/internal/auth"
 	"github.com/emanncode/ifesquare/backend/internal/db"
 	"github.com/emanncode/ifesquare/backend/internal/history"
+	"github.com/emanncode/ifesquare/backend/internal/investigator"
 	"github.com/emanncode/ifesquare/backend/internal/ledger"
 	"github.com/emanncode/ifesquare/backend/internal/products"
 	"github.com/emanncode/ifesquare/backend/internal/users"
@@ -217,6 +218,7 @@ func main() {
 		})
 
 		r.With(auth.RequireRole("owner")).Get("/api/analytics/monthly-comparison", analytics.MonthlyComparisonHandler)
+		registerInvestigatorRoute(r)
 
 		r.Route("/api/users", func(r chi.Router) {
 			r.Use(auth.RequireRole("owner"))
@@ -267,4 +269,8 @@ func main() {
 	if err := http.ListenAndServe(":"+port, r); err != nil {
 		log.Fatalf("server error: %v", err)
 	}
+}
+
+func registerInvestigatorRoute(r chi.Router) {
+	r.With(auth.RequireRole("owner")).Post("/api/investigator/analyze", investigator.AnalyzeHandler)
 }
