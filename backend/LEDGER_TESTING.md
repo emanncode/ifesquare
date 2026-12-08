@@ -60,6 +60,13 @@ curl --silent --show-error --fail-with-body \
   --data-binary "$(python3 -c 'import json,os; print(json.dumps({"email":"investigator-staff-a@example.invalid","password":os.environ["STAGE_PASSWORD"]}))')" \
   -o "$STAGE_ROOT/investigator-staff-a-create.json" \
   "http://localhost:$STAGE_PORT/api/users"
+# Sign the staff account in so its own cookie jar exists for the RBAC check.
+curl --silent --show-error --fail-with-body \
+  --cookie-jar "$STAGE_ROOT/investigator-staff-a.cookies" \
+  -H 'Content-Type: application/json' \
+  --data-binary "$(python3 -c 'import json,os; print(json.dumps({"email":"investigator-staff-a@example.invalid","password":os.environ["STAGE_PASSWORD"]}))')" \
+  -o "$STAGE_ROOT/investigator-staff-a-login.json" \
+  "http://localhost:$STAGE_PORT/api/auth/login"
 unset STAGE_PASSWORD
 ```
 
@@ -73,9 +80,9 @@ From the repository root, use the database created by the server above:
 python3 scripts/seed-investigator-staging.py --database "$STAGE_ROOT/staging.sqlite"
 ```
 
-The seed creates 400 explicitly closed synthetic dates for owner A, 550 load-test products per date, nine scenario products, and a separate owner B with eight dates and one product. It uses only synthetic products and ledger rows; the 550-product load drives the real 200,000-observation cap. No prices are returned by the investigator endpoint. Scenario product names are prefixed `STAGE` for identification.
+The seed creates 400 explicitly closed synthetic dates for owner A, 550 load-test products per date, ten scenario products, and a separate owner B with eight dates and one product. It uses only synthetic products and ledger rows; the 550-product load drives the real 200,000-observation cap. No prices are returned by the investigator endpoint. Scenario product names are prefixed `STAGE` for identification.
 
-Scenarios include stable movement; a final reduction above seven valid prior observations; a receipt outlier after seven valid prior observations; consecutive-day opening mismatch; a missing product-day record; insufficient history; negative opening; negative receipts; and a missing closing quantity. Owner B has separate rows so response isolation can be checked. The fixture's history exceeds both the 365-day context limit and 200,000-observation limit; the response must explicitly disclose truncation and included ranges.
+Scenarios include stable movement; a final reduction above seven valid prior observations; a receipt outlier after seven valid prior observations; consecutive-day opening mismatch; a missing product-day record; insufficient history; negative opening; negative receipts; a missing closing quantity; and an archived product with a missing product day so its continuity finding carries the archive limitation. Owner B has separate rows, including its own anomalous final reduction, so response isolation can be checked positively. The fixture's history exceeds both the 365-day context limit and 200,000-observation limit; the response must explicitly disclose truncation and included ranges.
 
 ### 4. Exercise the mounted API without provider access
 
@@ -101,7 +108,7 @@ print(json.dumps({
 PY
 ```
 
-Expected: owner A receives only owner A products and dates; analysis window reports truncation with available versus included dates/observations; findings include the high reduction, unusual receipts, opening mismatch, gap-unavailable continuity, insufficient history, invalid negative quantities, and missing closing. The provider fields must be `false`, `false`, and `not_configured`. Reduction is inferred arithmetic, not verified sales. The exact finding count can vary if the algorithm is intentionally updated, so verify types, named synthetic products, dates, raw figures, and limitations rather than snapshotting a large response.
+Expected: owner A receives only owner A products and dates; analysis window reports truncation with available versus included dates/observations; findings include the high reduction, unusual receipts, opening mismatch, gap-unavailable continuity, insufficient history, invalid negative quantities, missing closing, and the archived-product continuity limitation. The provider fields must be `false`, `false`, and `not_configured`. Reduction is inferred arithmetic, not verified sales. The exact finding count can vary if the algorithm is intentionally updated, so verify types, named synthetic products, dates, raw figures, and limitations rather than snapshotting a large response.
 
 Check owner B, staff, and anonymous access using the same mounted route:
 
@@ -119,18 +126,36 @@ curl --silent --show-error -o "$STAGE_ROOT/anonymous-response.json" \
   -X POST "http://localhost:$STAGE_PORT/api/investigator/analyze"
 ```
 
-Expected: staff returns 403 even though authentication middleware resolves the staff scope to owner A; anonymous returns 401. Owner B's findings must contain no owner A product IDs/names. Its own eight stable records should not produce owner A's scenarios. Do not use the frontend's `/api/users` response as proof of investigator access control; these calls target the actual mounted endpoint.
+Expected: staff returns 403 even though authentication middleware resolves the staff scope to owner A; anonymous returns 401. Owner B's findings must contain no owner A product IDs/names, and its own response should contain only `OWNER-B-ONLY Synthetic Item` with an unusual-reduction finding. Do not use the frontend's `/api/users` response as proof of investigator access control; these calls target the actual mounted endpoint.
 
 The server limiter allows five requests per owner per rolling minute and returns HTTP 429 plus `Retry-After: 60` on the sixth. The response and cookie files stay in the temporary directory; do not include cookies or JWTs in reports.
 
 ### 5. Optional local dashboard check (provider remains disabled)
 
-The investigator card is mounted in the owner dashboard and calls the read-only endpoint directly, without the offline mutation queue. Start Vite with a separate empty env directory so repository `.env*` files are not loaded. Run from the frontend directory in another terminal:
+The investigator card is mounted in the owner dashboard and calls the read-only endpoint directly, without the offline mutation queue. Start Vite with a generated staging config that uses the project config, loads no repository `.env*` files, and proxies `/api` to the staging server so cookie auth stays same-origin. Run from the repository root in another terminal:
 
 ```bash
-cd frontend
 STAGE_PORT=18080
-VITE_API_URL="http://localhost:$STAGE_PORT" npm run dev -- --host localhost --envDir "$STAGE_ROOT/empty-env" --port 5173
+cd "$(git rev-parse --show-toplevel)"
+cat > "$STAGE_ROOT/vite.stage.config.mjs" <<EOF
+import base from "$PWD/frontend/vite.config.ts"
+export default {
+  ...base,
+  envDir: "$STAGE_ROOT/empty-env",
+  server: {
+    ...(base.server || {}),
+    host: "localhost",
+    port: 5173,
+    strictPort: true,
+    proxy: {
+      ...((base.server && base.server.proxy) || {}),
+      "/api": { target: "http://localhost:$STAGE_PORT", changeOrigin: true },
+    },
+  },
+}
+EOF
+cd frontend
+VITE_API_URL= npx vite --config "$STAGE_ROOT/vite.stage.config.mjs"
 ```
 
 Open `http://localhost:5173`, sign in with one synthetic owner account, and use **Analyse closed days**. Confirm loading, deterministic findings, evidence and truncation. Sign out and sign in as the synthetic staff member; the card must not appear. To check the empty state, use a separate fresh staging directory/database with only a synthetic owner and no ledger days; do not delete/reinitialize the seeded fixture. For the error state, stop the local server and retry the card. Restore the server and verify the result state. No external provider call is made in this procedure.

@@ -163,6 +163,7 @@ def seed(connection: sqlite3.Connection, owner_a_id: int, owner_b_id: int, dates
             "Negative Opening",
             "Negative Receipts",
             "Missing Closing",
+            "Archived Product",
         )
     }
     owner_b_product = create_product(connection, owner_b_id, "OWNER-B-ONLY Synthetic Item")
@@ -181,6 +182,11 @@ def seed(connection: sqlite3.Connection, owner_a_id: int, owner_b_id: int, dates
     insert_regular_series(connection, owner_a_id, product_ids["Unusual Receipts"], recent_dates, receipts=10)
     insert_regular_series(connection, owner_a_id, product_ids["Opening Mismatch"], recent_dates, mismatch_last_opening=True)
     insert_regular_series(connection, owner_a_id, product_ids["Missing Product Day"], recent_dates, missing_index=4)
+    insert_regular_series(connection, owner_a_id, product_ids["Archived Product"], recent_dates, missing_index=5)
+    connection.execute(
+        "UPDATE products SET archived_at = '2026-02-05 12:00:00' WHERE id = ?",
+        (product_ids["Archived Product"],),
+    )
     insert_regular_series(connection, owner_a_id, product_ids["Insufficient History"], recent_dates[-3:])
 
     last_date = recent_dates[-1]
@@ -188,7 +194,7 @@ def seed(connection: sqlite3.Connection, owner_a_id: int, owner_b_id: int, dates
     insert_entry(connection, owner_a_id, product_ids["Negative Receipts"], last_date, 10, -2, 8)
     insert_entry(connection, owner_a_id, product_ids["Missing Closing"], last_date, 10, 0, None)
 
-    insert_regular_series(connection, owner_b_id, owner_b_product, recent_dates)
+    insert_regular_series(connection, owner_b_id, owner_b_product, recent_dates, final_reduction=40)
     owner_a_entries = connection.execute(
         "SELECT COUNT(*) FROM entries WHERE user_id = ?", (owner_a_id,)
     ).fetchone()[0]
@@ -224,7 +230,7 @@ def main() -> int:
     print("Synthetic investigator fixture seeded.")
     print(f"Owner A: {closed_day_count} closed days; {owner_a_entries} synthetic ledger rows.")
     print(f"Owner B: 8 closed days; {owner_b_entries} synthetic ledger rows.")
-    print(f"Owner A load: {LOAD_PRODUCTS} products across {SYNTHETIC_DAYS} days, plus 9 scenario products.")
+    print(f"Owner A load: {LOAD_PRODUCTS} products across {SYNTHETIC_DAYS} days, plus 10 scenario products.")
     print("No existing data was replaced. Provider configuration and credentials were not accessed.")
     return 0
 
