@@ -1,7 +1,12 @@
 # Agent Rules — Ifesquare
 
+## Shared lifecycle and IfeSquare-specific rules
+
+Follow the global [Canonical Cross-Project Workflow — Idea to Operations](https://app.notion.com/p/427062dc049a81f48313e05898321304) and shared lifecycle skill for general process. This file preserves IfeSquare's code-first implementation constraints, operational procedures, and code-coupled technical-log exception. Read current product requirements and decisions from the project's Notion section.
+
 ## Development Workflow: Code-First
 Implement directly in application code (`backend/` and `frontend/`) using existing design tokens, components, and patterns. (Pencil design-first gate is retired).
+This IfeSquare-specific direction applies at the implementation stage and means no Pencil design gate. It does not bypass global intake, product requirements, risk-based evidence, or verification when those stages matter for the task.
 
 ## Local Technical File Logging
 For **every file modified or created during a task**, agents document locally:
