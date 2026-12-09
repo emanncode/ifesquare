@@ -71,9 +71,10 @@ When the Owner closes a business day:
 
 ## Development & Implementation Rules
 
-1. **Code-First Development**:
-   - Pencil design-first workflow is retired. Implement directly in application code (`backend/` and `frontend/`).
-   - Reuse existing design tokens, Tailwind v4 classes, and shadcn/ui components in `frontend/src/components/ui/`.
+1. **Design-Gated Implementation**:
+   - User-facing work needs an approved experience design before implementation, per the global lifecycle. The current UI is overruled by the 2026-12-09 reset and is behaviour evidence only.
+   - Pencil is optional; the design approval requirement is not. Backend-only work may proceed on its approved technical scope.
+   - Reuse approved design tokens, Tailwind v4 classes, and shadcn/ui components in `frontend/src/components/ui/`.
    - Never invent arbitrary raw styles or duplicate primitive components.
 
 2. **Mandatory Granular Technical File Logging**:

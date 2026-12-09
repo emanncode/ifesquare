@@ -2,11 +2,17 @@
 
 ## Shared lifecycle and IfeSquare-specific rules
 
-Follow the global [Canonical Cross-Project Workflow — Idea to Operations](https://app.notion.com/p/427062dc049a81f48313e05898321304) and shared lifecycle skill for general process. This file preserves IfeSquare's code-first implementation constraints, operational procedures, and code-coupled technical-log exception. Read current product requirements and decisions from the project's Notion section.
+Follow the global [Canonical Cross-Project Workflow — Idea to Operations](https://app.notion.com/p/427062dc049a81f48313e05898321304) and shared lifecycle skill for general process. This file preserves IfeSquare's implementation constraints, operational procedures, and code-coupled technical-log exception. Read current product requirements and decisions from the project's Notion section.
 
-## Development Workflow: Code-First
-Implement directly in application code (`backend/` and `frontend/`) using existing design tokens, components, and patterns. (Pencil design-first gate is retired).
-This IfeSquare-specific direction applies at the implementation stage and means no Pencil design gate. It does not bypass global intake, product requirements, risk-based evidence, or verification when those stages matter for the task.
+## Development Workflow: Design-Gated Implementation
+User-facing work follows the global lifecycle stages, including an approved experience design before implementation. The current UI is **not** an approved design basis: it was built code-first and is treated as behaviour evidence only.
+
+- Do not treat existing screens, components, or mobile layouts as an approved visual direction. The 2026-12-09 reset overrules the current UI.
+- Before implementing a user-facing change, start from the approved product requirement, workflow, and design for that scope. If those do not exist, complete the relevant lifecycle stage first rather than coding ahead of them.
+- Pencil is an optional authoring tool, not a required gate. The design approval requirement is not optional.
+- Backend work that does not change user-facing experience may proceed on its approved technical scope, but it does not approve any UI.
+
+This does not bypass global intake, product requirements, risk-based evidence, or verification when those stages matter for the task.
 
 ## Local Technical File Logging
 For **every file modified or created during a task**, agents document locally:
