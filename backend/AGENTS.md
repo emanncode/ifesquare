@@ -13,10 +13,7 @@ All backend code lives in `backend/` and follows standard Go idioms and project 
 - **RBAC Enforcement**: Verify JWT user role on all endpoints. Staff cannot access prices, revenues, catalog alterations, or user administration.
 
 ### Mandatory Technical Changelog
-Document every backend file modified or created (packages used, queries, endpoints, invariants) in `docs/tech-logs/YYYY-MM-DD.md` and sync via:
-```bash
-node ../scripts/log_tech_linear.js ../docs/tech-logs/YYYY-MM-DD.md
-```
+Document every backend file modified or created (packages used, queries, endpoints, invariants) in `docs/tech-logs/YYYY-MM-DD.md` following the root `AGENTS.md` and the `ifesquare-tech-logging` skill. Keep the log local; do not sync it to Linear or Notion. The `scripts/log_tech_linear.js` integration is legacy and must not be run for new work.
 
 ### Verification
 ```bash

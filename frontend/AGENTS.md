@@ -12,10 +12,7 @@ All frontend code lives in `frontend/` and follows strict TypeScript and offline
 - **RBAC Security**: Enforce role-based routing (`App.tsx`). Staff must never have access to price columns, revenue totals, products catalog, or settings pages.
 
 ### Mandatory Technical Changelog
-Document every frontend file modified or created (components, styling tokens, hooks, offline handling) in `docs/tech-logs/YYYY-MM-DD.md` and sync via:
-```bash
-node ../scripts/log_tech_linear.js ../docs/tech-logs/YYYY-MM-DD.md
-```
+Document every frontend file modified or created (components, styling tokens, hooks, offline handling) in `docs/tech-logs/YYYY-MM-DD.md` following the root `AGENTS.md` and the `ifesquare-tech-logging` skill. Keep the log local; do not sync it to Linear or Notion. The `scripts/log_tech_linear.js` integration is legacy and must not be run for new work.
 
 ### Verification
 ```bash
