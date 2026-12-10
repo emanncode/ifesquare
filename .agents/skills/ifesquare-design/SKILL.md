@@ -23,7 +23,8 @@ Before any visual decision, read the canonical page's **Design reference standar
 - Never cite an unopened source; record product, platform, screen, URL, and access date.
 - Foundations before components; components before screens. Assembly adds no new decisions.
 - Records live in the project's Notion Design Record.
-- Mobile OS chrome comes from the shared kit; Android specimens must be added to the shared kit before Android chrome is settled.
+- Mobile OS chrome comes from the shared kit. The current target is the iPhone 18 Pro Max light frame at 440×956 (62/34 insets); Android is deferred and no Android chrome is drawn.
+- Plain `.pen` files do not share live components. `components.pen` → `screens.pen` needs a verified `.lib.pen` library or a recorded copy/sync step.
 
 The tokens and component notes in this file are implementation facts, not design approval.
 

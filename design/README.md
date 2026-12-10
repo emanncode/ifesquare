@@ -33,8 +33,12 @@ Records live in the project's Notion **Design Record**, not in chat and not in t
 ## Current constraints
 
 - **Identity:** a fresh visual direction, but derived from references, not invented. The name and logo are retained.
-- **Platforms:** iOS and Android are both in scope. The shared OS kit at `/home/emanncode/Documents/projects/allforproj/os-ui-kit.pen` is documented by the shared design skill as covering iPhone/iOS only; Android specimens must be added to the shared kit before Android OS chrome is settled.
-- **Access:** the shared kit is not currently open in pen.dev, so its specimens cannot be inspected from this environment. That is a stated access limit, not a reason to invent chrome.
+- **Design target:** 440 pt, using the shared kit's iPhone 18 Pro Max light frame (440×956; 62 pt top and 34 pt bottom insets). Verify 390 px in the browser rather than shrinking the 440 chrome.
+- **Platforms:** iOS first. Android is deferred for the pilot; no Android chrome is drawn until the shared kit has labelled Android specimens.
+- **Files:** `ifesquare-reference.pen`, `ifesquare-wireframe.pen`, `ifesquare-components.pen`, `ifesquare-screens.pen`. Plain `.pen` files do not share live component instances; the components file → screens file needs a verified `.lib.pen` library or a recorded copy/sync step.
+- **Addressing rule:** an unopened file can resolve to a different open document, and reads can return another project's content. Open the intended file in pen.dev and confirm its identity by a unique id before writing.
+- **Wireframes:** light mode only.
+- **Access:** the shared kit is open; record its version or access date beside copied specimens. Do not fork the kit into a project file.
 - **Approval:** the owner accepts the screen contract, wireframe structure, each foundation family, the leading set, each component, and the final screens before promotion.
 
 New screens belong here only after approval, with the approval recorded in Notion and linked from the relevant Linear issue.
