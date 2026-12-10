@@ -13,6 +13,20 @@ The UI is optimized for daily shop operations: fast entry on mobile devices (sma
 
 > **Status: current code, not approved design.** The values below describe the implemented frontend so code stays internally consistent. They are not an approved visual direction. The 2026-12-09 workflow reset placed the UI under redesign; visual, layout, and component decisions are pending Stage 5 approval. Do not cite this skill as design authority.
 
+## Design work: strict reference standard
+
+Before any visual decision, read the canonical page's **Design reference standard (strict)** and the shared `design-methodology` skill. The operative sequence:
+
+1. Screen contract → 2. wireframe → 3. foundations with their own references → 4. leading set of at least ten components → 5. three to five references per component, one pass → 6. assembly from settled components only → 7. verification → 8. owner-approved promotion.
+
+- No visual decision without a real reference showing that element, or an earlier approved decision.
+- Never cite an unopened source; record product, platform, screen, URL, and access date.
+- Foundations before components; components before screens. Assembly adds no new decisions.
+- Records live in the project's Notion Design Record.
+- Mobile OS chrome comes from the shared kit; Android specimens must be added to the shared kit before Android chrome is settled.
+
+The tokens and component notes in this file are implementation facts, not design approval.
+
 ---
 
 ## Typography

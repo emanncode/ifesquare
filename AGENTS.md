@@ -7,6 +7,10 @@ Follow the global [Canonical Cross-Project Workflow — Idea to Operations](http
 ## Development Workflow: Design-Gated Implementation
 User-facing work follows the global lifecycle stages, including an approved experience design before implementation. The current UI is **not** an approved design basis: it was built code-first and is treated as behaviour evidence only.
 
+- Every visual decision follows the canonical **Design reference standard (strict)**: a real reference showing the element, foundations before components, at least ten components in the leading set, three to five references per component, and owner approval before promotion. Records live in the project's Notion Design Record.
+- Do not invent colours, type, spacing, component anatomy, or screen treatment. If no reference exists, leave the decision open and ask for a capture.
+- If the shared OS kit does not cover the target platform, extend the shared kit with labelled specimens before treating OS chrome as settled.
+
 - Do not treat existing screens, components, or mobile layouts as an approved visual direction. The 2026-12-09 reset overrules the current UI.
 - Before implementing a user-facing change, start from the approved product requirement, workflow, and design for that scope. If those do not exist, complete the relevant lifecycle stage first rather than coding ahead of them.
 - Pencil is an optional authoring tool, not a required gate. The design approval requirement is not optional.
