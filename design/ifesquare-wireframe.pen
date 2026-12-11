@@ -20350,8 +20350,8 @@
         {
           "type": "frame",
           "id": "NAzZa",
-          "x": 560,
-          "y": 1810,
+          "x": 6000,
+          "y": 780,
           "name": "S1c · Sign in error",
           "clip": true,
           "width": 490,
@@ -20888,8 +20888,8 @@
         {
           "type": "frame",
           "id": "PDNe9",
-          "x": 1110,
-          "y": 1810,
+          "x": 6550,
+          "y": 780,
           "name": "S2e · Loading",
           "clip": true,
           "width": 490,
@@ -21418,8 +21418,8 @@
         {
           "type": "frame",
           "id": "BfIW6",
-          "x": 1660,
-          "y": 1810,
+          "x": 7100,
+          "y": 780,
           "name": "S2f · Error",
           "clip": true,
           "width": 490,
