@@ -48,6 +48,9 @@ Use Notion as the canonical durable home for Ifesquare product/system context, r
 3. **Closing a Day**: Auto-fills empty closing counts to `Opening + Receipts` (0 sales), updates master stock, locks day, sends Termii SMS.
 4. **RBAC**: Owner has full access; Staff is strictly restricted to current day ledger table (prices, revenue, history, settings completely hidden).
 
+## Git delivery
+Commit and push within the same work package. A change that exists only on a local branch is not delivered. Push every commit you create unless the user explicitly asks to hold it, and report the pushed SHA and branch. Never force-push or rewrite shared history without explicit authorization. If a push fails, say which commits remain local instead of reporting delivery.
+
 ## Verification Commands
 - **Backend**: `cd backend && go test ./...`
 - **Frontend**: `cd frontend && npx tsc --noEmit && npm run lint`
