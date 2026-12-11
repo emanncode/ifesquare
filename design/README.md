@@ -38,6 +38,8 @@ Records live in the project's Notion **Design Record**, not in chat and not in t
 - **Files:** `ifesquare-reference.pen`, `ifesquare-wireframe.pen`, `ifesquare-components.pen`, `ifesquare-screens.pen`. Plain `.pen` files do not share live component instances; the components file → screens file needs a verified `.lib.pen` library or a recorded copy/sync step.
 - **Addressing rule:** an unopened file can resolve to a different open document, and reads can return another project's content. Open the intended file in pen.dev and confirm its identity by a unique id before writing.
 - **Wireframes:** light mode only.
+- **Reference sources:** real design sites only — Pinterest, Dribbble, and comparable galleries. Never an app-store listing, screenshot pack, or store product page. If the sources tried do not show the element, keep looking on other sites rather than settling for a near match.
+- **Icons:** Font Awesome Free (Free plan) **Classic Solid**, always the `fill`/solid style. No outline, duotone, or brand-icon sets without a recorded decision.
 - **Access:** the shared kit is open; record its version or access date beside copied specimens. Do not fork the kit into a project file.
 - **Approval:** the owner accepts the screen contract, wireframe structure, each foundation family, the leading set, each component, and the final screens before promotion.
 
