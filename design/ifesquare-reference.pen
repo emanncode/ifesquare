@@ -1,0 +1,2478 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Reference library",
+      "children": [
+        {
+          "type": "frame",
+          "id": "QGIot",
+          "x": 0,
+          "y": 0,
+          "name": "Reference library",
+          "width": 1240,
+          "fill": "#F6F5F2",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": 60,
+          "children": [
+            {
+              "type": "text",
+              "id": "QYlqL",
+              "name": "Board title",
+              "width": "fill_container",
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 40,
+              "fontWeight": "700",
+              "content": "IfeSquare — reference library",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "vBNr2",
+              "name": "Board note",
+              "width": "fill_container",
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "content": "19 captures. Each was opened and checked before it was filed. The image is the evidence; the note under it says which screen it serves and where its usefulness stops. Design Record holds the decision each one fed.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "Mfy6U",
+              "name": "Navigation",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "gazAO",
+                  "name": "Navigation heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Navigation"
+                },
+                {
+                  "type": "text",
+                  "id": "b4LHF",
+                  "name": "Navigation purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "How the app moves between its four places."
+                },
+                {
+                  "type": "frame",
+                  "id": "qz4Mp",
+                  "name": "Navigation row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "cCHDJ",
+                      "name": "R13 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "m0qvE",
+                          "name": "R13 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r13-bottom-navigation.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dK1f4",
+                          "name": "R13 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZzzDa",
+                              "name": "R13 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R13"
+                            },
+                            {
+                              "type": "text",
+                              "id": "V8GOt",
+                              "name": "R13 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Four-tab bar, icon and label, active tab filled",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nojhH",
+                              "name": "R13 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "All four tabs, phone",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Y73oON",
+                              "name": "R13 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 2400x1400 frame of the official Slack GIF; bezel included, no status bar",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "telpA",
+                      "name": "R13b card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "DyDUJ",
+                          "name": "R13b capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r13b-tab-bar-contrast.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VHCNT",
+                          "name": "R13b note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "cZD1j",
+                              "name": "R13b id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R13b"
+                            },
+                            {
+                              "type": "text",
+                              "id": "zYFK2",
+                              "name": "R13b title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Contrast case: five tabs with a raised centre action",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "J5ikA2",
+                              "name": "R13b serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "All four tabs, contrast",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "slmYC",
+                              "name": "R13b limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — not a pattern; active-state evidence only",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iuG80",
+              "name": "Ledger and history",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nXoqC",
+                  "name": "Ledger and history heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Ledger and history"
+                },
+                {
+                  "type": "text",
+                  "id": "uLCL6",
+                  "name": "Ledger and history purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "The working surface: today's rows and past days."
+                },
+                {
+                  "type": "frame",
+                  "id": "WnxSU",
+                  "name": "Ledger and history row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ylCsF",
+                      "name": "R2 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "stPe7",
+                          "name": "R2 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r2-inventory-row-uvodo.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pHvmh",
+                          "name": "R2 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "bg21N",
+                              "name": "R2 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R2"
+                            },
+                            {
+                              "type": "text",
+                              "id": "QHmyn",
+                              "name": "R2 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Inventory row: item, variant, SKU, stock pair, inline adjust",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "fvQl7",
+                              "name": "R2 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S2 Today, row anatomy",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "vCldC",
+                              "name": "R2 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x1042; no movement columns, desktop table",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "W96rB",
+                      "name": "R4 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "sP9sC",
+                          "name": "R4 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r4-summary-card.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "R6aHES",
+                          "name": "R4 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h2Na8X",
+                              "name": "R4 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R4"
+                            },
+                            {
+                              "type": "text",
+                              "id": "urKNu",
+                              "name": "R4 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Two stock totals sitting above the rows",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "l4XzNX",
+                              "name": "R4 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S2 Today, totals",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "akaG6",
+                              "name": "R4 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — concept shot, low resolution, not usable for type",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b3UIQC",
+                  "name": "Ledger and history row 2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dh2HH",
+                      "name": "R8 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "szYL2",
+                          "name": "R8 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r8-history-list.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "prz6M",
+                          "name": "R8 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "l1gMH",
+                              "name": "R8 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R8"
+                            },
+                            {
+                              "type": "text",
+                              "id": "uQsor",
+                              "name": "R8 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Dated groups, amount right-aligned, secondary figure beneath",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "AEyBR",
+                              "name": "R8 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S2 and S7 History",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Fei2Z",
+                              "name": "R8 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — consumer finance app, not a retail tool",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zNKki",
+              "name": "Import",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Cgrgs",
+                  "name": "Import heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Import"
+                },
+                {
+                  "type": "text",
+                  "id": "t50J0G",
+                  "name": "Import purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Bringing a CSV in, one step at a time."
+                },
+                {
+                  "type": "frame",
+                  "id": "ch8b7",
+                  "name": "Import row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "xFMpj",
+                      "name": "R3a card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "dgDyp",
+                          "name": "R3a capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r3a-import-sheet-medusa.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZkT9c",
+                          "name": "R3a note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "I8Rok",
+                              "name": "R3a id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R3a"
+                            },
+                            {
+                              "type": "text",
+                              "id": "so3ID",
+                              "name": "R3a title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Entry: dropzone, template row, Cancel, primary disabled",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hljLn",
+                              "name": "R3a serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 import, entry",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ONJt8",
+                              "name": "R3a limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 960x600, anatomy only",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OEVFj",
+                      "name": "R3b card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "l2d1K",
+                          "name": "R3b capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r3b-import-mapping-wiza.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "K0IocM",
+                          "name": "R3b note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "yGcCQ",
+                              "name": "R3b id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R3b"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jdXKB",
+                              "name": "R3b title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Mapping: one row per field with its own dropdown",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "rBnOr",
+                              "name": "R3b serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 import, mapping",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xngcg",
+                              "name": "R3b limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 960x685, anatomy only",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iLVkZ",
+                  "name": "Import row 2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hAFBo",
+                      "name": "R3c card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "r6HCY",
+                          "name": "R3c capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r3c-import-entry-loops.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qdCji",
+                          "name": "R3c note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "i8vzi",
+                              "name": "R3c id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R3c"
+                            },
+                            {
+                              "type": "text",
+                              "id": "WNU4P",
+                              "name": "R3c title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Multi-step framing with step labels and a defer path",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "hcaoL",
+                              "name": "R3c serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 import, framing",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "JtI7O",
+                              "name": "R3c limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 960x509, anatomy only",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o4tTg",
+                      "name": "R3d card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kfFLs",
+                          "name": "R3d capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r3d-import-results-customerio.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TASGa",
+                          "name": "R3d note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "L7Jvgp",
+                              "name": "R3d id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R3d"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C7c8c",
+                              "name": "R3d title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Results: counts, metadata, skipped warnings",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "yeXx7",
+                              "name": "R3d serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 import, results",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "B68uA",
+                              "name": "R3d limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x906; no per-row rejected reason",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "bfJpY",
+              "name": "Catalog",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "C8mTrk",
+                  "name": "Catalog heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Catalog"
+                },
+                {
+                  "type": "text",
+                  "id": "sNQD9",
+                  "name": "Catalog purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Editing one item."
+                },
+                {
+                  "type": "frame",
+                  "id": "Qcs4E",
+                  "name": "Catalog row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "F1AEQo",
+                      "name": "R9 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "M8YMrn",
+                          "name": "R9 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r9-edit-product-uvodo.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v5rE2",
+                          "name": "R9 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zrglk",
+                              "name": "R9 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R9"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZqOT7",
+                              "name": "R9 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Grouped editable fields, status panel, delete isolated",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "ZnrhG",
+                              "name": "R9 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 edit item",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GiHNx",
+                              "name": "R9 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x2421, desktop form",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yIgEM",
+              "name": "Reports",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QmWDm",
+                  "name": "Reports heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Reports"
+                },
+                {
+                  "type": "text",
+                  "id": "j6nl22",
+                  "name": "Reports purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Who receives the day, and whether it arrived."
+                },
+                {
+                  "type": "frame",
+                  "id": "MnHUQ",
+                  "name": "Reports row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QP94Q",
+                      "name": "R6 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Kz4QB",
+                          "name": "R6 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r6-recipients-cake.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "as5jb",
+                          "name": "R6 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "F3nrwf",
+                              "name": "R6 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R6"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kmSBs",
+                              "name": "R6 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Named recipient rows with per-person state",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "iMVQJ",
+                              "name": "R6 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S4 and S6 recipients",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "aHSZJ",
+                              "name": "R6 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x936; no email address shown",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "U3qjA",
+                      "name": "R7 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kN91S",
+                          "name": "R7 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r6-recipients-cake.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F0waE",
+                          "name": "R7 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "PvWph",
+                              "name": "R7 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R7"
+                            },
+                            {
+                              "type": "text",
+                              "id": "mrGqw",
+                              "name": "R7 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Sent badge, delivery count, opens, per-recipient state",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "O0uICf",
+                              "name": "R7 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S4 delivery, S6 sent",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dXDJP",
+                              "name": "R7 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — same file as R6; no failed or bounced state",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "QPyV0",
+                  "name": "Reports row 2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "mUFaT",
+                      "name": "R6b card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "X98pYn",
+                          "name": "R6b capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r6b-report-destination-frontrun.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "egUmd",
+                          "name": "R6b note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IkpVV",
+                              "name": "R6b id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R6b"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C1FIq",
+                              "name": "R6b title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Report destination: address with an On state, channels",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xKHOh",
+                              "name": "R6b serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S6 destination",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "P2gjPY",
+                              "name": "R6b limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x1000; one address, dark UI",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "mPmnT",
+              "name": "Findings",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "X9lZz",
+                  "name": "Findings heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Findings"
+                },
+                {
+                  "type": "text",
+                  "id": "Rh6D8",
+                  "name": "Findings purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Surfacing a computed change."
+                },
+                {
+                  "type": "frame",
+                  "id": "JfyXe",
+                  "name": "Findings row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "quOl5",
+                      "name": "R11 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eyv32",
+                          "name": "R11 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r11-metric-delta-zeda.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ntZnG",
+                          "name": "R11 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZYMbA",
+                              "name": "R11 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R11"
+                            },
+                            {
+                              "type": "text",
+                              "id": "j4D4C",
+                              "name": "R11 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Metric card: label, value, delta chip, sparkline",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "NNsCA",
+                              "name": "R11 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S2 insight card",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "pnCP3",
+                              "name": "R11 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — 1600x1764; a figure and direction, not a written finding",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vPiPl",
+                      "name": "R12 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pUkZg",
+                          "name": "R12 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r12-insight-detail.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XxKtN",
+                          "name": "R12 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "MeqSl",
+                              "name": "R12 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R12"
+                            },
+                            {
+                              "type": "text",
+                              "id": "anqg6",
+                              "name": "R12 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Evidence first: baseline, current, delta, confidence, causes",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "dMYjT",
+                              "name": "R12 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S9 finding detail",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "LS9qz",
+                              "name": "R12 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — dark telemetry concept; visuals do not transfer",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "EQnj6",
+              "name": "Settings and states",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m37XdN",
+                  "name": "Settings and states heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Settings and states"
+                },
+                {
+                  "type": "text",
+                  "id": "iPq9W",
+                  "name": "Settings and states purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Fields, empty states, destructive confirmations."
+                },
+                {
+                  "type": "frame",
+                  "id": "we3so",
+                  "name": "Settings and states row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DD4xw",
+                      "name": "R10 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "NL8Sz",
+                          "name": "R10 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r10-settings-email.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rJ2KG",
+                          "name": "R10 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "s8efC",
+                              "name": "R10 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R10"
+                            },
+                            {
+                              "type": "text",
+                              "id": "KpgkA",
+                              "name": "R10 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Email field with notification toggles beside it",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "MGKoF",
+                              "name": "R10 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S8 settings",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "x3nXVa",
+                              "name": "R10 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — desktop matrix denser than one switch",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "c0AML",
+                      "name": "R1 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "T7QDbV",
+                          "name": "R1 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r1-empty-state.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZUNlX",
+                          "name": "R1 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C5dYCh",
+                              "name": "R1 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R1"
+                            },
+                            {
+                              "type": "text",
+                              "id": "IkSt4",
+                              "name": "R1 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Title, supporting line, single call to action",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "R0l24F",
+                              "name": "R1 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S3 and S7 empty",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "jVW19",
+                              "name": "R1 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — element only; layout does not transfer to 440 pt",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "smqay",
+                  "name": "Settings and states row 2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "CEOln",
+                      "name": "R5 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rFAzu",
+                          "name": "R5 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r5-confirm-destructive.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iziDu",
+                          "name": "R5 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "z4lRdY",
+                              "name": "R5 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R5"
+                            },
+                            {
+                              "type": "text",
+                              "id": "j9fZ9",
+                              "name": "R5 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Consequence sentence, destructive primary, Cancel",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "gFBYH",
+                              "name": "R5 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S5 close day, delete item",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "bdA6I",
+                              "name": "R5 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — iOS consumer app",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MUgcn",
+              "name": "Landing",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "oLPJZ",
+                  "name": "Landing heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Landing"
+                },
+                {
+                  "type": "text",
+                  "id": "e6MVp",
+                  "name": "Landing purpose",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "First contact."
+                },
+                {
+                  "type": "frame",
+                  "id": "HRJDp",
+                  "name": "Landing row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "kWqkS",
+                      "name": "R14 card",
+                      "width": 530,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pjrCh",
+                          "name": "R14 capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": [
+                            "#EDEBE6",
+                            {
+                              "type": "image",
+                              "enabled": true,
+                              "url": "references/r14-landing-hero.png",
+                              "mode": "contain"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gUzpn",
+                          "name": "R14 note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "nuWzb",
+                              "name": "R14 id",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.2,
+                              "content": "R14"
+                            },
+                            {
+                              "type": "text",
+                              "id": "c7b40o",
+                              "name": "R14 title",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Brand, sign-in, headline, description, CTA",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "DCRKC",
+                              "name": "R14 serves",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "S0 landing",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "xcjy2",
+                              "name": "R14 limit",
+                              "width": "fill_container",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal",
+                              "content": "Limit — mobile web, not a phone app",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "yfk12",
+              "name": "Gaps",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 24,
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 20,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pJR1J",
+                  "name": "Gaps heading",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 22,
+                  "fontWeight": "700",
+                  "content": "Gaps"
+                },
+                {
+                  "type": "text",
+                  "id": "dH7YY",
+                  "name": "Gaps purpose",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "No reference exists yet. The components these serve stay unsettled until a capture exists. No substitute is used.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "cnqxG",
+                  "name": "Gaps row 1",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LxKBP",
+                      "name": "R3 results gap card",
+                      "width": 530,
+                      "stroke": "#C9C5BD",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        8,
+                        6
+                      ],
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "tva7w",
+                          "name": "R3 results no capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": "#FBFAF8",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GVb5R",
+                              "name": "R3 results no capture label",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "NO CAPTURE YET"
+                            },
+                            {
+                              "type": "text",
+                              "id": "M67bL",
+                              "name": "R3 results no capture hint",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "R3 results"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OYm5h",
+                          "name": "R3 results gap note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Lxxxi",
+                              "name": "R3 results gap serves",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Needed for S3 import results"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cw6A1",
+                              "name": "R3 results gap what",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "A result screen listing rows that failed, each with a stated reason, beside added and skipped counts.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xcjAe",
+                      "name": "R2 at 440 pt gap card",
+                      "width": 530,
+                      "stroke": "#C9C5BD",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        8,
+                        6
+                      ],
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fv9W0",
+                          "name": "R2 at 440 pt no capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": "#FBFAF8",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wE7E3",
+                              "name": "R2 at 440 pt no capture label",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "NO CAPTURE YET"
+                            },
+                            {
+                              "type": "text",
+                              "id": "EdwDX",
+                              "name": "R2 at 440 pt no capture hint",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "R2 at 440 pt"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "f1O6o",
+                          "name": "R2 at 440 pt gap note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kSRsN",
+                              "name": "R2 at 440 pt gap serves",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Needed for S2 row, phone"
+                            },
+                            {
+                              "type": "text",
+                              "id": "p3MUW",
+                              "name": "R2 at 440 pt gap what",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "A shipped iOS screen, at least 880 px wide, showing one item's movement for a day.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HFPqv",
+                  "name": "Gaps row 2",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Z4Srrj",
+                      "name": "R11 at 440 pt gap card",
+                      "width": 530,
+                      "stroke": "#C9C5BD",
+                      "strokeWidth": 1,
+                      "strokeDash": [
+                        8,
+                        6
+                      ],
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "clip": true,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mwLVO",
+                          "name": "R11 at 440 pt no capture",
+                          "width": 530,
+                          "height": 320,
+                          "fill": "#FBFAF8",
+                          "layout": "vertical",
+                          "gap": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "b9OGa",
+                              "name": "R11 at 440 pt no capture label",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "700",
+                              "letterSpacing": 1.4,
+                              "content": "NO CAPTURE YET"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N6suH",
+                              "name": "R11 at 440 pt no capture hint",
+                              "fill": "#8A8E95",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "R11 at 440 pt"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "t5D0sj",
+                          "name": "R11 at 440 pt gap note",
+                          "width": 530,
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            16,
+                            18,
+                            18,
+                            18
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "t6ogc",
+                              "name": "R11 at 440 pt gap serves",
+                              "fill": "#2F6B4F",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600",
+                              "content": "Needed for S2 insight card, phone"
+                            },
+                            {
+                              "type": "text",
+                              "id": "qRFNg",
+                              "name": "R11 at 440 pt gap what",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "A shipped iOS card stating a computed finding in words, at least 880 px wide.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fileToken": "62a3ee0e-0bed-416e-87e7-87516ff138a0"
+}
