@@ -1,33 +1,93 @@
-# Codex fetch brief — missing references
+# Codex fetch brief
 
-Purpose: Codex finds and downloads three missing references. It makes no design decisions, writes no records, and changes no existing file. Verification happens after the files land.
+Codex's role on IfeSquare is fetch-only: find real screens, save the files, report provenance. It makes no design decisions, writes no records, and changes no other file. The agent that admits a file opens it and verifies it.
 
-Replace `design/handoffs/codex-reference-pass.md` with this. Paste the block below into Codex, then hand back the files and the table.
+Run one pass at a time. Paste the block for the pass that is open, then hand back the files and the table.
+
+Output folder: `design/references/incoming/` (create if missing).
 
 ---
 
-Fetch three missing design references for IfeSquare and put them in the folder. Do not design anything, do not edit other files, do not write to Notion or git.
+## Pass 1 — foundations evidence (current stage)
 
-**Read first:** `design/references/INDEX.md`, section *Gaps*. It lists what already exists, so you do not re-find it.
+```
+Work in /home/emanncode/Documents/projects/ifesquare.
+Save files in design/references/incoming/ (create if missing). Do not edit other files,
+do not design anything, do not write to Notion or git.
+
+Goal: evidence for a visual foundation decision (colour, type, spacing, radius, borders,
+icons). I need shipped product screens from FIVE visibly different visual directions.
+Not five variations of the same look.
+
+Find one screen per direction, from these apps, any of them, whichever you can actually open:
+  direction 1, dense data tool:      Linear, Stripe dashboard, Ramp
+  direction 2, calm consumer finance: Monzo, Revolut, Wise
+  direction 3, editorial/typographic: Notion, Things, Craft
+  direction 4, bold high contrast:    Gumroad, Cash App
+  direction 5, shop/ops utility:      Shopify admin mobile, Square Dashboard, Lightspeed
+
+What the screen must show: a list of items AND at least two controls (button, input, toggle),
+so type scale, spacing rhythm, corner radius, dividers and icon weight are all visible.
+
+Rules:
+- Shipped product UI only. No app-store listing, no store product page, no marketing mockup,
+  no Dribbble concept shot.
+- Phone screens preferred (this product is a 440 pt iPhone PWA). If you take a desktop screen,
+  say so and use it only for colour and type evidence.
+- Save the image at the highest width the source serves. Do not crop, upscale or edit.
+- Open the image before saving and confirm it is the app screen.
+
+Name files: f1-<app>.png, f2-<app>.png, ... f5-<app>.png
+
+Report back a table:
+| File | Source page URL | App | Platform | Visible size (wxh) | Access date | Signed in | What is visible |
+Then one line per direction saying why that app represents that direction in your judgement.
+
+If you cannot reach one of the five directions, say which and what you tried. Do not substitute
+a second screen from the same app.
+```
+
+Acceptance test: five files, five different products, five different visual directions, each showing a list plus at least two controls. A gallery's own marketing image is not the app screen.
+
+---
+
+## Pass 2 — three missing component references
+
+```
+Work in /home/emanncode/Documents/projects/ifesquare.
+Save files in design/references/incoming/ (create if missing). Do not edit other files,
+do not design anything, do not write to Notion or git.
+
+Fetch three missing design references. The existing library is design/ifesquare-reference.pen;
+its Gaps group names what is missing. Do not re-find what is already there.
 
 ## The three files
 
-1. `r3-results-<product>.png` — a CSV or spreadsheet import **result** screen that shows rows which **failed**, each with a stated reason (unknown SKU, bad price, duplicate, missing unit), alongside rows added and rows skipped. Counts alone are not enough.
-2. `r2-ledger-<product>.png` — a shipped **iOS app** screen showing one inventory item's movement for a day: opening, received, sold, closing, or the nearest real equivalent.
-3. `r11-insight-<product>.png` — a shipped **iOS app** card that states a computed finding **in words**, for example "closing count dropped three days running", with the figure it rests on. A bare number or a chart is not enough.
+1. r3-results-<product>.png — a CSV or spreadsheet import result screen that shows rows which
+   failed, each with a stated reason (unknown SKU, bad price, duplicate, missing unit), alongside
+   rows added and rows skipped. Counts alone are not enough.
+2. r2-ledger-<product>.png — a shipped iOS app screen showing one inventory item's movement for a
+   day: opening, received, sold, closing, or the nearest real equivalent.
+3. r11-insight-<product>.png — a shipped iOS app card that states a computed finding in words,
+   for example "closing count dropped three days running", with the figure it rests on. A bare
+   number or a chart is not enough.
 
-Replace `<product>` with the product's name in lowercase, hyphens for spaces.
+Replace <product> with the product's name in lowercase, hyphens for spaces.
 
-Files 2 and 3 need a visible screen width of **at least 880 px** (a 440 pt device at 2×), so proportions can be measured. If nothing that wide exists, save the widest you find and say so.
+Files 2 and 3 need a visible screen width of at least 880 px (a 440 pt device at 2x), so
+proportions can be measured. If nothing that wide exists, save the widest you find and say so.
 
 ## Source rules
 
 - Free sources only. No subscription, no trial that asks for payment details.
-- Order: Pixlpin, then SaaSFrame, Pinterest, Dribbble, Mobbin free tier, Refero, Nicelydone, Figma Community, Behance, then public product pages and live apps.
+- Order: Pixlpin, then SaaSFrame, Pinterest, Dribbble, Mobbin free tier, Refero, Nicelydone,
+  Figma Community, Behance, then public product pages and live apps.
 - Never app-store listings, store product pages, or screenshot packs.
 - Browse signed in. Note whether a page was gated.
-- Save the image at the highest width the source serves. Do not upscale, crop, or edit. Keep the original file type.
-- Open the image before saving it and confirm it shows the element. A page's Open Graph card, a gallery thumbnail, or the gallery's own marketing mockup does not count.
+- Save the image at the highest width the source serves. Do not upscale, crop, or edit.
+  Keep the original file type.
+- Open the image before saving it and confirm it shows the element. A page's Open Graph card,
+  a gallery thumbnail, or the gallery's own marketing mockup does not count.
 
 ## What to report back
 
@@ -37,7 +97,12 @@ A table, one row per saved file:
 
 Then two short lines:
 
-- Which searches you made that returned nothing, with the site, the query, and whether you were signed in.
-- Which of the three you could not satisfy, and whether that is "not found" or "found but below 880 px".
+- Which searches you made that returned nothing, with the site, the query, and whether you were
+  signed in.
+- Which of the three you could not satisfy, and whether that is "not found" or "found but below
+  880 px".
 
 Do not describe a screen you did not open. If a source would not load, say so.
+```
+
+Acceptance test: each file is the named element, on the stated platform, at the widest size the source serves. A correct product with the wrong screen is a rejection, not a near miss.

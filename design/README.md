@@ -12,7 +12,7 @@ Every user-facing visual decision follows the canonical **Design reference stand
 
 1. **Screen contract** — purpose, entry, exit, content, actions, states, permissions, traced to the approved workflow.
 2. **Wireframe** — structure and hierarchy only. No brand colour, component styling, or final type.
-3. **Foundations** — one reference set per family: colour roles, border, radius, type, spacing, elevation, icon weight. Values chosen only after the set is reviewed.
+3. **Foundations** — one reference set per family: colour roles, border, radius, type, spacing, elevation, icon weight. Each family's set includes shipped screens from visibly different products, not variations of one look, so the values are a real choice. Values chosen only after the set is reviewed.
 4. **Leading set** — at least ten components covering every screen in scope, listed and frozen with a date.
 5. **Component sweep** — three to five references per component, one pass, one recorded decision.
 6. **Assembly** — screens built only from settled components. Assembly adds no new visual decisions.
@@ -26,7 +26,7 @@ Every user-facing visual decision follows the canonical **Design reference stand
 - A screenshot is not interaction, usability, accessibility, or preference evidence.
 - Settled means settled. Contradicting evidence goes on a dated reopen list; the owner decides.
 - Platform and accessibility requirements outrank a reference.
-- Free sources only: no paid subscription for reference work. Pixlpin leads; then other free galleries; a paid platform may contribute only its free samples, never a trial needing payment details. Capture in the signed-in Chrome reference profile, because a logged-out "not found" is not "not found".
+- Free sources only: no paid subscription for reference work. Pixlpin is searched first; when it does not carry the element, other free galleries are used. A paid platform may contribute only its free samples, never a trial needing payment details. Capture in the signed-in Chrome reference profile, because a logged-out "not found" is not "not found".
 - If a reference cannot be opened, say so and ask for a capture. Do not substitute invented UI.
 
 Records live in the project's Notion **Design Record**, not in chat and not in this folder. Pencil is an optional authoring tool; the reference and approval requirements are not optional.
@@ -36,7 +36,7 @@ Records live in the project's Notion **Design Record**, not in chat and not in t
 - **Identity:** a fresh visual direction, but derived from references, not invented. The name and logo are retained.
 - **Design target:** 440 pt, using the shared kit's iPhone 18 Pro Max light frame (440×956; 62 pt top and 34 pt bottom insets). Verify 390 px in the browser rather than shrinking the 440 chrome.
 - **Platforms:** iOS first. Android is deferred for the pilot; no Android chrome is drawn until the shared kit has labelled Android specimens.
-- **Files:** `ifesquare-reference.pen`, `ifesquare-wireframe.pen`, `ifesquare-components.pen`, `ifesquare-screens.pen`. Plain `.pen` files do not share live component instances; the components file → screens file needs a verified `.lib.pen` library or a recorded copy/sync step.
+- **Files:** `ifesquare-reference.pen`, `ifesquare-wireframe.pen`, `ifesquare-components.pen`, `ifesquare-screens.pen`. Approved foundations and approved components both live in `ifesquare-components.pen`; there is no separate foundations file, and nothing unapproved goes in. A stage's file is created through pen.dev when that stage starts; a 0-byte placeholder is never committed. Plain `.pen` files do not share live component instances; the components file → screens file needs a verified `.lib.pen` library or a recorded copy/sync step.
 - **Addressing rule:** an unopened file can resolve to a different open document, and reads can return another project's content. Open the intended file in pen.dev and confirm its identity by a unique id before writing.
 - **Wireframes:** light mode only. Every frame shows its navigation: the bottom tab bar with the current destination marked, a nav bar with back on pushed screens, and cancel on modal sheets. Every declared state (empty, loading, error, offline, closed, archived) gets its own frame.
 - **Navigation pattern (decided 2026-12-11):** four peer destinations — Today, Catalog, History, Settings — carried by a bottom tab bar on the phone, becoming a left rail on expanded desktop. A nav bar appears only on pushed screens for title and back. No hamburger and no avatar-as-primary-navigation; the avatar may open Settings at most. Navigation routes only and never acts — rule: canonical workflow, section **Navigation semantics**.
