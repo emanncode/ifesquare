@@ -47,7 +47,47 @@ If you cannot reach one of the five directions, say which and what you tried. Do
 a second screen from the same app.
 ```
 
-Acceptance test: five files, five different products, five different visual directions, each showing a list plus at least two controls. A gallery's own marketing image is not the app screen.
+Acceptance test: five files, five different products, five different visual directions, each showing a list plus at least two controls. A gallery's own marketing image is not the app screen. Pixlpin's 480 px is acceptable for anatomy; record the width, because exact measurement needs 880 px or more.
+
+---
+
+## Pass 1b — the four remaining directions
+
+Run this only after Pass 1. It completes the same set.
+
+```
+You already saved f2-monzo.png for direction 2. Do not re-fetch it.
+
+Fetch one qualifying screen for each of the four remaining directions. Do not stop after one.
+The pass is complete only when four new files exist or four directions have a documented
+not-found result.
+
+Directions and where to look:
+1. dense data tool — try SaaSFrame first (Linear, Stripe dashboard, Ramp). Pixlpin has no
+   business-tool screens, so do not spend this pass there. If SaaSFrame gates, try the
+   product's public pages, but a marketing page is not a qualifying screen.
+3. editorial/typographic — Notion, Things, Craft. Pixlpin first, then the product's public
+   pages or SaaSFrame.
+4. bold high contrast — Gumroad, Cash App. Pixlpin first, then public pages.
+5. shop/ops utility — Shopify admin mobile, Square Dashboard, Lightspeed. Try SaaSFrame and
+   the product's public admin pages. App-store listings are forbidden.
+
+Each screen must show a list of items AND at least two controls (button, input, toggle).
+Phone screens preferred. Save at the highest width the source serves; 480 px is acceptable
+for anatomy, but say the width. Do not crop, upscale or edit. Open the image before saving
+and confirm it is the app screen.
+
+Name files: f1-<app>.png, f3-<app>.png, f4-<app>.png, f5-<app>.png.
+
+Report a table with one row per file: file, source page URL, app, platform, visible size,
+access date, signed in, what is visible, limit.
+
+For any direction with no qualifying file, report the exact site, query, access state and
+date. "Checked and did not save" is not a not-found result. Do not substitute a second
+screen from the same app. Do not design anything, edit other files, or write to Notion or git.
+```
+
+Acceptance test: four new files, four different products, or four documented not-founds with the site, query, access state and date. A checked gallery that produced no file is not a not-found result.
 
 ---
 
