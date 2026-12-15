@@ -28,6 +28,7 @@ Every user-facing visual decision follows the canonical **Design reference stand
 - Platform and accessibility requirements outrank a reference.
 - Free sources only: no paid subscription for reference work. Pixlpin is searched first; when it does not carry the element, other free galleries are used. A paid platform may contribute only its free samples, never a trial needing payment details. Capture in the signed-in Chrome reference profile, because a logged-out "not found" is not "not found".
 - If a reference cannot be opened, say so and ask for a capture. Do not substitute invented UI.
+- Canvas composition, in every `.pen` file: evidence sits directly on the canvas, with no card, panel or decorative background behind it. A background belongs only behind text, and only as much as the text needs. Whitespace separates groups; a gap is text, never an empty card. The rule governs the surface around artifacts, not the product inside a wireframe box, component specimen or screen. Global rule — see the canonical page.
 
 Records live in the project's Notion **Design Record**, not in chat and not in this folder. Pencil is an optional authoring tool; the reference and approval requirements are not optional.
 
