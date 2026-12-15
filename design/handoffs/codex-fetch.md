@@ -51,24 +51,17 @@ Acceptance test: five files, five different products, five different visual dire
 
 ---
 
-## Pass 1b — the four remaining directions
+## Pass 1b — the last two directions
 
-Run this only after Pass 1. It completes the same set.
+Run this only after Pass 1. Directions 1, 2 and 3 are admitted: Stripe (SaaSFrame), Monzo (Pixlpin) and Notion (Pixlpin). Do not re-fetch them.
 
 ```
-You already saved f2-monzo.png for direction 2. Do not re-fetch it.
-
-Fetch one qualifying screen for each of the four remaining directions. Do not stop after one.
-The pass is complete only when four new files exist or four directions have a documented
+Three of the five directions are already captured. Fetch the last two. Do not stop after one.
+The pass is complete only when both files exist, or both directions have a documented
 not-found result.
 
-Directions and where to look:
-1. dense data tool — try SaaSFrame first (Linear, Stripe dashboard, Ramp). Pixlpin has no
-   business-tool screens, so do not spend this pass there. If SaaSFrame gates, try the
-   product's public pages, but a marketing page is not a qualifying screen.
-3. editorial/typographic — Notion, Things, Craft. Pixlpin first, then the product's public
-   pages or SaaSFrame.
-4. bold high contrast — Gumroad, Cash App. Pixlpin first, then public pages.
+4. bold high contrast — Gumroad, Cash App. Pixlpin first, then the product's public pages.
+   Look for saturated colour fields, heavy type, high-contrast surfaces.
 5. shop/ops utility — Shopify admin mobile, Square Dashboard, Lightspeed. Try SaaSFrame and
    the product's public admin pages. App-store listings are forbidden.
 
@@ -77,17 +70,21 @@ Phone screens preferred. Save at the highest width the source serves; 480 px is 
 for anatomy, but say the width. Do not crop, upscale or edit. Open the image before saving
 and confirm it is the app screen.
 
-Name files: f1-<app>.png, f3-<app>.png, f4-<app>.png, f5-<app>.png.
+Name files: f4-<app>.png, f5-<app>.png.
 
 Report a table with one row per file: file, source page URL, app, platform, visible size,
 access date, signed in, what is visible, limit.
+
+The source page URL is required. A file without it cannot be admitted, because the board has
+to record where the evidence came from. If you reached a screen from a gallery, give the exact
+gallery page you were on, not the gallery's front page.
 
 For any direction with no qualifying file, report the exact site, query, access state and
 date. "Checked and did not save" is not a not-found result. Do not substitute a second
 screen from the same app. Do not design anything, edit other files, or write to Notion or git.
 ```
 
-Acceptance test: four new files, four different products, or four documented not-founds with the site, query, access state and date. A checked gallery that produced no file is not a not-found result.
+Acceptance test: two new files from two different products, or two documented not-founds with the site, query, access state and date. A checked gallery that produced no file is not a not-found result.
 
 ---
 
