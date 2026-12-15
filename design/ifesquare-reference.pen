@@ -2292,7 +2292,7 @@
           "x": 0,
           "y": 0,
           "name": "Foundations evidence board",
-          "width": 3168,
+          "width": 3488,
           "height": 1700,
           "layout": "none",
           "children": [
@@ -2570,22 +2570,8 @@
             },
             {
               "type": "text",
-              "id": "tS6Dd",
-              "x": 2064,
-              "y": 340,
-              "name": "Not yet captured. Try Pixlpin, then public pages.",
-              "width": 480,
-              "fill": "#16181D",
-              "fontFamily": "Inter",
-              "fontSize": 17,
-              "fontWeight": "600",
-              "content": "Not yet captured. Try Pixlpin, then public pages.",
-              "textGrowth": "fixed-width"
-            },
-            {
-              "type": "text",
               "id": "fw6jZ",
-              "x": 2624,
+              "x": 2944,
               "y": 220,
               "name": "DIRECTION 5",
               "width": 480,
@@ -2600,7 +2586,7 @@
             {
               "type": "text",
               "id": "plvwz",
-              "x": 2624,
+              "x": 2944,
               "y": 244,
               "name": "Shop / ops utility",
               "width": 480,
@@ -2614,7 +2600,7 @@
             {
               "type": "text",
               "id": "ywWIl",
-              "x": 2624,
+              "x": 2944,
               "y": 286,
               "name": "Shopify admin, Square Dashboard, Lightspeed.",
               "width": 480,
@@ -2628,7 +2614,7 @@
             {
               "type": "text",
               "id": "ijykY",
-              "x": 2624,
+              "x": 2944,
               "y": 340,
               "name": "Not yet captured. Try SaaSFrame and public admin pages.",
               "width": 480,
@@ -2795,6 +2781,92 @@
               "fontSize": 11,
               "fontWeight": "normal",
               "content": "Source — Pixlpin, Notion iOS · 1179 × 2650 · accessed 2026-12-15 · signed in",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "I66A80",
+              "x": 2064,
+              "y": 340,
+              "name": "Gumroad capture",
+              "width": 800,
+              "height": 564,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "references/f4-gumroad.png",
+                "mode": "cover"
+              },
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "I2UOnz",
+              "x": 2064,
+              "y": 971,
+              "name": "Gumroad — Products, desktop admin",
+              "width": 800,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "content": "Gumroad — Products, desktop admin",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "H03Es1",
+              "x": 2064,
+              "y": 999,
+              "name": "Black rail against an off-white canvas, hot pink primary action, hairline black borders, heavy grotesque headings, tab row, search and per-row menus.",
+              "width": 800,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "content": "Black rail against an off-white canvas, hot pink primary action, hairline black borders, heavy grotesque headings, tab row, search and per-row menus.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "wuH7u",
+              "x": 2064,
+              "y": 1063,
+              "name": "Limit — desktop admin layout, so its type describes an expanded view rather than a 440 pt phone. Read it for surface contrast, border weight and the accent role.",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "content": "Limit — desktop admin layout, so its type describes an expanded view rather than a 440 pt phone. Read it for surface contrast, border weight and the accent role.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "CobUs",
+              "x": 2064,
+              "y": 1097,
+              "name": "Only two rows, both unpublished, so populated states are thin.",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "content": "Only two rows, both unpublished, so populated states are thin.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Ij1LX",
+              "x": 2064,
+              "y": 1131,
+              "name": "Source — Pixlpin, Gumroad Products · 2880 × 2030 · accessed 2026-12-15 · signed in · screen URL not recorded",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "content": "Source — Pixlpin, Gumroad Products · 2880 × 2030 · accessed 2026-12-15 · signed in · screen URL not recorded",
               "textGrowth": "fixed-width"
             }
           ]
