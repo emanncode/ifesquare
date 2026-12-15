@@ -2527,20 +2527,6 @@
             },
             {
               "type": "text",
-              "id": "R2rGp",
-              "x": 1504,
-              "y": 340,
-              "name": "Not yet captured. Try Pixlpin, then the product's public pages.",
-              "width": 480,
-              "fill": "#16181D",
-              "fontFamily": "Inter",
-              "fontSize": 17,
-              "fontWeight": "600",
-              "content": "Not yet captured. Try Pixlpin, then the product's public pages.",
-              "textGrowth": "fixed-width"
-            },
-            {
-              "type": "text",
               "id": "iVsNM",
               "x": 2064,
               "y": 220,
@@ -2737,6 +2723,78 @@
               "fontSize": 12,
               "fontWeight": "normal",
               "content": "Capture is from August 2023, so Stripe may have changed it since. Descriptions and customers are blurred by the source, and a SaaSFrame chip sits over the header.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "N5AZY",
+              "x": 1504,
+              "y": 340,
+              "name": "Notion capture",
+              "width": 480,
+              "height": 1079,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "references/f3-notion.png",
+                "mode": "cover"
+              },
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "gAkCL",
+              "x": 1504,
+              "y": 1440,
+              "name": "Notion — iOS home",
+              "width": 480,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "content": "Notion — iOS home",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "db7uW",
+              "x": 1504,
+              "y": 1468,
+              "name": "Page list under an AI promo card, large title type, monochrome icons in pill chips, one blue primary action, floating search and compose.",
+              "width": 480,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "content": "Page list under an AI promo card, large title type, monochrome icons in pill chips, one blue primary action, floating search and compose.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "qdJvs",
+              "x": 1504,
+              "y": 1536,
+              "name": "Limit — the promo card takes a third of the screen and the list holds two rows, so row rhythm is not observable. The pixlpin footer is not part of the app.",
+              "width": 480,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "content": "Limit — the promo card takes a third of the screen and the list holds two rows, so row rhythm is not observable. The pixlpin footer is not part of the app.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "W7hAou",
+              "x": 1504,
+              "y": 1578,
+              "name": "Source — Pixlpin, Notion iOS · 1179 × 2650 · accessed 2026-12-15 · signed in",
+              "width": 480,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "content": "Source — Pixlpin, Notion iOS · 1179 × 2650 · accessed 2026-12-15 · signed in",
               "textGrowth": "fixed-width"
             }
           ]
