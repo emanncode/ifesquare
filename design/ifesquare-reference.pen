@@ -12,15 +12,15 @@
           "x": -734,
           "y": 47,
           "name": "Reference library",
-          "layout": "vertical",
-          "padding": [
-            56,
-            64
-          ],
+          "width": 4272,
+          "height": 3768,
+          "layout": "none",
           "children": [
             {
               "type": "frame",
               "id": "YJIrM",
+              "x": 64,
+              "y": 56,
               "name": "Title plate",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -58,6 +58,8 @@
             {
               "type": "frame",
               "id": "tOo0W",
+              "x": 64,
+              "y": 244,
               "name": "Navigation",
               "layout": "vertical",
               "gap": 18,
@@ -288,6 +290,8 @@
             {
               "type": "frame",
               "id": "VBLj1",
+              "x": 64,
+              "y": 1558,
               "name": "Ledger and history",
               "layout": "vertical",
               "gap": 18,
@@ -612,6 +616,8 @@
             {
               "type": "frame",
               "id": "HbWmo",
+              "x": 1360,
+              "y": 244,
               "name": "Import",
               "layout": "vertical",
               "gap": 18,
@@ -1022,6 +1028,8 @@
             {
               "type": "frame",
               "id": "nKArW",
+              "x": 1360,
+              "y": 1613,
               "name": "Catalog",
               "layout": "vertical",
               "gap": 18,
@@ -1166,6 +1174,8 @@
             {
               "type": "frame",
               "id": "yvBmR",
+              "x": 2796,
+              "y": 244,
               "name": "Reports",
               "layout": "vertical",
               "gap": 18,
@@ -1396,6 +1406,8 @@
             {
               "type": "frame",
               "id": "CVKR0",
+              "x": 2796,
+              "y": 1110,
               "name": "Findings",
               "layout": "vertical",
               "gap": 18,
@@ -1626,6 +1638,8 @@
             {
               "type": "frame",
               "id": "iGVkq",
+              "x": 2796,
+              "y": 2158,
               "name": "Settings and states",
               "layout": "vertical",
               "gap": 18,
@@ -1942,6 +1956,8 @@
             {
               "type": "frame",
               "id": "z4vFL",
+              "x": 1360,
+              "y": 2805,
               "name": "Landing",
               "layout": "vertical",
               "gap": 18,
@@ -2086,6 +2102,8 @@
             {
               "type": "frame",
               "id": "FPryb",
+              "x": 2796,
+              "y": 3291,
               "name": "Gaps",
               "layout": "vertical",
               "gap": 18,
