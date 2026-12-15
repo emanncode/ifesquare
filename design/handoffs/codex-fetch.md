@@ -65,6 +65,18 @@ not-found result.
 5. shop/ops utility — Shopify admin mobile, Square Dashboard, Lightspeed. Try SaaSFrame and
    the product's public admin pages. App-store listings are forbidden.
 
+   The first attempt at direction 5 stalled on vendor sites that gate or JS-load their help
+   images. Widen the ladder rather than repeating it. Any real admin or ops screen from a
+   shop, inventory, order or point-of-sale product qualifies — the direction is "shop/ops
+   utility", not three named apps. Worth trying, in order:
+   - Square and Lightspeed help articles rendered in a browser, capturing the embedded
+     screenshot itself (not the surrounding article).
+   - WooCommerce, Odoo, ERPNext or Medusa admin screens published in their own docs or demo
+     pages.
+   - Pixlpin's shop and business category, if it carries one.
+   A help-doc screenshot is acceptable when it shows the real product UI. An annotated
+   walkthrough image with arrows and captions drawn over it is not.
+
 Each screen must show a list of items AND at least two controls (button, input, toggle).
 Phone screens preferred. Save at the highest width the source serves; 480 px is acceptable
 for anatomy, but say the width. Do not crop, upscale or edit. Open the image before saving
