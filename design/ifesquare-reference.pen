@@ -2292,7 +2292,7 @@
           "x": 0,
           "y": 0,
           "name": "Foundations evidence board",
-          "width": 2848,
+          "width": 3168,
           "height": 1700,
           "layout": "none",
           "children": [
@@ -2369,22 +2369,8 @@
             },
             {
               "type": "text",
-              "id": "M9n8F",
-              "x": 64,
-              "y": 340,
-              "name": "Not yet captured. Try SaaSFrame first; Pixlpin has no business-tool screens.",
-              "width": 480,
-              "fill": "#16181D",
-              "fontFamily": "Inter",
-              "fontSize": 17,
-              "fontWeight": "600",
-              "content": "Not yet captured. Try SaaSFrame first; Pixlpin has no business-tool screens.",
-              "textGrowth": "fixed-width"
-            },
-            {
-              "type": "text",
               "id": "PvH4R",
-              "x": 624,
+              "x": 944,
               "y": 220,
               "name": "DIRECTION 2",
               "width": 480,
@@ -2399,7 +2385,7 @@
             {
               "type": "text",
               "id": "AALHV",
-              "x": 624,
+              "x": 944,
               "y": 244,
               "name": "Calm consumer finance",
               "width": 480,
@@ -2413,7 +2399,7 @@
             {
               "type": "text",
               "id": "mlghz",
-              "x": 624,
+              "x": 944,
               "y": 286,
               "name": "Monzo, Revolut, Wise.",
               "width": 480,
@@ -2427,7 +2413,7 @@
             {
               "type": "frame",
               "id": "h47MA",
-              "x": 624,
+              "x": 944,
               "y": 340,
               "name": "Monzo capture",
               "width": 480,
@@ -2443,7 +2429,7 @@
             {
               "type": "text",
               "id": "bDFQf",
-              "x": 624,
+              "x": 944,
               "y": 1440,
               "name": "Monzo — iOS home",
               "width": 480,
@@ -2457,7 +2443,7 @@
             {
               "type": "text",
               "id": "OxcMt",
-              "x": 624,
+              "x": 944,
               "y": 1468,
               "name": "Account cards, activity list, add-money and card controls, search, bottom navigation.",
               "width": 480,
@@ -2471,7 +2457,7 @@
             {
               "type": "text",
               "id": "nhmLQ",
-              "x": 624,
+              "x": 944,
               "y": 1512,
               "name": "Limit — 480 px is Pixlpin's maximum; anatomy is readable, exact measurement is limited.",
               "width": 480,
@@ -2485,7 +2471,7 @@
             {
               "type": "text",
               "id": "g9nLW",
-              "x": 624,
+              "x": 944,
               "y": 1546,
               "name": "Source — Pixlpin, screen 01M4Z1E4EZJ2X8CR8CK9JRXVFZ · 2026-12-15 · signed in",
               "width": 480,
@@ -2499,7 +2485,7 @@
             {
               "type": "text",
               "id": "Eo28A",
-              "x": 1184,
+              "x": 1504,
               "y": 220,
               "name": "DIRECTION 3",
               "width": 480,
@@ -2514,7 +2500,7 @@
             {
               "type": "text",
               "id": "kFbKH",
-              "x": 1184,
+              "x": 1504,
               "y": 244,
               "name": "Editorial / typographic",
               "width": 480,
@@ -2528,7 +2514,7 @@
             {
               "type": "text",
               "id": "hbm5I",
-              "x": 1184,
+              "x": 1504,
               "y": 286,
               "name": "Notion, Things, Craft.",
               "width": 480,
@@ -2542,7 +2528,7 @@
             {
               "type": "text",
               "id": "R2rGp",
-              "x": 1184,
+              "x": 1504,
               "y": 340,
               "name": "Not yet captured. Try Pixlpin, then the product's public pages.",
               "width": 480,
@@ -2556,7 +2542,7 @@
             {
               "type": "text",
               "id": "iVsNM",
-              "x": 1744,
+              "x": 2064,
               "y": 220,
               "name": "DIRECTION 4",
               "width": 480,
@@ -2571,7 +2557,7 @@
             {
               "type": "text",
               "id": "iYVn8",
-              "x": 1744,
+              "x": 2064,
               "y": 244,
               "name": "Bold high contrast",
               "width": 480,
@@ -2585,7 +2571,7 @@
             {
               "type": "text",
               "id": "B3dsL",
-              "x": 1744,
+              "x": 2064,
               "y": 286,
               "name": "Gumroad, Cash App.",
               "width": 480,
@@ -2599,7 +2585,7 @@
             {
               "type": "text",
               "id": "tS6Dd",
-              "x": 1744,
+              "x": 2064,
               "y": 340,
               "name": "Not yet captured. Try Pixlpin, then public pages.",
               "width": 480,
@@ -2613,7 +2599,7 @@
             {
               "type": "text",
               "id": "fw6jZ",
-              "x": 2304,
+              "x": 2624,
               "y": 220,
               "name": "DIRECTION 5",
               "width": 480,
@@ -2628,7 +2614,7 @@
             {
               "type": "text",
               "id": "plvwz",
-              "x": 2304,
+              "x": 2624,
               "y": 244,
               "name": "Shop / ops utility",
               "width": 480,
@@ -2642,7 +2628,7 @@
             {
               "type": "text",
               "id": "ywWIl",
-              "x": 2304,
+              "x": 2624,
               "y": 286,
               "name": "Shopify admin, Square Dashboard, Lightspeed.",
               "width": 480,
@@ -2656,7 +2642,7 @@
             {
               "type": "text",
               "id": "ijykY",
-              "x": 2304,
+              "x": 2624,
               "y": 340,
               "name": "Not yet captured. Try SaaSFrame and public admin pages.",
               "width": 480,
@@ -2665,6 +2651,92 @@
               "fontSize": 17,
               "fontWeight": "600",
               "content": "Not yet captured. Try SaaSFrame and public admin pages.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "jsfhG",
+              "x": 64,
+              "y": 340,
+              "name": "Stripe capture",
+              "width": 800,
+              "height": 607,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "references/f1-stripe-dashboard.png",
+                "mode": "cover"
+              },
+              "clip": true
+            },
+            {
+              "type": "text",
+              "id": "oCMFY",
+              "x": 64,
+              "y": 971,
+              "name": "Stripe — Payments list, desktop dashboard",
+              "width": 800,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 17,
+              "fontWeight": "600",
+              "content": "Stripe — Payments list, desktop dashboard",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "wyrb5",
+              "x": 64,
+              "y": 999,
+              "name": "Dense table with status chips, filter tabs, primary action, search, side navigation, pagination. Every row carries a status word plus a glyph.",
+              "width": 800,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "content": "Dense table with status chips, filter tabs, primary action, search, side navigation, pagination. Every row carries a status word plus a glyph.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "SnSV7",
+              "x": 64,
+              "y": 1063,
+              "name": "Limit — desktop layout, so its type and spacing describe an expanded view, not a 440 pt phone. Use it for table density and status treatment only.",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "content": "Limit — desktop layout, so its type and spacing describe an expanded view, not a 440 pt phone. Use it for table density and status treatment only.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Z0lHl",
+              "x": 64,
+              "y": 1131,
+              "name": "Source — SaaSFrame, Payments · 1600 × 1213 · 2026-12-15 · signed in",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "content": "Source — SaaSFrame, Stripe Payments Dashboard · saasframe.io/examples/stripe-payments-dashboard · 1600 × 1213 · accessed 2026-12-15",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "YYDsp",
+              "x": 64,
+              "y": 1097,
+              "name": "Stripe limits",
+              "width": 800,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "fontWeight": "normal",
+              "content": "Capture is from August 2023, so Stripe may have changed it since. Descriptions and customers are blurred by the source, and a SaaSFrame chip sits over the header.",
               "textGrowth": "fixed-width"
             }
           ]
