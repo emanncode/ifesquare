@@ -30,8 +30,10 @@ What the screen must show: a list of items AND at least two controls (button, in
 so type scale, spacing rhythm, corner radius, dividers and icon weight are all visible.
 
 Rules:
-- Shipped product UI only. No app-store listing, no store product page, no marketing mockup,
-  no Dribbble concept shot.
+- Shipped product UI only. No store product page, no marketing mockup, no concept shot.
+  An app-store listing screenshot is allowed only as a last resort and only when it is an
+  unframed, un-annotated in-app screen: label it a vendor capture, and say so in the report.
+  It cannot be the only reference for a decision or more than half of a set.
 - Phone screens preferred (this product is a 440 pt iPhone PWA). If you take a desktop screen,
   say so and use it only for colour and type evidence.
 - Save the image at the highest width the source serves. Do not crop, upscale or edit.
@@ -74,8 +76,9 @@ Do not repeat the same three URLs. Try, in order:
    4. Shopify admin screens anywhere the real UI is shown, not a store listing.
 
 A help-doc screenshot is acceptable when it shows the real product UI. An annotated
-walkthrough image with arrows and captions drawn over it is not. An app-store listing is
-forbidden.
+walkthrough image with arrows and captions drawn over it is not. An app-store listing
+screenshot is allowed only as a last resort and only when it is an unframed, un-annotated
+in-app screen — label it a vendor capture.
 
 The screen must show a list of items AND at least two controls (button, input, toggle).
 Phone screens preferred. Save at the highest width the source serves, and say the width:
@@ -129,9 +132,11 @@ proportions can be measured. If nothing that wide exists, save the widest you fi
 ## Source rules
 
 - Free sources only. No subscription, no trial that asks for payment details.
-- Order: Pixlpin, then SaaSFrame, Pinterest, Dribbble, Mobbin free tier, Refero, Nicelydone,
-  Figma Community, Behance, then public product pages and live apps.
-- Never app-store listings, store product pages, or screenshot packs.
+- Order by rank: live product; shipped-screen galleries (consumer patterns start with
+  Pixlpin, business tooling with SaaSFrame, then Pinterest, Dribbble, Refero, Nicelydone);
+  app-store listing screenshots last and only as unframed, un-annotated in-app screens
+  labelled vendor captures; concept work (Figma Community, Behance) never as shipped UI.
+- Never store product pages or screenshot packs.
 - Browse signed in. Note whether a page was gated.
 - Save the image at the highest width the source serves. Do not upscale, crop, or edit.
   Keep the original file type.
