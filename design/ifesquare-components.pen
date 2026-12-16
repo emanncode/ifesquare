@@ -17,7 +17,7 @@
           "fontFamily": "Inter",
           "fontSize": 28,
           "fontWeight": "bold",
-          "content": "IfeSquare — approved foundations",
+          "content": "IfeSquare — foundations",
           "textGrowth": "fixed-width"
         },
         {
@@ -31,7 +31,7 @@
           "fontFamily": "Inter",
           "fontSize": 15,
           "fontWeight": "normal",
-          "content": "Owner approved all foundation families 01–07 on 2026-12-16, including pill-shaped buttons and circular icon-only controls, and functional-only motion defaults (Option A). The approved foundation board sits below. Next: the leading component set (10–20 components), each from 3–5 references.",
+          "content": "Approved foundation values: colour roles, type, spacing, radius and border, elevation, icons, motion. Usage rules sit with each family. Reference captures and provenance live in ifesquare-reference.pen.",
           "textGrowth": "fixed-width"
         },
         {
@@ -39,7 +39,7 @@
           "id": "t2nu6J",
           "x": 64,
           "y": 220,
-          "name": "Foundations — approved 2026-12-16",
+          "name": "Foundations — approved",
           "width": 1680,
           "fill": "#F8F8F6",
           "layout": "vertical",
@@ -49,7 +49,7 @@
             {
               "type": "frame",
               "id": "E5VPCV",
-              "name": "Proposal header",
+              "name": "Header",
               "width": "fill_container",
               "gap": 40,
               "children": [
@@ -64,124 +64,37 @@
                     {
                       "type": "text",
                       "id": "o7T2z2",
-                      "name": "Overline — in review",
+                      "name": "Overline",
                       "fill": "#665DEF",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "700",
                       "letterSpacing": 0.8,
-                      "content": "IFESQUARE  ·  FOUNDATIONS VALUES  ·  APPROVED 2026-12-16"
+                      "content": "IFESQUARE  ·  FOUNDATIONS  ·  APPROVED 2026-12-16"
                     },
                     {
                       "type": "text",
                       "id": "QAvn0",
-                      "name": "Title — proposed values",
+                      "name": "Title",
                       "fill": "#151515",
                       "fontFamily": "Inter",
                       "fontSize": 36,
                       "fontWeight": "700",
                       "lineHeight": 1.15,
-                      "content": "Foundations — approved values"
+                      "content": "Foundations"
                     },
                     {
                       "type": "text",
                       "id": "xH6Ao",
-                      "name": "Status line",
+                      "name": "Usage note",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 14,
                       "fontWeight": "normal",
                       "lineHeight": 1.5,
-                      "content": "Approved by the owner 2026-12-16 — families 01–07, motion Option A. Built value-by-value from the five captures, not adopted from one direction. Radius 04 revised on approval: buttons are pills and icon-only buttons are circular. Values match the Notion Design Record section C. Measurements are in source pixels from the captures; target is the 440 pt phone-first PWA. Full measurements: docs/tech-logs/2026-12-16.md.",
+                      "content": "Approved foundation values for IfeSquare's phone-first PWA at 440 pt. Each family lists its values and usage rules. Reference captures and provenance live in ifesquare-reference.pen.",
                       "textGrowth": "fixed-width"
-                    }
-                  ]
-                },
-                {
-                  "type": "frame",
-                  "id": "H24fw",
-                  "name": "Five captures key",
-                  "width": 440,
-                  "layout": "vertical",
-                  "gap": 4,
-                  "children": [
-                    {
-                      "type": "text",
-                      "id": "m89LL",
-                      "name": "Key heading",
-                      "fill": "#665DEF",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "700",
-                      "letterSpacing": 0.8,
-                      "content": "THE FIVE CAPTURES"
-                    },
-                    {
-                      "type": "text",
-                      "id": "G83UJ",
-                      "name": "Key — f1",
-                      "fill": "#151515",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "f1  Stripe Payments — dense data tool"
-                    },
-                    {
-                      "type": "text",
-                      "id": "KShZe",
-                      "name": "Key — f2",
-                      "fill": "#151515",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "f2  Monzo iOS — calm consumer finance"
-                    },
-                    {
-                      "type": "text",
-                      "id": "f9yUNX",
-                      "name": "Key — f3",
-                      "fill": "#151515",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "f3  Notion iOS Home — editorial / typographic"
-                    },
-                    {
-                      "type": "text",
-                      "id": "P4vgf",
-                      "name": "Key — f4",
-                      "fill": "#151515",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "f4  Gumroad Products — bold high contrast"
-                    },
-                    {
-                      "type": "text",
-                      "id": "ne0F0",
-                      "name": "Key — f5",
-                      "fill": "#151515",
-                      "fontFamily": "Inter",
-                      "fontSize": 12,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "f5  Lightspeed count — shop / ops utility"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Qvj9D",
-                      "name": "Key footer",
-                      "fill": "#6B7078",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "normal",
-                      "lineHeight": 1.45,
-                      "content": "Images and provenance sit on the Foundations evidence page."
                     }
                   ]
                 }
@@ -220,31 +133,20 @@
                       "fontWeight": "700",
                       "content": "01 · Colour roles",
                       "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "pTYq9",
-                      "name": "In-review tag",
-                      "fill": "#665DEF",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "700",
-                      "letterSpacing": 0.5,
-                      "content": "APPROVED · 2026-12-16"
                     }
                   ]
                 },
                 {
                   "type": "text",
                   "id": "g5vVgB",
-                  "name": "Colour citation",
+                  "name": "Colour usage",
                   "width": "fill_container",
                   "fill": "#5B5F66",
                   "fontFamily": "Inter",
                   "fontSize": 12,
                   "fontWeight": "normal",
                   "lineHeight": 1.45,
-                  "content": "Surface and ink from Notion + Monzo; action, success and destructive pairs from Stripe; info from Monzo; border from Stripe / Monzo / Notion. Warning and focus are derived — no warning state or focus ring appears in the five static captures.",
+                  "content": "Role tokens for surfaces, text, actions and status. Status fills pair only with the darker inks listed; all text pairs pass WCAG AA (4.5:1).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -343,7 +245,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f3 canvas · f1/f3 cards",
+                          "content": "App background and cards",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -464,7 +366,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f2 ink · AA on canvas ≥ 4.7:1",
+                          "content": "AA on canvas ≥ 4.7:1",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -552,7 +454,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f1 primary + active nav",
+                          "content": "Primary actions and active nav",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -640,7 +542,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f1 succeeded chip",
+                          "content": "Success chips and status",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -728,7 +630,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "Derived — no warning UI in captures; amber from f3",
+                          "content": "Needs-check chips and status",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -816,7 +718,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f1 failed chip",
+                          "content": "Failed chips and destructive actions",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -904,7 +806,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f2 info blue #1C8EB1",
+                          "content": "Info chips and notices",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -1007,7 +909,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "Strong #C3C5C3 (derived)",
+                          "content": "Strong #C3C5C3",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -1020,7 +922,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "f2 rule · f3 chip · f1 border",
+                          "content": "Inputs, cards and dividers",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -1110,7 +1012,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "Offset 2px · derived",
+                          "content": "Offset 2px",
                           "textGrowth": "fixed-width"
                         },
                         {
@@ -1123,7 +1025,7 @@
                           "fontSize": 11,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "No focus state in captures",
+                          "content": "Keyboard focus on controls",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -1315,31 +1217,20 @@
                           "fontWeight": "700",
                           "content": "02 · Type scale and weights",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "nLLeZ",
-                          "name": "In-review tag",
-                          "fill": "#665DEF",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED · 2026-12-16"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "Ca4GC",
-                      "name": "Type citation",
+                      "name": "Type usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Inter Variable — already bundled in the frontend. Notion's large-title + label hierarchy; Gumroad 700 headings; Stripe, Lightspeed and Monzo neutral sans UI. Only weights 400 / 500 / 600 / 700. Tabular numerals for money and quantities. Notion's serif display is not proposed (a second font for one greeting).",
+                      "content": "Inter Variable · weights 400 / 500 / 600 / 700. Use only the sizes listed. Tabular numerals for money and quantities.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -1753,31 +1644,20 @@
                           "fontWeight": "700",
                           "content": "03 · Spacing scale",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "kFGzQ",
-                          "name": "In-review tag",
-                          "fill": "#665DEF",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED · 2026-12-16"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "x73AM8",
-                      "name": "Spacing citation",
+                      "name": "Spacing usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "4-point base grid. Evidence: Stripe's dense 42px rows and tight cell padding; Notion's ≈44pt rows and ≈20pt side margins; Monzo's 20px margin at 480 wide (≈18px at 440); Lightspeed's compact control gaps. Bars are drawn ×4 to read at review size.",
+                      "content": "4-point spacing scale. Bars are drawn ×4 for legibility.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -2196,31 +2076,20 @@
                           "fontWeight": "700",
                           "content": "04 · Radius and border",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "zr3gI",
-                          "name": "In-review tag",
-                          "fill": "#665DEF",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED · 2026-12-16"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "RSALc",
-                      "name": "Radius citation",
+                      "name": "Radius usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Notion's blue button corner is ≈17 source px at 3× (≈5.7pt); Stripe's button is 4px; Gumroad's ≈1–2px at 2×; Lightspeed's ≈2–3px. Monzo's Upgrade, Add money and Card buttons are pills, its + and avatar are circular; Notion's search, compose and close icon buttons are circular, its Home tab and Ask AI field are pills. Notion's card reads roughly 10–12pt (approx.; gradient noise prevents an exact scan); Monzo's cards ≈22–28px at 480 wide. Approved: buttons are pills; icon-only buttons are circular; text inputs and selects 6px; cards 16px; sheets 24px.",
+                      "content": "Buttons are pills; icon-only buttons are circular. Text inputs and selects 6px; cards 16px; bottom sheets and dialogs 24px; chips, filter tabs and avatars pill. Prefer spacing over dividers.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -2558,14 +2427,14 @@
                             {
                               "type": "text",
                               "id": "hQjbW",
-                              "name": "Focus explanation",
+                              "name": "Focus note",
                               "width": "fill_container",
                               "fill": "#5B5F66",
                               "fontFamily": "Inter",
                               "fontSize": 12,
                               "fontWeight": "normal",
                               "lineHeight": 1.4,
-                              "content": "Focus: 2px ring #665DEF, 2px offset — derived from action; no focus state in the captures.",
+                              "content": "Focus: 2px ring #665DEF, 2px offset.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -2575,14 +2444,14 @@
                     {
                       "type": "text",
                       "id": "s112Hp",
-                      "name": "Border note",
+                      "name": "Border usage",
                       "width": "fill_container",
                       "fill": "#6B7078",
                       "fontFamily": "Inter",
                       "fontSize": 11,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Gumroad's rule is 2 source px on a 2880-wide capture, which lands at 1 CSS px at target. Stripe and Notion separate mostly with space, not rules; use dividers sparingly.",
+                      "content": "Use hairlines for cards, inputs and nav tops. Use dividers sparingly.",
                       "textGrowth": "fixed-width"
                     }
                   ]
@@ -2629,31 +2498,20 @@
                           "fontWeight": "700",
                           "content": "05 · Elevation and shadow",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "qGOzj",
-                          "name": "In-review tag",
-                          "fill": "#665DEF",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED · 2026-12-16"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "ZkePK",
-                      "name": "Elevation citation",
+                      "name": "Elevation usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Stripe, Lightspeed and Monzo are flat with borders or spacing. Notion's white card lifts with a soft diffuse shade: measured ≈240 on a ≈247 ground (about 3% at peak), fading over about 10pt at 3×. Lightspeed dims its list behind an open panel — the only overlay evidence.",
+                      "content": "Flat by default. Use shadow only when an element floats above content: Raised for menus and toasts, Sheet for bottom sheets and dialogs.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -2936,7 +2794,7 @@
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Use shadow only when an element floats above content. Cards, rows and inputs stay flat with a hairline or with space. Shadow values are derived approximations of Notion's measured shade; exact rendering is checked at component stage.",
+                          "content": "Cards, rows and inputs stay flat with a 1px hairline or spacing. Never use shadow for decoration.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -2976,31 +2834,20 @@
                           "fontWeight": "700",
                           "content": "06 · Icon set and weight",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "eQj9m",
-                          "name": "In-review tag",
-                          "fill": "#665DEF",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED · 2026-12-16"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "kvl5W",
-                      "name": "Icons citation",
+                      "name": "Icons usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 12,
                       "fontWeight": "normal",
                       "lineHeight": 1.45,
-                      "content": "Style is fixed by the recorded design rule: Font Awesome Free Classic Solid — fill glyphs only, no outline, duotone or brand icons. Sizes come from the five captures' density: Stripe's table glyphs are compact; the Notion home tab glyph's dark band is 44px at 3× (≈15pt), consistent with a ≈20pt frame; Lightspeed controls are compact.",
+                      "content": "Font Awesome Free Classic Solid, fill style only — no outline, duotone or brand icons.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -3165,7 +3012,7 @@
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.4,
-                          "content": "No decorative emoji in routine controls. Verify each glyph exists in Font Awesome Free at the component sweep.",
+                          "content": "No decorative emoji in routine controls. Every glyph must exist in Font Awesome Free.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -3205,24 +3052,13 @@
                           "fontWeight": "700",
                           "content": "07 · Motion",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "q2If68",
-                          "name": "In-review tag",
-                          "fill": "#6B4A00",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "APPROVED 2026-12-16 · OPTION A"
                         }
                       ]
                     },
                     {
                       "type": "frame",
                       "id": "EsOad",
-                      "name": "No evidence tag",
+                      "name": "Motion tag",
                       "fill": "#FBE7B2",
                       "cornerRadius": 999,
                       "padding": 8,
@@ -3231,27 +3067,27 @@
                         {
                           "type": "text",
                           "id": "G7WkwE",
-                          "name": "No evidence tag text",
+                          "name": "Motion tag text",
                           "fill": "#6B4A00",
                           "fontFamily": "Inter",
                           "fontSize": 10,
                           "fontWeight": "700",
                           "letterSpacing": 0.4,
-                          "content": "FUNCTIONAL DEFAULTS · NO MOTION EVIDENCE IN CAPTURES"
+                          "content": "FUNCTIONAL DEFAULTS ONLY"
                         }
                       ]
                     },
                     {
                       "type": "text",
                       "id": "sMvkj",
-                      "name": "Motion status",
+                      "name": "Motion usage",
                       "width": "fill_container",
                       "fill": "#5B5F66",
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal",
                       "lineHeight": 1.5,
-                      "content": "All five captures are static PNGs — none shows timing, easing or a transition. The owner chose Option A on 2026-12-16: functional-only defaults, not claimed as derived from a capture.",
+                      "content": "Use functional-only transitions; no decorative motion. Remove non-essential motion under reduced motion.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -3268,107 +3104,30 @@
                         {
                           "type": "text",
                           "id": "zGhhE",
-                          "name": "Option A heading",
+                          "name": "Defaults heading",
                           "fill": "#665DEF",
                           "fontFamily": "Inter",
                           "fontSize": 10,
                           "fontWeight": "700",
                           "letterSpacing": 0.5,
-                          "content": "OPTION A · APPROVED 2026-12-16"
+                          "content": "TRANSITION DEFAULTS"
                         },
                         {
                           "type": "text",
                           "id": "YRNOM",
-                          "name": "Option A text",
+                          "name": "Defaults text",
                           "width": "fill_container",
                           "fill": "#5B5F66",
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "Approve functional-only defaults: 120ms state change, 180ms small enter/exit, 240ms sheet/dialog; ease-out cubic-bezier(0.2, 0, 0, 1); honour prefers-reduced-motion by removing non-essential motion; no decorative loops.",
-                          "textGrowth": "fixed-width"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "lt6Zl",
-                      "name": "Option B — evidence first",
-                      "width": "fill_container",
-                      "fill": "#F8F8F6",
-                      "cornerRadius": 10,
-                      "layout": "vertical",
-                      "gap": 4,
-                      "padding": 12,
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "T0ncg",
-                          "name": "Option B heading",
-                          "fill": "#5B5F66",
-                          "fontFamily": "Inter",
-                          "fontSize": 10,
-                          "fontWeight": "700",
-                          "letterSpacing": 0.5,
-                          "content": "OPTION B · NOT TAKEN"
-                        },
-                        {
-                          "type": "text",
-                          "id": "j9EMq",
-                          "name": "Option B text",
-                          "width": "fill_container",
-                          "fill": "#5B5F66",
-                          "fontFamily": "Inter",
-                          "fontSize": 12,
-                          "fontWeight": "normal",
-                          "lineHeight": 1.45,
-                          "content": "Collect live motion evidence (rank-1 live products, short screen recordings) before deciding. Not taken; the functional defaults above stand until live motion evidence warrants a change.",
+                          "content": "120ms state change · 180ms small enter/exit · 240ms sheet/dialog · ease-out cubic-bezier(0.2, 0, 0, 1) · honour prefers-reduced-motion by removing non-essential motion · no decorative loops.",
                           "textGrowth": "fixed-width"
                         }
                       ]
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "type": "frame",
-              "id": "tZE32",
-              "name": "Next step strip",
-              "width": "fill_container",
-              "stroke": "#DCDFDD",
-              "strokeWidth": 1,
-              "fill": "#FFFFFF",
-              "cornerRadius": 16,
-              "gap": 28,
-              "padding": 22,
-              "children": [
-                {
-                  "type": "text",
-                  "id": "LjIRM",
-                  "name": "Next step label",
-                  "width": 110,
-                  "fill": "#665DEF",
-                  "fontFamily": "Inter",
-                  "fontSize": 11,
-                  "fontWeight": "700",
-                  "letterSpacing": 0.6,
-                  "content": "NEXT STEP",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "m1wue",
-                  "name": "Next step text",
-                  "width": "fill_container",
-                  "fill": "#5B5F66",
-                  "fontFamily": "Inter",
-                  "fontSize": 13,
-                  "fontWeight": "normal",
-                  "lineHeight": 1.5,
-                  "content": "Foundations approved 2026-12-16 and moved into this file (ifesquare-components.pen). Next: the leading component set (10–20 components), each from 3–5 references, then screens.",
-                  "textGrowth": "fixed-width"
                 }
               ]
             }
