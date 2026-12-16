@@ -51,52 +51,52 @@ Acceptance test: five files, five different products, five different visual dire
 
 ---
 
-## Pass 1b — the last two directions
+## Pass 1c — direction 5 only
 
-Run this only after Pass 1. Directions 1, 2 and 3 are admitted: Stripe (SaaSFrame), Monzo (Pixlpin) and Notion (Pixlpin). Do not re-fetch them.
+Directions 1, 2, 3 and 4 are captured and admitted: Stripe, Monzo, Notion, Gumroad. Do not re-fetch any of them. Only direction 5 is open. Paste the block below.
 
 ```
-Three of the five directions are already captured. Fetch the last two. Do not stop after one.
-The pass is complete only when both files exist, or both directions have a documented
+Four of the five directions are captured. Fetch only direction 5: shop / ops utility.
+
+The pass is complete only when one qualifying file exists, or direction 5 has a documented
 not-found result.
 
-4. bold high contrast — Gumroad, Cash App. Pixlpin first, then the product's public pages.
-   Look for saturated colour fields, heavy type, high-contrast surfaces.
-5. shop/ops utility — Shopify admin mobile, Square Dashboard, Lightspeed. Try SaaSFrame and
-   the product's public admin pages. App-store listings are forbidden.
+5. shop/ops utility — a real admin or operations screen from a shop, inventory, order or
+   point-of-sale product. The direction is "shop/ops utility", not three named apps.
 
-   The first attempt at direction 5 stalled on vendor sites that gate or JS-load their help
-   images. Widen the ladder rather than repeating it. Any real admin or ops screen from a
-   shop, inventory, order or point-of-sale product qualifies — the direction is "shop/ops
-   utility", not three named apps. Worth trying, in order:
-   - Square and Lightspeed help articles rendered in a browser, capturing the embedded
-     screenshot itself (not the surrounding article).
-   - WooCommerce, Odoo, ERPNext or Medusa admin screens published in their own docs or demo
-     pages.
-   - Pixlpin's shop and business category, if it carries one.
-   A help-doc screenshot is acceptable when it shows the real product UI. An annotated
-   walkthrough image with arrows and captions drawn over it is not.
+The first attempt stalled on vendor sites that gate or JavaScript-load their help images.
+Do not repeat the same three URLs. Try, in order:
+   1. Square or Lightspeed help articles rendered in the browser, capturing the embedded
+      screenshot itself rather than the article around it.
+   2. WooCommerce, Odoo, ERPNext or Medusa admin screens published in their own docs or
+      demo pages.
+   3. Pixlpin's shop and business category, if it carries one.
+   4. Shopify admin screens anywhere the real UI is shown, not a store listing.
 
-Each screen must show a list of items AND at least two controls (button, input, toggle).
-Phone screens preferred. Save at the highest width the source serves; 480 px is acceptable
-for anatomy, but say the width. Do not crop, upscale or edit. Open the image before saving
-and confirm it is the app screen.
+A help-doc screenshot is acceptable when it shows the real product UI. An annotated
+walkthrough image with arrows and captions drawn over it is not. An app-store listing is
+forbidden.
 
-Name files: f4-<app>.png, f5-<app>.png.
+The screen must show a list of items AND at least two controls (button, input, toggle).
+Phone screens preferred. Save at the highest width the source serves, and say the width:
+880 px or wider is much more useful than 480 px, because it lets type and spacing be
+measured. Do not crop, upscale or edit. Open the image before saving and confirm it is the
+app screen.
 
-Report a table with one row per file: file, source page URL, app, platform, visible size,
-access date, signed in, what is visible, limit.
+Name the file: f5-<app>.png
 
-The source page URL is required. A file without it cannot be admitted, because the board has
-to record where the evidence came from. If you reached a screen from a gallery, give the exact
-gallery page you were on, not the gallery's front page.
+Report a table with one row for the file: file, source page URL, app, platform, visible
+size, access date, signed in, what is visible, limit.
 
-For any direction with no qualifying file, report the exact site, query, access state and
-date. "Checked and did not save" is not a not-found result. Do not substitute a second
-screen from the same app. Do not design anything, edit other files, or write to Notion or git.
+The source page URL is required. A file without it cannot be admitted.
+
+If no qualifying screen is found, report the exact site, query, access state and date for
+every attempt. "Checked and did not save" is not a not-found result. Do not substitute a
+second screen from another direction or a second screen from an already-admitted app. Do not
+design anything, edit other files, or write to Notion or git.
 ```
 
-Acceptance test: two new files from two different products, or two documented not-founds with the site, query, access state and date. A checked gallery that produced no file is not a not-found result.
+Acceptance test: one new file from a shop/ops product with a list plus at least two controls, or a documented not-found with the site, query, access state and date for each attempt.
 
 ---
 
