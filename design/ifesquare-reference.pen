@@ -2316,12 +2316,12 @@
               "x": 64,
               "y": 110,
               "name": "One of five shipped directions accepted. Four open. Values are chosen only after all five are reviewed; this page is evidence, not an approved foundation.",
-              "width": 1400,
+              "width": 3200,
               "fill": "#5B5F66",
               "fontFamily": "Inter",
               "fontSize": 14,
               "fontWeight": "normal",
-              "content": "Five of five shipped directions captured. Values are chosen only after the whole set is reviewed; this page is evidence, not an approved foundation.",
+              "content": "Five of five shipped directions captured. Built value-by-value from any or all five directions, not adopted wholesale from one (owner, 2026-12-16). Values are chosen only after the whole set is reviewed; this page is evidence, not an approved foundation.",
               "textGrowth": "fixed-width"
             },
             {
