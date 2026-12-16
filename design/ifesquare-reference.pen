@@ -2321,7 +2321,7 @@
               "fontFamily": "Inter",
               "fontSize": 14,
               "fontWeight": "normal",
-              "content": "Four of five shipped directions accepted. Direction 5 open. Values are chosen only after all five are reviewed; this page is evidence, not an approved foundation.",
+              "content": "Five of five shipped directions captured. Values are chosen only after the whole set is reviewed; this page is evidence, not an approved foundation.",
               "textGrowth": "fixed-width"
             },
             {
@@ -2615,14 +2615,14 @@
               "type": "text",
               "id": "ijykY",
               "x": 2944,
-              "y": 340,
+              "y": 741,
               "name": "Not yet captured. Try SaaSFrame and public admin pages.",
               "width": 480,
               "fill": "#16181D",
               "fontFamily": "Inter",
               "fontSize": 17,
               "fontWeight": "600",
-              "content": "Not yet captured. Try SaaSFrame and public admin pages.",
+              "content": "Lightspeed — inventory count, web admin",
               "textGrowth": "fixed-width"
             },
             {
@@ -2867,6 +2867,63 @@
               "fontSize": 11,
               "fontWeight": "normal",
               "content": "Source — Pixlpin, Gumroad dashboard screens · pixlpin.com/apps/gumroad?type=dashboard · 2880 × 2030 · accessed 2026-12-15 · signed in",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "Vbh2B",
+              "x": 2944,
+              "y": 340,
+              "name": "Lightspeed capture",
+              "width": 480,
+              "height": 371,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "references/f5-lightspeed-shop.png",
+                "mode": "cover"
+              }
+            },
+            {
+              "type": "text",
+              "id": "kfH1D",
+              "x": 2944,
+              "y": 777,
+              "name": "Lightspeed description",
+              "width": 480,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Inventory count with expected and counted quantities per row, search and quantity fields, Count button, quick-scan toggle, All/Counted/Uncounted tabs, Pause and Review controls. Main list is dimmed behind a last-counted panel.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Bh2na",
+              "x": 2944,
+              "y": 897,
+              "name": "Lightspeed limit",
+              "width": 480,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Limit — desktop web admin, and the main list is dimmed beside an open panel. Vendor help-article screenshot; use for inventory-list anatomy and control density, not phone layout.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "qo6uS",
+              "x": 2944,
+              "y": 1017,
+              "name": "Lightspeed source",
+              "width": 480,
+              "fill": "#8A8E95",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Source — Lightspeed X-Series help, Performing inventory counts · x-series-support.lightspeedhq.com/hc/en-us/articles/25534036376091 · 1400 × 1082 · accessed 2026-12-16",
               "textGrowth": "fixed-width"
             }
           ]

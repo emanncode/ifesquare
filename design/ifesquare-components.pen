@@ -1,0 +1,41 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "text",
+          "id": "cLBU3",
+          "x": 64,
+          "y": 56,
+          "name": "Title plate",
+          "width": 900,
+          "fill": "#16181D",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "bold",
+          "content": "IfeSquare — components and foundations",
+          "textGrowth": "fixed-width"
+        },
+        {
+          "type": "text",
+          "id": "ELsMA",
+          "x": 64,
+          "y": 112,
+          "name": "Stage note",
+          "width": 900,
+          "fill": "#5B5F66",
+          "fontFamily": "Inter",
+          "fontSize": 15,
+          "fontWeight": "normal",
+          "content": "This file owns approved foundations (colour roles, type, spacing, radius, border, elevation, icon weight) and settled components. Nothing in this file is approved yet. Foundations are on hold until the five captured directions are reviewed and values are approved.",
+          "textGrowth": "fixed-width"
+        }
+      ]
+    }
+  ],
+  "fileToken": "a6ebc6d7-7748-414a-8ef1-f62879099201"
+}

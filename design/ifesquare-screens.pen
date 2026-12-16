@@ -1,0 +1,41 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "text",
+          "id": "eVOoE",
+          "x": 64,
+          "y": 56,
+          "name": "Title plate",
+          "width": 900,
+          "fill": "#16181D",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "bold",
+          "content": "IfeSquare — screens",
+          "textGrowth": "fixed-width"
+        },
+        {
+          "type": "text",
+          "id": "hRfKH",
+          "x": 64,
+          "y": 112,
+          "name": "Stage note",
+          "width": 900,
+          "fill": "#5B5F66",
+          "fontFamily": "Inter",
+          "fontSize": 15,
+          "fontWeight": "normal",
+          "content": "This file owns assembled screens built from approved components only. Nothing in this file is approved yet. Screens are assembled after the components file is settled.",
+          "textGrowth": "fixed-width"
+        }
+      ]
+    }
+  ],
+  "fileToken": "4b9f1a51-aa9c-457e-9d84-bb840d5cacb0"
+}
