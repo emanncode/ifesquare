@@ -121,7 +121,7 @@ calendar and inbox chips, an AI promo card with a close control and a blue prima
 a floating search control, an Ask AI field and a compose button. A pixlpin.com bar sits at
 the bottom of the image.
 
-Use the signed-in Chrome profile. Find the exact Pixlpin screen page, not just the app
+Use your own browser, signed in. Find the exact Pixlpin screen page, not just the app
 category page. Report:
 - the screen page URL and, if Pixlpin shows one, the screen ID
 - how you matched it to this capture
