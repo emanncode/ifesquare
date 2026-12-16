@@ -20350,7 +20350,7 @@
         {
           "type": "frame",
           "id": "NAzZa",
-          "x": 6000,
+          "x": 6060,
           "y": 780,
           "name": "S1c · Sign in error",
           "clip": true,
@@ -20888,7 +20888,7 @@
         {
           "type": "frame",
           "id": "PDNe9",
-          "x": 6550,
+          "x": 6610,
           "y": 780,
           "name": "S2e · Loading",
           "clip": true,
@@ -21418,7 +21418,7 @@
         {
           "type": "frame",
           "id": "BfIW6",
-          "x": 7100,
+          "x": 7160,
           "y": 780,
           "name": "S2f · Error",
           "clip": true,

@@ -103,6 +103,39 @@ Acceptance test: one new file from a shop/ops product with a list plus at least 
 
 ---
 
+## Pass 1d — exact source URL for the Notion capture
+
+No new image is needed. The Notion capture already admitted as `f3-notion.png` came from Pixlpin with the page link left out of the earlier report. This pass recovers that one link. Paste the block below.
+
+```
+Four of the five foundations captures have their source page or screen ID recorded. One is
+missing it: f3-notion.png, the Notion iOS home screen delivered earlier as direction 3
+(editorial/typographic). It is 1179 × 2650 and carries a pixlpin.com watermark.
+
+Find the exact Pixlpin page URL for that capture. Do not fetch a different screen or save
+any new image. If your earlier session or report already contains the URL, check that
+first.
+
+What the capture shows: the Notion iOS home screen with a page list, a Home pill with chat,
+calendar and inbox chips, an AI promo card with a close control and a blue primary action,
+a floating search control, an Ask AI field and a compose button. A pixlpin.com bar sits at
+the bottom of the image.
+
+Use the signed-in Chrome profile. Find the exact Pixlpin screen page, not just the app
+category page. Report:
+- the screen page URL and, if Pixlpin shows one, the screen ID
+- how you matched it to this capture
+- access date and signed-in state
+
+If it cannot be found, report the exact Pixlpin site pages, searches, access state and
+date you tried. "Checked and did not save" is not a not-found result. Do not invent a URL,
+do not save or edit files, do not design anything, do not write to Notion or git.
+```
+
+Acceptance test: one exact Pixlpin screen page URL matched to the capture, or a documented not-found that lists site, search, access state and date.
+
+---
+
 ## Pass 2 — three missing component references
 
 ```
