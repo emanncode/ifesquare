@@ -2389,45 +2389,6 @@
                           "textGrowth": "fixed-width"
                         }
                       ]
-                    },
-                    {
-                      "type": "frame",
-                      "id": "cNHpx",
-                      "name": "Expanded desktop left rail gap plate",
-                      "width": 620,
-                      "fill": "#FFFFFF",
-                      "cornerRadius": 10,
-                      "layout": "vertical",
-                      "gap": 4,
-                      "padding": [
-                        12,
-                        16
-                      ],
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "fCYUY",
-                          "name": "Expanded desktop left rail gap ref",
-                          "fill": "#2F6B4F",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "700",
-                          "letterSpacing": 1.3,
-                          "content": "Expanded desktop left rail"
-                        },
-                        {
-                          "type": "text",
-                          "id": "h9NbFd",
-                          "name": "Expanded desktop left rail gap what",
-                          "width": "fill_container",
-                          "fill": "#8A8E95",
-                          "fontFamily": "Inter",
-                          "fontSize": 14,
-                          "fontWeight": "normal",
-                          "content": "Needed: a shipped desktop app screen showing a persistent left rail beside the content area",
-                          "textGrowth": "fixed-width"
-                        }
-                      ]
                     }
                   ]
                 }
@@ -3252,7 +3213,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 16,
                   "fontWeight": "600",
-                  "content": "19 components · S1–S9 covered · 6 ready · 7 with named gaps · 6 under-referenced",
+                  "content": "19 components · S1–S9 covered · 6 ready · 8 with named gaps · 5 under-referenced",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3453,7 +3414,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R9, R5, R3a, R13, f3",
+                  "content": "References: R8, f3, R9, R5, R3a",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3530,19 +3491,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R13, R13b, f2, f3",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "jv2Ls",
-                  "name": "Navigation — bottom tab bar / left rail gap",
-                  "width": "fill_container",
-                  "fill": "#6B4A00",
-                  "fontFamily": "Inter",
-                  "fontSize": 14,
-                  "fontWeight": "normal",
-                  "content": "Gap: The expanded desktop left rail has no capture; the phone tab bar is covered.",
+                  "content": "References: R13, R13b, f2, R6, R9",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3550,11 +3499,11 @@
                   "id": "yqQ5A",
                   "name": "Navigation — bottom tab bar / left rail status",
                   "width": "fill_container",
-                  "fill": "#6B4A00",
+                  "fill": "#2F6B4F",
                   "fontFamily": "Inter",
                   "fontSize": 12,
                   "fontWeight": "600",
-                  "content": "Status: Gap",
+                  "content": "Status: Ready",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -3696,7 +3645,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: f2, f3, R5, R9",
+                  "content": "References: f2, f3, R3a, R9",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3951,7 +3900,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R6, R7, R3c",
+                  "content": "References: R6, R7, R9",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3963,7 +3912,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: The checkbox control itself and a phone-native selection row are not shown.",
+                  "content": "Gap: No phone-native selection row is captured; checkbox controls appear only in desktop captures (R9).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4040,7 +3989,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: f5, R3c",
+                  "content": "References: f5, R3c, R6, R10",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4052,7 +4001,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: Two references only; a third is needed, preferably phone-native.",
+                  "content": "Gap: No phone-native filter tabs are captured.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4060,11 +4009,11 @@
                   "id": "W05LOY",
                   "name": "Filter tabs / segmented control status",
                   "width": "fill_container",
-                  "fill": "#8F163F",
+                  "fill": "#6B4A00",
                   "fontFamily": "Inter",
                   "fontSize": 12,
                   "fontWeight": "600",
-                  "content": "Status: Under-referenced",
+                  "content": "Status: Gap",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -4129,7 +4078,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: f3, f2, R4, R11, R9",
+                  "content": "References: f3, f2, R4, R11, R12",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4206,7 +4155,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R11, R4, f1, f5",
+                  "content": "References: R11, R4, R6",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4295,7 +4244,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R7, R3d, f1, f4",
+                  "content": "References: R7, f1, R3d",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4461,7 +4410,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R2, R9, f5",
+                  "content": "References: R2, f5, f4, R4",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4473,7 +4422,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: No phone-native product row or card is captured.",
+                  "content": "Gap: No phone-native shipped product row is captured; R4 is concept-grade.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4550,7 +4499,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R3b, R3d",
+                  "content": "References: R3b, R3d, R10",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4562,7 +4511,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: Two references only; error, warning and offline treatments are not shown.",
+                  "content": "Gap: Error and offline treatments are not shown; no phone-native banner is captured.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4570,11 +4519,11 @@
                   "id": "m2kX6",
                   "name": "Inline alert / banner status",
                   "width": "fill_container",
-                  "fill": "#8F163F",
+                  "fill": "#6B4A00",
                   "fontFamily": "Inter",
                   "fontSize": 12,
                   "fontWeight": "600",
-                  "content": "Status: Under-referenced",
+                  "content": "Status: Gap",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -4817,7 +4766,19 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: R5, R3a, f2",
+                  "content": "References: R5, R3a",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "O2Mc1",
+                  "name": "Dialog / bottom sheet gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Two references only; a third reference is needed.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4825,11 +4786,11 @@
                   "id": "gET7j",
                   "name": "Dialog / bottom sheet status",
                   "width": "fill_container",
-                  "fill": "#2F6B4F",
+                  "fill": "#8F163F",
                   "fontFamily": "Inter",
                   "fontSize": 12,
                   "fontWeight": "600",
-                  "content": "Status: Ready",
+                  "content": "Status: Under-referenced",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -5059,7 +5020,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• Fewer than three references: switch row (2), filter tabs (2), inline alert (2), empty state (1), finding card & evidence detail (2).",
+                  "content": "• Fewer than three references: switch row (2), empty state (1), dialog / bottom sheet (2), finding card & evidence detail (2).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5071,7 +5032,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• No phone-native capture: form field and inline validation, metric, ledger movement row, product row, selection row, empty state, import, finding card, expanded left rail.",
+                  "content": "• No phone-native capture: form field and inline validation, switch row, selection row, filter tabs, metric, ledger movement row, product row, inline alert, empty state, import, finding card.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5084,18 +5045,6 @@
                   "fontSize": 14,
                   "fontWeight": "normal",
                   "content": "• Import results: a per-row rejected reason is still not captured (R3d covers counts and metadata only).",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "FsVVN",
-                  "name": "Gap desktop",
-                  "width": "fill_container",
-                  "fill": "#6B4A00",
-                  "fontFamily": "Inter",
-                  "fontSize": 14,
-                  "fontWeight": "normal",
-                  "content": "• Expanded desktop: the left rail is approved in principle but has no shipped reference.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -5171,7 +5120,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "4. Navigation: approve the left-rail variant with its desktop reference still outstanding, or hold desktop navigation as a later variant?",
+                  "content": "4. Expanded desktop: R6 and R9 show shipped desktop left rails with many destinations. Accept them as anatomy for the four-destination rail, or require a four-destination rail capture?",
                   "textGrowth": "fixed-width"
                 }
               ]
