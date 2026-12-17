@@ -2272,6 +2272,162 @@
                           "textGrowth": "fixed-width"
                         }
                       ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PMjaa",
+                      "name": "Loading skeleton gap plate",
+                      "width": 620,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JoVUe",
+                          "name": "Loading skeleton gap ref",
+                          "fill": "#2F6B4F",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.3,
+                          "content": "Loading skeleton"
+                        },
+                        {
+                          "type": "text",
+                          "id": "KWOC6",
+                          "name": "Loading skeleton gap what",
+                          "width": "fill_container",
+                          "fill": "#8A8E95",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Needed: a shipped screen showing list or card loading placeholders, phone-native preferred",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Gt48N",
+                      "name": "Inline validation error gap plate",
+                      "width": 620,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f6fKJm",
+                          "name": "Inline validation error gap ref",
+                          "fill": "#2F6B4F",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.3,
+                          "content": "Inline validation error"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IiS2z",
+                          "name": "Inline validation error gap what",
+                          "width": "fill_container",
+                          "fill": "#8A8E95",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Needed: a field showing an inline validation error state beside its label or input",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ajScP",
+                      "name": "Phone-native controls at 440 pt gap plate",
+                      "width": 620,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PSp7n",
+                          "name": "Phone-native controls at 440 pt gap ref",
+                          "fill": "#2F6B4F",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.3,
+                          "content": "Phone-native controls at 440 pt"
+                        },
+                        {
+                          "type": "text",
+                          "id": "nF7EV",
+                          "name": "Phone-native controls at 440 pt gap what",
+                          "width": "fill_container",
+                          "fill": "#8A8E95",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Needed: a shipped iOS capture showing a switch, checkbox row, filter tabs, empty state, product row and metric card",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cNHpx",
+                      "name": "Expanded desktop left rail gap plate",
+                      "width": 620,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 10,
+                      "layout": "vertical",
+                      "gap": 4,
+                      "padding": [
+                        12,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fCYUY",
+                          "name": "Expanded desktop left rail gap ref",
+                          "fill": "#2F6B4F",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.3,
+                          "content": "Expanded desktop left rail"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h9NbFd",
+                          "name": "Expanded desktop left rail gap what",
+                          "width": "fill_container",
+                          "fill": "#8A8E95",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal",
+                          "content": "Needed: a shipped desktop app screen showing a persistent left rail beside the content area",
+                          "textGrowth": "fixed-width"
+                        }
+                      ]
                     }
                   ]
                 }
@@ -2925,6 +3081,2140 @@
               "fontWeight": "normal",
               "content": "Source — Lightspeed X-Series help, Performing inventory counts · x-series-support.lightspeedhq.com/hc/en-us/articles/25534036376091 · 1400 × 1082 · accessed 2026-12-16",
               "textGrowth": "fixed-width"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "g28wNn",
+      "name": "Leading set — in review (2026-12-17)",
+      "children": [
+        {
+          "type": "frame",
+          "id": "mrran",
+          "x": 0,
+          "y": 0,
+          "name": "Leading set board",
+          "width": 1080,
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "frame",
+              "id": "g7P7V",
+              "name": "Title plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OYHDw",
+                  "name": "Board title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700",
+                  "content": "IfeSquare — leading set, in review",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "trMd5",
+                  "name": "Board note",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Proposed 2026-12-17 for owner review. Not approved. 19 components cover S1–S9. This board lists the set and its reference coverage only; it makes no component anatomy decision. Approved items move to ifesquare-components.pen after review.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qOUdN",
+              "name": "Legend plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "tzQh9",
+                  "name": "Legend heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "How to read this board",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "cFARm",
+                  "name": "Legend ready",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "READY — three or more references, no named gap. The component can enter the component pass.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "i2tk5c",
+                  "name": "Legend gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "GAP — three or more references, but a named element is missing. The gap must be closed by a capture before the component decision.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "yyhzE",
+                  "name": "Legend under",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "UNDER-REFERENCED — fewer than three references. More captures are needed before the component pass.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Q6fes",
+                  "name": "Legend rule",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "A gap is closed only by a capture that shows the element. It is never filled by inference, and a similar product is not a substitute.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vAnGT",
+              "name": "Summary plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "nAx9l",
+                  "name": "Summary heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Proposal at a glance",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "S0g7e",
+                  "name": "Summary count",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600",
+                  "content": "19 components · S1–S9 covered · 6 ready · 7 with named gaps · 6 under-referenced",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Oj9Qs",
+                  "name": "Summary changes",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Against the 20-item proposal: 2 deferred, 2 merges, 3 added. Every original item is accounted for below.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TwlZn",
+              "name": "Decisions plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g6XiFA",
+                  "name": "Decisions heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Decisions against the 20-item proposal",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "q2bwbn",
+                  "name": "Decision merge buttons",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "MERGED #3 Primary + #4 Secondary/outline → Button, one component with primary, secondary and destructive variants.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "TOWOD",
+                  "name": "Decision merge field",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "MERGED #6 Text/number input + #8 Form field → Form field, one component with text, number, select and search variants plus label, help and error.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "bceXq",
+                  "name": "Decision defer stepper",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "DEFERRED #7 Quantity stepper / numeric control — no approved wireframe shows a stepper; the ledger uses inline numeric entry (R2). Revisit only if assembly needs one.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YbX2f",
+                  "name": "Decision defer toast",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "DEFERRED #19 Toast / save confirmation — no approved frame shows a toast; confirmation is a state change. Revisit only if a screen needs one.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wCY1A",
+                  "name": "Decision add switch",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "ADDED Switch row — required by S3b, S3d and S8a, and shown by R10 and f5. It was missing from the 20-item list.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "lm56q",
+                  "name": "Decision add tabs",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "ADDED Filter tabs / segmented control — required by S3 and S7, and shown by f5 and R3c. It was missing from the 20-item list.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "J0Dad",
+                  "name": "Decision add import",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "ADDED Import panel — required by S3a–S3d, and covered by R3a–R3d. It is a composite pattern; its primitives are also in this set.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "PTpP0",
+                  "name": "Decision not added",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "NOT ADDED Definition list / metadata block (composed from surface card plus label/value text), avatar (part of selection row), and search (variant of form field).",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o06EGJ",
+              "name": "01 App shell & title bar",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "G48QO",
+                  "name": "App shell & title bar decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "01 · KEEP · from #1",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "LsIBw",
+                  "name": "App shell & title bar title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "App shell & title bar",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vEShD",
+                  "name": "App shell & title bar screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S1–S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Zrvyi",
+                  "name": "App shell & title bar references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R9, R5, R3a, R13, f3",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Ae4sU",
+                  "name": "App shell & title bar status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b4KqGd",
+              "name": "02 Navigation — bottom tab bar / left rail",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "P0H5o",
+                  "name": "Navigation — bottom tab bar / left rail decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "02 · KEEP · from #2",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "f2f0NS",
+                  "name": "Navigation — bottom tab bar / left rail title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Navigation — bottom tab bar / left rail",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wDH99",
+                  "name": "Navigation — bottom tab bar / left rail screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2–S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "fVPfm",
+                  "name": "Navigation — bottom tab bar / left rail references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R13, R13b, f2, f3",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "jv2Ls",
+                  "name": "Navigation — bottom tab bar / left rail gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: The expanded desktop left rail has no capture; the phone tab bar is covered.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "yqQ5A",
+                  "name": "Navigation — bottom tab bar / left rail status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "o5TjTZ",
+              "name": "03 Button — primary / secondary / destructive",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RPoAh",
+                  "name": "Button — primary / secondary / destructive decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "03 · MERGE #3+#4 · from #3, #4",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "O6YEX7",
+                  "name": "Button — primary / secondary / destructive title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Button — primary / secondary / destructive",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "zX3p0",
+                  "name": "Button — primary / secondary / destructive screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S1, S3, S4, S5, S7, S8",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "r8eKY",
+                  "name": "Button — primary / secondary / destructive references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R5, R3a, R9, f2, f4",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "dRAoZ",
+                  "name": "Button — primary / secondary / destructive status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k6VSs",
+              "name": "04 Icon button — circular icon-only",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "g8Lqm",
+                  "name": "Icon button — circular icon-only decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "04 · KEEP · from #5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "QceUp",
+                  "name": "Icon button — circular icon-only title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Icon button — circular icon-only",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "S7BBL",
+                  "name": "Icon button — circular icon-only screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S3, S4, S6, S7, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "t0VgV2",
+                  "name": "Icon button — circular icon-only references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: f2, f3, R5, R9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "CIjMA",
+                  "name": "Icon button — circular icon-only status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "eAY8S",
+              "name": "05 Form field — text / number / select / search",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZurAs",
+                  "name": "Form field — text / number / select / search decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "05 · MERGE #6+#8 · from #6, #8",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "K5ja4",
+                  "name": "Form field — text / number / select / search title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Form field — text / number / select / search",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "WvAtK",
+                  "name": "Form field — text / number / select / search screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S1, S3, S7, S8",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "BpuRg",
+                  "name": "Form field — text / number / select / search references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R3b, R9, R10, f1, f5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ctC33",
+                  "name": "Form field — text / number / select / search gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: No phone-native field and no inline validation error state are captured.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "k1AWl",
+                  "name": "Form field — text / number / select / search status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rWL7o",
+              "name": "06 Switch row",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E2vEvE",
+                  "name": "Switch row decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "06 · ADD · from new — S3b/S3d/S8a",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Qt5oz",
+                  "name": "Switch row title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Switch row",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "rA8yb",
+                  "name": "Switch row screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S3, S8",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "CLzoa",
+                  "name": "Switch row references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R10, f5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "V4O3Pk",
+                  "name": "Switch row gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Two references only; a third is needed, preferably phone-native.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m8mVy",
+                  "name": "Switch row status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "qZteK",
+              "name": "07 Selection row — checkbox / recipient",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ngoUA",
+                  "name": "Selection row — checkbox / recipient decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "07 · KEEP · from #9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "xpgjn",
+                  "name": "Selection row — checkbox / recipient title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Selection row — checkbox / recipient",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "w8rHs9",
+                  "name": "Selection row — checkbox / recipient screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S4, S8",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "UL2qw",
+                  "name": "Selection row — checkbox / recipient references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R6, R7, R3c",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "VPczN",
+                  "name": "Selection row — checkbox / recipient gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: The checkbox control itself and a phone-native selection row are not shown.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "EjJXa",
+                  "name": "Selection row — checkbox / recipient status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "I7uOrn",
+              "name": "08 Filter tabs / segmented control",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O7fUci",
+                  "name": "Filter tabs / segmented control decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "08 · ADD · from new — S3/S7",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "s5O85X",
+                  "name": "Filter tabs / segmented control title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Filter tabs / segmented control",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "M6kn5j",
+                  "name": "Filter tabs / segmented control screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S3, S7",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "T7kGl",
+                  "name": "Filter tabs / segmented control references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: f5, R3c",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "OYtHA",
+                  "name": "Filter tabs / segmented control gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Two references only; a third is needed, preferably phone-native.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "W05LOY",
+                  "name": "Filter tabs / segmented control status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g1y6q",
+              "name": "09 Surface card / panel",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "yr4RO",
+                  "name": "Surface card / panel decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "09 · KEEP · from #12",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "aN1xS",
+                  "name": "Surface card / panel title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Surface card / panel",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ZiRdz",
+                  "name": "Surface card / panel screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S4, S6, S7, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vf26o",
+                  "name": "Surface card / panel references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: f3, f2, R4, R11, R9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "BT3Gz",
+                  "name": "Surface card / panel status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L8Nqf",
+              "name": "10 Metric / summary stat",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "RFFte",
+                  "name": "Metric / summary stat decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "10 · KEEP · from #13",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "DsaY7",
+                  "name": "Metric / summary stat title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Metric / summary stat",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "vjWvx",
+                  "name": "Metric / summary stat screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S4, S6, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pO3ib",
+                  "name": "Metric / summary stat references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R11, R4, f1, f5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "QZo0R",
+                  "name": "Metric / summary stat gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: No phone-native metric capture; R4 is concept-grade.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "r1XaE",
+                  "name": "Metric / summary stat status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U6im4Q",
+              "name": "11 Status badge / chip",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F71zP",
+                  "name": "Status badge / chip decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "11 · KEEP · from #14",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "AoYeH",
+                  "name": "Status badge / chip title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Status badge / chip",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "eX3mX",
+                  "name": "Status badge / chip screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S5, S6, S7, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "JrwXX",
+                  "name": "Status badge / chip references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R7, R3d, f1, f4",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "NVbl8",
+                  "name": "Status badge / chip status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BPRmx",
+              "name": "12 Ledger movement row (+ expanded table)",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MEmRP",
+                  "name": "Ledger movement row (+ expanded table) decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "12 · KEEP · from #10",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "QBihA",
+                  "name": "Ledger movement row (+ expanded table) title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Ledger movement row (+ expanded table)",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "JJcM9",
+                  "name": "Ledger movement row (+ expanded table) screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S7",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Jv8Zn",
+                  "name": "Ledger movement row (+ expanded table) references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R2, R8, f5, R4",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "N0V87",
+                  "name": "Ledger movement row (+ expanded table) gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: No capture shows opening→closing movement columns on a phone.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "TrpLB",
+                  "name": "Ledger movement row (+ expanded table) status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "cbk5Y",
+              "name": "13 Product row",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qUdgU",
+                  "name": "Product row decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "13 · KEEP · from #11",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "AltKh",
+                  "name": "Product row title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Product row",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "cX1Bl",
+                  "name": "Product row screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S3",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "xlft1",
+                  "name": "Product row references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R2, R9, f5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wtQFD",
+                  "name": "Product row gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: No phone-native product row or card is captured.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "y83mN",
+                  "name": "Product row status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Gyu00",
+              "name": "14 Inline alert / banner",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BGFyo",
+                  "name": "Inline alert / banner decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "14 · KEEP · from #15",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "DOh1h",
+                  "name": "Inline alert / banner title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Inline alert / banner",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RL9Wv",
+                  "name": "Inline alert / banner screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S1, S2, S3, S6, S7",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "SKypn",
+                  "name": "Inline alert / banner references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R3b, R3d",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "V21w1",
+                  "name": "Inline alert / banner gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Two references only; error, warning and offline treatments are not shown.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m2kX6",
+                  "name": "Inline alert / banner status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KNpEe",
+              "name": "15 Empty state",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mck6V",
+                  "name": "Empty state decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "15 · KEEP · from #16",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "C0nOFv",
+                  "name": "Empty state title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Empty state",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m4qamt",
+                  "name": "Empty state screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S3, S7, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Vtjpc",
+                  "name": "Empty state references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R1",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "f4iRU",
+                  "name": "Empty state gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: One reference only; a phone-native empty state is needed.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m8uzV",
+                  "name": "Empty state status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WvtQ4",
+              "name": "16 Loading skeleton",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "CNl1g",
+                  "name": "Loading skeleton decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "16 · KEEP · from #17",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "kOrii",
+                  "name": "Loading skeleton title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Loading skeleton",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "w4imX",
+                  "name": "Loading skeleton screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S3, S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nzgV5",
+                  "name": "Loading skeleton references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: None",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GKZzy",
+                  "name": "Loading skeleton gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: No capture exists. The component cannot be decided until one is fetched.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "QogFC",
+                  "name": "Loading skeleton status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "peRrW",
+              "name": "17 Dialog / bottom sheet",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "MGKbQ",
+                  "name": "Dialog / bottom sheet decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "17 · KEEP · from #18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "LgCYk",
+                  "name": "Dialog / bottom sheet title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Dialog / bottom sheet",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "JNP1u",
+                  "name": "Dialog / bottom sheet screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S4, S5",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "S1LISV",
+                  "name": "Dialog / bottom sheet references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R5, R3a, f2",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "gET7j",
+                  "name": "Dialog / bottom sheet status",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Ready",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "k5jiv2",
+              "name": "18 Finding card & evidence detail",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "VK0xC",
+                  "name": "Finding card & evidence detail decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "18 · KEEP · from #20",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YXExV",
+                  "name": "Finding card & evidence detail title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Finding card & evidence detail",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "unjql",
+                  "name": "Finding card & evidence detail screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S9",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ewOtK",
+                  "name": "Finding card & evidence detail references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R12, R11",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "XroeA",
+                  "name": "Finding card & evidence detail gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Two references only; no phone-native finding card is captured.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Cjtcm",
+                  "name": "Finding card & evidence detail status",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Under-referenced",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "X245JT",
+              "name": "19 Import panel — dropzone, mapping, results",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "xWnM9",
+                  "name": "Import panel — dropzone, mapping, results decision",
+                  "width": "fill_container",
+                  "fill": "#2F6B4F",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "19 · ADD · from new — S3a–d",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pwZat",
+                  "name": "Import panel — dropzone, mapping, results title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Import panel — dropzone, mapping, results",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "y4D13M",
+                  "name": "Import panel — dropzone, mapping, results screens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S3",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "S7B1X3",
+                  "name": "Import panel — dropzone, mapping, results references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References: R3a, R3b, R3c, R3d",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Nhxgh",
+                  "name": "Import panel — dropzone, mapping, results gap",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Gap: Phone-native import and the per-row rejected reason are not captured.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "AHFoq",
+                  "name": "Import panel — dropzone, mapping, results status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Gap",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IwlvZ",
+              "name": "Gaps checklist plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SFAxM",
+                  "name": "Gaps heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Reference gaps to close before component decisions",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "OKj4k",
+                  "name": "Gap loading",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "• No capture at all: loading skeleton (S2, S3, S9).",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "UGH1f",
+                  "name": "Gap under",
+                  "width": "fill_container",
+                  "fill": "#8F163F",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "• Fewer than three references: switch row (2), filter tabs (2), inline alert (2), empty state (1), finding card & evidence detail (2).",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "KMs3W",
+                  "name": "Gap phone",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "• No phone-native capture: form field and inline validation, metric, ledger movement row, product row, selection row, empty state, import, finding card, expanded left rail.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "dbUje",
+                  "name": "Gap import",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "• Import results: a per-row rejected reason is still not captured (R3d covers counts and metadata only).",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "FsVVN",
+                  "name": "Gap desktop",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "• Expanded desktop: the left rail is approved in principle but has no shipped reference.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U4thC",
+              "name": "Owner questions plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Rryyk",
+                  "name": "Questions heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Owner questions",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "gHCnV",
+                  "name": "Question one",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "1. Freeze this 19-item set now and close the named gaps during the component pass, or hold the set until the fetch pass closes them?",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "dBlkw",
+                  "name": "Question two",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "2. Confirm the two deferrals: quantity stepper and toast/save confirmation.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "gmn3H",
+                  "name": "Question three",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "3. Confirm the three additions: switch row, filter tabs, and import panel. The import panel may be decomposed into primitives if preferred.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "zG7TN",
+                  "name": "Question four",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "4. Navigation: approve the left-rail variant with its desktop reference still outstanding, or hold desktop navigation as a later variant?",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "l1E0C8",
+              "name": "Next action plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "WQOGr",
+                  "name": "Next heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "Next action",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "b3uN0",
+                  "name": "Next body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "If the owner approves, freeze the list with a date, run the component sweep to close the gaps, then assemble screens. EC-114 stays blocked until this gate is recorded. Nothing on this page is approved.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
             }
           ]
         }
