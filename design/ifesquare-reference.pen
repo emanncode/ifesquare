@@ -3050,7 +3050,7 @@
     {
       "type": "page",
       "id": "g28wNn",
-      "name": "Leading set — in review (2026-12-17)",
+      "name": "Leading set — approved 2026-12-17 (18 components)",
       "children": [
         {
           "type": "frame",
@@ -3085,7 +3085,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 36,
                   "fontWeight": "700",
-                  "content": "IfeSquare — leading set, in review",
+                  "content": "IfeSquare — leading set, frozen 2026-12-17",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3097,7 +3097,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Proposed 2026-12-17 for owner review. Not approved. Corrected 2026-12-17 after reconciling against the approved wireframes. 19 components cover S1–S9. This board lists the set and its reference coverage only; it makes no component anatomy decision. Approved items move to ifesquare-components.pen after review.",
+                  "content": "Approved by the owner 2026-12-17. 18 components cover S1–S9. Deferred: Quantity stepper, Toast/save confirmation, and Filter tabs / segmented control. This board records the frozen list and its reference coverage only; it makes no component anatomy decision. Component anatomy, promotion and screen assembly remain unapproved.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -3213,7 +3213,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 16,
                   "fontWeight": "600",
-                  "content": "19 components (18 if filter tabs are deferred) · S1–S9 covered · 6 ready · 8 with named gaps · 5 under-referenced",
+                  "content": "18 components · S1–S9 covered · 6 ready · 7 with named gaps · 5 under-referenced",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3225,7 +3225,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Against the 20-item proposal: 2 deferred, 2 merges, 3 added. Every original item is accounted for below.",
+                  "content": "Against the 20-item proposal: 2 merges, 2 original deferrals, 2 additions; Filter tabs / segmented control deferred. Every original item is accounted for below.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -3325,7 +3325,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "PROPOSED (discretionary) Filter tabs / segmented control — not present in any approved wireframe (S3e Archived is a pushed screen; S7 History has no filter) and not required by the S3/S7 contracts. Patterns appear in f5, R3c, R6 and R10; using it would change S3/S7 structure, so confirm as prospective or defer it.",
+                  "content": "DEFERRED Filter tabs / segmented control — not present in any approved wireframe (S3e Archived is a pushed screen; S7 History has no filter) and not required by S3/S7. No phone-native capture either. Revisit only if a screen requirement calls for it; adding it would reopen S3/S7 structure.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3931,97 +3931,8 @@
             },
             {
               "type": "frame",
-              "id": "I7uOrn",
-              "name": "08 Filter tabs / segmented control — discretionary",
-              "width": "fill_container",
-              "fill": "#FFFFFF",
-              "cornerRadius": 10,
-              "layout": "vertical",
-              "gap": 5,
-              "padding": [
-                14,
-                16
-              ],
-              "children": [
-                {
-                  "type": "text",
-                  "id": "O7fUci",
-                  "name": "Filter tabs / segmented control decision",
-                  "width": "fill_container",
-                  "fill": "#2F6B4F",
-                  "fontFamily": "Inter",
-                  "fontSize": 11,
-                  "fontWeight": "700",
-                  "letterSpacing": 1.3,
-                  "content": "08 · ADD? · discretionary — not in approved frames",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "s5O85X",
-                  "name": "Filter tabs / segmented control title",
-                  "width": "fill_container",
-                  "fill": "#16181D",
-                  "fontFamily": "Inter",
-                  "fontSize": 20,
-                  "fontWeight": "600",
-                  "content": "Filter tabs / segmented control",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "M6kn5j",
-                  "name": "Filter tabs / segmented control screens",
-                  "width": "fill_container",
-                  "fill": "#5B5F66",
-                  "fontFamily": "Inter",
-                  "fontSize": 14,
-                  "fontWeight": "normal",
-                  "content": "Screens: none in approved wireframes (proposed for S3/S7)",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "T7kGl",
-                  "name": "Filter tabs / segmented control references",
-                  "width": "fill_container",
-                  "fill": "#16181D",
-                  "fontFamily": "Inter",
-                  "fontSize": 14,
-                  "fontWeight": "normal",
-                  "content": "References: f5, R3c, R6, R10 (desktop tab patterns, not S3/S7 filters)",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "OYtHA",
-                  "name": "Filter tabs / segmented control gap",
-                  "width": "fill_container",
-                  "fill": "#6B4A00",
-                  "fontFamily": "Inter",
-                  "fontSize": 14,
-                  "fontWeight": "normal",
-                  "content": "Gap: Not present in approved S3/S7 wireframes; no phone-native capture either. Confirm as prospective or defer.",
-                  "textGrowth": "fixed-width"
-                },
-                {
-                  "type": "text",
-                  "id": "W05LOY",
-                  "name": "Filter tabs / segmented control status",
-                  "width": "fill_container",
-                  "fill": "#6B4A00",
-                  "fontFamily": "Inter",
-                  "fontSize": 12,
-                  "fontWeight": "600",
-                  "content": "Status: Gap",
-                  "textGrowth": "fixed-width"
-                }
-              ]
-            },
-            {
-              "type": "frame",
               "id": "g1y6q",
-              "name": "09 Surface card / panel",
+              "name": "08 Surface card / panel",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4042,7 +3953,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "09 · KEEP · from #12",
+                  "content": "08 · KEEP · from #12",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4098,7 +4009,7 @@
             {
               "type": "frame",
               "id": "L8Nqf",
-              "name": "10 Metric / summary stat",
+              "name": "09 Metric / summary stat",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4119,7 +4030,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "10 · KEEP · from #13",
+                  "content": "09 · KEEP · from #13",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4187,7 +4098,7 @@
             {
               "type": "frame",
               "id": "U6im4Q",
-              "name": "11 Status badge / chip",
+              "name": "10 Status badge / chip",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4208,7 +4119,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "11 · KEEP · from #14",
+                  "content": "10 · KEEP · from #14",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4264,7 +4175,7 @@
             {
               "type": "frame",
               "id": "BPRmx",
-              "name": "12 Ledger movement row (+ expanded table)",
+              "name": "11 Ledger movement row (+ expanded table)",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4285,7 +4196,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "12 · KEEP · from #10",
+                  "content": "11 · KEEP · from #10",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4353,7 +4264,7 @@
             {
               "type": "frame",
               "id": "cbk5Y",
-              "name": "13 Product row",
+              "name": "12 Product row",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4374,7 +4285,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "13 · KEEP · from #11",
+                  "content": "12 · KEEP · from #11",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4442,7 +4353,7 @@
             {
               "type": "frame",
               "id": "Gyu00",
-              "name": "14 Inline alert / banner",
+              "name": "13 Inline alert / banner",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4463,7 +4374,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "14 · KEEP · from #15",
+                  "content": "13 · KEEP · from #15",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4531,7 +4442,7 @@
             {
               "type": "frame",
               "id": "KNpEe",
-              "name": "15 Empty state",
+              "name": "14 Empty state",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4552,7 +4463,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "15 · KEEP · from #16",
+                  "content": "14 · KEEP · from #16",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4620,7 +4531,7 @@
             {
               "type": "frame",
               "id": "WvtQ4",
-              "name": "16 Loading skeleton",
+              "name": "15 Loading skeleton",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4641,7 +4552,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "16 · KEEP · from #17",
+                  "content": "15 · KEEP · from #17",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4709,7 +4620,7 @@
             {
               "type": "frame",
               "id": "peRrW",
-              "name": "17 Dialog / bottom sheet",
+              "name": "16 Dialog / bottom sheet",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4730,7 +4641,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "17 · KEEP · from #18",
+                  "content": "16 · KEEP · from #18",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4798,7 +4709,7 @@
             {
               "type": "frame",
               "id": "k5jiv2",
-              "name": "18 Finding card & evidence detail",
+              "name": "17 Finding card & evidence detail",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4819,7 +4730,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "18 · KEEP · from #20",
+                  "content": "17 · KEEP · from #20",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4887,7 +4798,7 @@
             {
               "type": "frame",
               "id": "X245JT",
-              "name": "19 Import panel — CSV entry & results",
+              "name": "18 Import panel — CSV entry & results",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4908,7 +4819,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "19 · ADD · from new — S3 import",
+                  "content": "18 · ADD · from new — S3 import",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5032,7 +4943,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• No phone-native capture: form field, switch row, selection row, metric, ledger movement row, product row, inline alert, empty state, import, finding card; filter tabs if kept.",
+                  "content": "• No phone-native capture: form field, switch row, selection row, metric, ledger movement row, product row, inline alert, empty state, import, finding card.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5052,7 +4963,7 @@
             {
               "type": "frame",
               "id": "U4thC",
-              "name": "Owner questions plate",
+              "name": "Owner decision plate",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -5072,7 +4983,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 20,
                   "fontWeight": "600",
-                  "content": "Owner questions",
+                  "content": "Owner decision — recorded 2026-12-17",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5084,7 +4995,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "1. Freeze this leading set now and close the named gaps during the component pass, or hold the set until the fetch pass closes them? If filter tabs are deferred, the set is 18.",
+                  "content": "1. APPROVED — freeze the 18-component leading set now and close the named gaps during the component pass. Set frozen 2026-12-17.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5096,7 +5007,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "2. Confirm the two deferrals: quantity stepper and toast/save confirmation.",
+                  "content": "2. CONFIRMED — Quantity stepper and Toast/save confirmation are deferred.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5108,7 +5019,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "3. Confirm the three additions: switch row and import panel are required by approved frames; filter tabs is discretionary and not in any approved frame (using it would reopen S3/S7 structure). The import panel may be decomposed into primitives if preferred.",
+                  "content": "3. CONFIRMED — Switch row and Import panel added; Filter tabs / segmented control deferred (not present in approved frames).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5120,7 +5031,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "4. Expanded desktop: R6 and R9 show shipped desktop left rails with more than four destinations. Accept them as anatomy (desktop only, not phone) for the four-destination rail, or require a four-destination rail capture?",
+                  "content": "4. ACCEPTED — R6 and R9 are desktop-only anatomy references for the expanded four-destination left rail; no phone-native coverage claim.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -5160,7 +5071,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "If the owner approves, freeze the list with a date, run the component sweep to close the gaps, then assemble screens. EC-114 stays blocked until this gate is recorded. Nothing on this page is approved.",
+                  "content": "Freeze recorded 2026-12-17 by owner. Next: component decisions — close the named gaps with real captures first; no component is approved yet, nothing is promoted, and screen assembly stays blocked. EC-113 is Done; EC-114 is the next gate.",
                   "textGrowth": "fixed-width"
                 }
               ]
