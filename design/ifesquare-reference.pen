@@ -3097,7 +3097,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Proposed 2026-12-17 for owner review. Not approved. 19 components cover S1–S9. This board lists the set and its reference coverage only; it makes no component anatomy decision. Approved items move to ifesquare-components.pen after review.",
+                  "content": "Proposed 2026-12-17 for owner review. Not approved. Corrected 2026-12-17 after reconciling against the approved wireframes. 19 components cover S1–S9. This board lists the set and its reference coverage only; it makes no component anatomy decision. Approved items move to ifesquare-components.pen after review.",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -3213,7 +3213,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 16,
                   "fontWeight": "600",
-                  "content": "19 components · S1–S9 covered · 6 ready · 8 with named gaps · 5 under-referenced",
+                  "content": "19 components (18 if filter tabs are deferred) · S1–S9 covered · 6 ready · 8 with named gaps · 5 under-referenced",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3325,7 +3325,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "ADDED Filter tabs / segmented control — required by S3 and S7, and shown by f5 and R3c. It was missing from the 20-item list.",
+                  "content": "PROPOSED (discretionary) Filter tabs / segmented control — not present in any approved wireframe (S3e Archived is a pushed screen; S7 History has no filter) and not required by the S3/S7 contracts. Patterns appear in f5, R3c, R6 and R10; using it would change S3/S7 structure, so confirm as prospective or defer it.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3337,7 +3337,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "ADDED Import panel — required by S3a–S3d, and covered by R3a–R3d. It is a composite pattern; its primitives are also in this set.",
+                  "content": "ADDED Import panel — required by S3 CSV import (S3a entry, S3c Import result; entry links on S2b and S3f) and referenced by R3a–R3d. Only S3c is an import frame; the contract fixes template columns, so dropzone and mapping anatomy remain for the component pass. Composite pattern; its primitives are also in this set.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3556,7 +3556,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Screens: S1, S3, S4, S5, S7, S8",
+                  "content": "Screens: S0–S9",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3888,7 +3888,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Screens: S4, S8",
+                  "content": "Screens: S4 (S8 has recipient fields and a switch, not selection rows)",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3932,7 +3932,7 @@
             {
               "type": "frame",
               "id": "I7uOrn",
-              "name": "08 Filter tabs / segmented control",
+              "name": "08 Filter tabs / segmented control — discretionary",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -3953,7 +3953,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "08 · ADD · from new — S3/S7",
+                  "content": "08 · ADD? · discretionary — not in approved frames",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3977,7 +3977,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Screens: S3, S7",
+                  "content": "Screens: none in approved wireframes (proposed for S3/S7)",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -3989,7 +3989,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "References: f5, R3c, R6, R10",
+                  "content": "References: f5, R3c, R6, R10 (desktop tab patterns, not S3/S7 filters)",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4001,7 +4001,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: No phone-native filter tabs are captured.",
+                  "content": "Gap: Not present in approved S3/S7 wireframes; no phone-native capture either. Confirm as prospective or defer.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4487,7 +4487,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Screens: S1, S2, S3, S6, S7",
+                  "content": "Screens: S1, S2, S3, S4, S6, S7",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4576,7 +4576,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Screens: S3, S7, S9",
+                  "content": "Screens: S2, S3, S7, S9",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4689,7 +4689,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: No capture exists. The component cannot be decided until one is fetched.",
+                  "content": "Gap: No reference capture exists (approved frames S2e/S9d show skeletons). The component cannot be decided until one is fetched.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4887,7 +4887,7 @@
             {
               "type": "frame",
               "id": "X245JT",
-              "name": "19 Import panel — dropzone, mapping, results",
+              "name": "19 Import panel — CSV entry & results",
               "width": "fill_container",
               "fill": "#FFFFFF",
               "cornerRadius": 10,
@@ -4908,7 +4908,7 @@
                   "fontSize": 11,
                   "fontWeight": "700",
                   "letterSpacing": 1.3,
-                  "content": "19 · ADD · from new — S3a–d",
+                  "content": "19 · ADD · from new — S3 import",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4920,7 +4920,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 20,
                   "fontWeight": "600",
-                  "content": "Import panel — dropzone, mapping, results",
+                  "content": "Import panel — CSV import entry & results",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -4956,7 +4956,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Gap: Phone-native import and the per-row rejected reason are not captured.",
+                  "content": "Gap: No phone-native import capture; the per-row rejected reason is required by S3c but absent from R3d (counts and metadata only).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5008,7 +5008,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• No capture at all: loading skeleton (S2, S3, S9).",
+                  "content": "• No reference capture at all: loading skeleton (S2, S3, S9) and inline validation error (no capture shows a field-level error).",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5032,7 +5032,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• No phone-native capture: form field and inline validation, switch row, selection row, filter tabs, metric, ledger movement row, product row, inline alert, empty state, import, finding card.",
+                  "content": "• No phone-native capture: form field, switch row, selection row, metric, ledger movement row, product row, inline alert, empty state, import, finding card; filter tabs if kept.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5044,7 +5044,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "• Import results: a per-row rejected reason is still not captured (R3d covers counts and metadata only).",
+                  "content": "• Import results: per-row rejected reason is required by S3c but not captured (R3d covers counts and metadata only).",
                   "textGrowth": "fixed-width"
                 }
               ]
@@ -5084,7 +5084,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "1. Freeze this 19-item set now and close the named gaps during the component pass, or hold the set until the fetch pass closes them?",
+                  "content": "1. Freeze this leading set now and close the named gaps during the component pass, or hold the set until the fetch pass closes them? If filter tabs are deferred, the set is 18.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5108,7 +5108,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "3. Confirm the three additions: switch row, filter tabs, and import panel. The import panel may be decomposed into primitives if preferred.",
+                  "content": "3. Confirm the three additions: switch row and import panel are required by approved frames; filter tabs is discretionary and not in any approved frame (using it would reopen S3/S7 structure). The import panel may be decomposed into primitives if preferred.",
                   "textGrowth": "fixed-width"
                 },
                 {
@@ -5120,7 +5120,7 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "4. Expanded desktop: R6 and R9 show shipped desktop left rails with many destinations. Accept them as anatomy for the four-destination rail, or require a four-destination rail capture?",
+                  "content": "4. Expanded desktop: R6 and R9 show shipped desktop left rails with more than four destinations. Accept them as anatomy (desktop only, not phone) for the four-destination rail, or require a four-destination rail capture?",
                   "textGrowth": "fixed-width"
                 }
               ]
