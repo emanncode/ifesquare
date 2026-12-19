@@ -2552,6 +2552,18 @@
                           "fontWeight": "normal",
                           "content": "Needed: a shipped screen showing list or card loading placeholders, phone-native preferred",
                           "textGrowth": "fixed-width"
+                        },
+                        {
+                          "type": "text",
+                          "id": "M7g5n",
+                          "name": "Loading skeleton retry candidate 2026-12-19",
+                          "width": "fill_container",
+                          "fill": "#6B7078",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "Retry candidate 2026-12-19 (unopened — not a capture): pixlpin.com/apps/swiggy?type=feature-info. Swiggy iOS listing text describes home-screen skeleton placeholders; the page could not be opened.",
+                          "textGrowth": "fixed-width"
                         }
                       ]
                     },
