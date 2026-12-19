@@ -193,3 +193,101 @@ Do not describe a screen you did not open. If a source would not load, say so.
 ```
 
 Acceptance test: each file is the named element, on the stated platform, at the widest size the source serves. A correct product with the wrong screen is a rejection, not a near miss.
+
+---
+
+## Pass 3 — loading skeleton, inline error, and phone-native controls / states
+
+```
+Work in /home/emanncode/Documents/projects/ifesquare.
+Save files in design/references/incoming/ (create if missing). Do not edit other files,
+do not design anything, do not write to Notion or git.
+
+Fetch missing design references for the next component decisions. The existing library is
+design/ifesquare-reference.pen; its Gaps group and leading-set board name what is missing.
+Do not re-find or overwrite anything already in design/references/. These are phone-first
+components for a 440 pt iPhone PWA: shipped phone-native screens are the target. If a target
+can only be found as a shipped desktop or mobile-web screen, say so in the report; the design
+agent decides whether it is usable.
+
+## The files (in priority order)
+
+1. r15-skeleton-<product>.png — a shipped phone screen showing a loading skeleton: placeholder
+   blocks or bars in place of the list or cards while content loads. A spinner, blank screen
+   or progress bar is not this element.
+2. r5-error-<product>.png — a shipped phone form showing one field's inline validation error:
+   an error message attached to that field plus a visible error treatment on the field or its
+   label. A page-level banner or toast alone is not enough.
+3. r6-switch-<product>.png — a shipped phone settings or list screen with at least two labeled
+   rows ending in an on/off switch, showing at least one on and one off state. Up to two files
+   from different products.
+4. r14-empty-<product>.png — a shipped phone empty state inside the content area: a short
+   title, a supporting sentence and a call to action (or a clear reason there is none). Up to
+   two files from different products.
+5. r16-sheet-<product>.png — a shipped phone bottom sheet or dialog with a title, a short body
+   and stacked actions (primary plus cancel/close).
+6. r9-metric-<product>.png — a shipped phone summary or metric card: a short label, a prominent
+   value and a supporting or delta line; a small chart is optional.
+7. r7-select-<product>.png — a shipped phone selection list where rows carry a checkbox or
+   check control and both selected and unselected rows are visible (multi-select or recipient
+   picking).
+8. r13-alert-<product>.png — a shipped phone inline alert or banner sitting in the content flow
+   with a status icon and short message. An error or offline state is preferred; a toast that
+   floats and disappears is not this element.
+9. r11-movement-<product>.png — a shipped phone screen showing one inventory item's movement
+   for a single day: opening, received/added, sold/removed, closing, or the nearest real
+   daily-stock equivalent with at least three of those quantities visible together.
+10. r12-product-<product>.png — a shipped phone list row or card for one catalog product:
+    product name plus price, stock or SKU, and a trailing state or action.
+11. r18-import-<product>.png — a shipped phone or mobile-web import/upload result screen with
+    added, skipped or failed counts and, if possible, row-level failure reasons.
+
+Replace <product> with the product's name in lowercase, hyphens for spaces. Run the numbered
+targets in order; if time or access runs out after target 6, stop there and report exactly how
+far you got. Do not spend a target's effort on a near-miss element.
+
+## Source rules
+
+- Free sources only. No subscription, no trial that asks for payment details. Do not sign up
+  for a paid plan.
+- Order by rank: live product; shipped-screen galleries (consumer patterns start with Pixlpin,
+  business tooling with SaaSFrame, then Pinterest, Dribbble, Refero, Nicelydone, Mobbin's free
+  tier); app-store listing screenshots last and only as unframed, un-annotated in-app screens
+  labelled vendor captures; concept work (Figma Community, Behance) never as shipped UI.
+- Never store product pages or screenshot packs. A gallery's own marketing mockup is not a
+  reference.
+- Browse signed in when the source requires it, and note whether a page was gated. A logged-out
+  "not found" is not "not found".
+- Use only your own built-in browser and web tools. Do not launch Chrome or Chromium, do not use
+  Playwright or a debugging port, and do not open or copy the owner's browser profile. The user
+  does not want local Chrome running; if your own browser tools are unavailable, report that
+  and stop rather than falling back to a local browser.
+- Save the image at the highest width the source serves. Do not upscale, crop, or edit. Keep
+  the original file type; if the source serves JPEG, save the JPEG bytes and the admission
+  step will record the PNG conversion.
+- Open the image before saving it and confirm it shows the element. A page's Open Graph card,
+  a gallery thumbnail, or a gallery's own marketing image does not count.
+- Phone captures should be at least 880 px wide where the source serves them, so proportions
+  can be measured. If only a narrower capture exists, save the widest available and record its
+  width.
+
+## What to report back
+
+A table, one row per saved file:
+
+| File | Source page URL | Product | Platform | Visible size | Access date | Signed in | Shows, in one sentence | Limit |
+
+Then two short lines:
+
+- Which searches you made that returned nothing, with the site, the query, and whether you
+  were signed in.
+- For each numbered target you did not satisfy, say "not found", "found but gated", or "found
+  but wrong element", with the access state and date; a target you did not reach says so.
+
+Do not describe a screen you did not open. If a source would not load, say so. Do not edit the
+reference library or any record.
+```
+
+Acceptance test: each saved file is the numbered element on a real shipped app screen from a different product, with an exact source page URL and dimensions; missing targets are reported as gated, not found, wrong element, or not reached, with site, query and access date.
+
+Pass 3 attempt — 2026-12-18: the headless `codex exec` run read this brief, found no files in `design/references/incoming/` beyond `README.md`, then reported its built-in computer-use browser host unavailable and stopped before searching or saving, as instructed. No targets were reached, no images were opened and no files were saved; no local Chrome / Chromium / Playwright fallback was attempted. Retry Pass 3 only when the built-in browser tools are available.

@@ -5302,7 +5302,3749 @@
                   "fontFamily": "Inter",
                   "fontSize": 14,
                   "fontWeight": "normal",
-                  "content": "Freeze recorded 2026-12-17 by owner. Reference coverage updated 2026-12-18 after admitting R2b, R3e and R11b (7 ready, 7 with named gaps, 4 under-referenced). Next: close the remaining named gaps with real captures, then record component decisions. No component is approved yet, nothing is promoted, and screen assembly stays blocked. EC-113 is Done; EC-114 is the next gate.",
+                  "content": "Freeze recorded 2026-12-17 by owner. Reference coverage on 2026-12-18: 7 ready, 7 with named gaps, 4 under-referenced (R2b, R3e and R11b admitted). Seven ready components have proposed plates awaiting owner decision on the reference-file page 'Component sweep — in review 2026-12-18': 01 App shell & title bar, 02 Navigation, 03 Button, 04 Icon button, 08 Surface card / panel, 10 Status badge / chip, 17 Finding card & evidence detail. Nothing is approved or promoted, and none of the other 11 components has a proposal. Pass 3 fetch (headless Codex) stopped on 2026-12-18 because its built-in browser was unavailable; no captures were saved and the remaining gaps stay open. Next: owner review of the 7 proposals, and named real captures for the 11 open components before their anatomy is decided. EC-114 stays In Progress; EC-115 stays blocked.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "page",
+      "id": "Llzr9",
+      "name": "Component sweep — in review 2026-12-18",
+      "children": [
+        {
+          "type": "frame",
+          "id": "d4qTp",
+          "x": 0,
+          "y": 0,
+          "name": "Component sweep board",
+          "width": 1080,
+          "layout": "vertical",
+          "gap": 18,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ROAaH",
+              "name": "Title plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "n8CqYP",
+                  "name": "Sweep overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED · IN REVIEW · 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Lwa5a",
+                  "name": "Sweep title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 36,
+                  "fontWeight": "700",
+                  "content": "IfeSquare — component sweep, 7 proposals for owner review",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "bnpxS",
+                  "name": "Sweep note",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Seven of the 18 frozen components have closed their reference gaps and are proposed below. The other eleven remain open and have no proposal. Every named value comes from an approved foundation token (2026-12-16) or from a named capture opened 2026-12-18. Nothing here is approved, nothing is promoted to ifesquare-components.pen, and no screen is assembled.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "QRtOv",
+              "name": "Rule plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m5pco",
+                  "name": "Rule heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "How to read this board",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ixaWM",
+                  "name": "Rule proposed",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "PROPOSED 2026-12-18 — each plate puts one component decision to the owner. It becomes a decision only when the owner accepts or amends it; only then may it be copied into ifesquare-components.pen.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "z5K10",
+                  "name": "Rule references",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "References — three to five different products per component, every one opened and checked. What works, what does not fit and the adaptation are stated on the plate; full provenance lives in the Design Record.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "HycWi",
+                  "name": "Rule specimens",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Specimens — drawn only with approved foundation values. Icon marks are slots; final glyphs come from Font Awesome Free Classic Solid at the sizes already approved.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Z4Eput",
+                  "name": "Rule open",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Not proposed — states with no capture evidence are named as open questions, never drawn or invented. No new colour, type size, spacing or radius value is introduced here.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q6PYHM",
+              "name": "Summary plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 5,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "pEoAr",
+                  "name": "Summary heading",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "At a glance",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Xv9gS",
+                  "name": "Summary count",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600",
+                  "content": "7 components proposed · 18 frozen · 11 still open · 0 approved",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "lGmE2",
+                  "name": "Summary ready",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Proposed 2026-12-18: 01 App shell & title bar · 02 Navigation · 03 Button · 04 Icon button · 08 Surface card / panel · 10 Status badge / chip · 17 Finding card & evidence detail.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "OJlVY",
+                  "name": "Summary open",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Still open, with the blocker from the frozen set: 05 Form field (no phone-native field; no inline validation error capture) · 06 Switch row (2 refs, no phone-native) · 07 Selection row (no phone-native) · 09 Metric (no phone-native; R4 concept-grade) · 11 Ledger movement row (no daily opening→closing on phone) · 12 Product row (no phone-native shipped row; R4 concept-grade) · 13 Inline alert (no error or offline treatment; no phone-native) · 14 Empty state (1 ref) · 15 Loading skeleton (no capture) · 16 Dialog / bottom sheet (2 refs) · 18 Import panel (desktop-only; no phone-native result; no single added + skipped + failed screen). Pass 3 fetch brief opened 2026-12-18.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qPBKr",
+                  "name": "Summary caveat",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "One limit inside the proposed set: #17's phone-native finding card is captured (R11b), but the evidence-detail section order rests on R12, which is concept-grade. The owner sees that limit on the plate.",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WooPz",
+              "name": "01 App shell and title bar plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "qDaZh",
+                  "name": "01 App shell and title bar overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "TBdV0",
+                  "name": "01 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "01 · App shell & title bar",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "d7CPz",
+                  "name": "01 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S1–S9 · References: R8, f3, R9, R5, R3a · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "dJXAq",
+                  "name": "01 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "He3L1",
+                      "name": "01 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uPqsH",
+                          "name": "Root header strip",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "xhXHh",
+                              "name": "Root title",
+                              "width": "fill_container",
+                              "fill": "#151515",
+                              "fontFamily": "Inter",
+                              "fontSize": 24,
+                              "fontWeight": "700",
+                              "content": "Today's ledger",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "text",
+                              "id": "R6oUEl",
+                              "name": "Root supporting",
+                              "width": "fill_container",
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal",
+                              "content": "Thu 10 Dec · Open",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wEn35",
+                          "name": "Pushed header strip",
+                          "width": 440,
+                          "height": 48,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "umnTc",
+                              "name": "Circular back control",
+                              "width": 44,
+                              "height": 44,
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "kx2OA",
+                                  "name": "Back glyph slot",
+                                  "width": 44,
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 24,
+                                  "fontWeight": "600",
+                                  "content": "‹",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "FRmIl",
+                              "name": "Pushed title",
+                              "width": 200,
+                              "fill": "#151515",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Import",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "GRemN",
+                              "name": "Trailing 44 slot",
+                              "width": 44,
+                              "height": 44
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "m13Pj",
+                      "name": "01 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: root header on surface #F8F8F6. Right: pushed header with 44×44 circular back control and bottom hairline #DCDFDD. Icon mark is a 20 pt slot.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "mogOZ",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "FewC3",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Root screens sit on surface #F8F8F6 below the kit safe-area top inset (62 pt). Header block: 16 pt gutter; title 24/30 700 ink #151515, left-aligned; optional supporting line 14/20 400 secondary #5B5F66, 4 pt below; 16 pt from header to the first content block. Pushed screens add a compact 44 pt header row on card #FFFFFF with a 1 px bottom hairline #DCDFDD, circular 44×44 back control at 16 pt inset, centred title 17/24 600 ink, and a mirrored 44 pt trailing slot so the title stays centred. Modal flows replace the back control with a text Cancel action at left and the same centred 17/24 600 title, with no tab bar. Root and pushed screens reserve the bottom tab bar plus the 34 pt home-indicator inset; expanded screens use the 240 px left rail.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "NvFOc",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nmIyv",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "R8 (Monzo iOS) supplies the phone canvas-plus-card model and a circular back control. f3 (Notion iOS) supplies a large left-aligned title on a calm surface and circular icon controls. R9 (Uvodo) confirms left-aligned page titles above grouped content. R3a (Medusa) and R5 (Monzo) only show dialog title/dismiss ordering; both stay with #16 Dialog / bottom sheet. Not taken: R8's floating search/calendar pill cluster, R9's desktop admin sidebar, R3a's dark desktop chrome, R5's sheet grabber. The modal Cancel + centred title follows the approved S5a wireframe, not a capture.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ATzI8",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nhdUz",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Centred large root title — not shown by f3, R8 or R9 and not in the approved wireframe. Floating shadowed header clusters (R8) — add controls the approved navigation does not carry; shadow is reserved for menus, toasts and sheets. Dark header chrome (R3a) — dark theme is not approved and no dark surface tokens exist.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "sK6k8",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "e0lsVS",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: root header, pushed header with back, modal header with Cancel, expanded shell with left rail. Open: pressed and scroll states have no capture evidence; the quiet text action used by Cancel is outside Button's frozen three variants and needs an owner decision; the breakpoint switching the bottom bar to the rail is not fixed by the approved screens.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "aXLE9",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "f3ujjS",
+              "name": "02 Navigation bottom tab bar and left rail plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "b63FpO",
+                  "name": "02 Navigation bottom tab bar and left rail overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "USASi",
+                  "name": "02 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "02 · Navigation — bottom tab bar / left rail",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "MqWc5",
+                  "name": "02 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2–S9 · References: R13, R13b, f2, R6, R9 · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "SqiGk",
+                  "name": "02 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "a7pts",
+                      "name": "02 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QXlab",
+                          "name": "Phone bottom tab bar",
+                          "width": 440,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "JE4bY",
+                              "name": "Top hairline",
+                              "width": "fill_container",
+                              "height": 1,
+                              "fill": "#DCDFDD"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZPRmv",
+                              "name": "Tab row",
+                              "width": "fill_container",
+                              "height": 56,
+                              "padding": [
+                                0,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "CZuTl",
+                                  "name": "Today tab",
+                                  "width": "fill_container",
+                                  "height": 56,
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "TU7PU",
+                                      "name": "Today icon slot",
+                                      "width": "fill_container",
+                                      "fill": "#665DEF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 20,
+                                      "fontWeight": "600",
+                                      "content": "⌂",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "yRTwF",
+                                      "name": "Today label",
+                                      "width": "fill_container",
+                                      "fill": "#665DEF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "600",
+                                      "content": "Today",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "L3weOB",
+                                  "name": "Catalog tab",
+                                  "width": "fill_container",
+                                  "height": 56,
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Wn7pA",
+                                      "name": "Catalog icon slot",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 20,
+                                      "fontWeight": "600",
+                                      "content": "▤",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "whTI1",
+                                      "name": "Catalog label",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "content": "Catalog",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "C9s2U1",
+                                  "name": "History tab",
+                                  "width": "fill_container",
+                                  "height": 56,
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "wUskV",
+                                      "name": "History icon slot",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 20,
+                                      "fontWeight": "600",
+                                      "content": "◷",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "aH3Va",
+                                      "name": "History label",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "content": "History",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "cbuzA",
+                                  "name": "Settings tab",
+                                  "width": "fill_container",
+                                  "height": 56,
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "NgATc",
+                                      "name": "Settings icon slot",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 20,
+                                      "fontWeight": "600",
+                                      "content": "⚙",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "v4xpML",
+                                      "name": "Settings label",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal",
+                                      "content": "Settings",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wyMOo",
+                          "name": "Desktop left rail",
+                          "width": 240,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 4,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "SZcUS",
+                              "name": "Rail shop name",
+                              "width": "fill_container",
+                              "fill": "#16181D",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "600",
+                              "content": "Ife Square",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "VhyFq",
+                              "name": "Today rail item",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "#F8F8F6",
+                              "cornerRadius": 999,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ylosK",
+                                  "name": "Today rail icon slot",
+                                  "width": 24,
+                                  "fill": "#665DEF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "content": "⌂",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "H9ng3",
+                                  "name": "Today rail label",
+                                  "width": "fill_container",
+                                  "fill": "#665DEF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "600",
+                                  "content": "Today",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "m9Slv",
+                              "name": "Catalog rail item",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "#00000000",
+                              "cornerRadius": 999,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "XBFue",
+                                  "name": "Catalog rail icon slot",
+                                  "width": 24,
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "content": "▤",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "IWNIx",
+                                  "name": "Catalog rail label",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal",
+                                  "content": "Catalog",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Wwy9r",
+                              "name": "History rail item",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "#00000000",
+                              "cornerRadius": 999,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YCZoR",
+                                  "name": "History rail icon slot",
+                                  "width": 24,
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "content": "◷",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "JID1O",
+                                  "name": "History rail label",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal",
+                                  "content": "History",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "JYmM6",
+                              "name": "Settings rail item",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "#00000000",
+                              "cornerRadius": 999,
+                              "gap": 12,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vnFnj",
+                                  "name": "Settings rail icon slot",
+                                  "width": 24,
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "content": "⚙",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "MNZ2j",
+                                  "name": "Settings rail label",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal",
+                                  "content": "Settings",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "w9sD5",
+                      "name": "02 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: phone bottom tab bar at 440 px (content shown without the 34 pt safe area). Right: expanded desktop left rail at 240 px. Glyphs are 20 pt icon slots; inactive state shown on three items.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "M3v3X",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "g2W7t",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Phone bottom tab bar: full-width #FFFFFF bar, 1 px top hairline #DCDFDD, 56 pt content row above the 34 pt home-indicator inset, no shadow. Four equal destinations — Today, Catalog, History, Settings — each a target of at least 44×44 with the whole column tappable. Item stack: icon 20 pt + caption label 12/16, 4 pt gap, centred. Active destination: #665DEF icon and label, label weight 600; inactive #5B5F66, label weight 400. Expanded desktop left rail: 240 px wide #FFFFFF panel, 1 px right hairline #DCDFDD, 24 pt padding, 4 rows of 44 pt height at pill radius full, 12 pt horizontal padding, icon 20 + 12 pt gap + label 15/20; active row gets a surface #F8F8F6 pill fill with #665DEF icon and label at weight 600, inactive rows are transparent with #5B5F66 icon and label at weight 400; 4 pt between rows. Same four destinations, same order.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "fLrHd",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "w5oWI",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "R13 (Slack iOS) is the phone tab bar reference: four labelled destinations, icon above label, active state distinct from inactive. R13b (Monzo) is recorded as a contrast case: its five-tab dock and raised centre action are not adopted, and its floating capsule is not copied. f2 (Monzo) confirms a tab bar on a white surface with hairline separation from content. R6 (Cake) and R9 (Uvodo) are accepted desktop-only anatomy references for the expanded rail: icon + label rows, grouped sidebar, active #665DEF treatment; neither is phone-native. Their larger destination counts, collapsible groups, avatars and sidebar search are omitted because the approved navigation has exactly four peer destinations. The 240 px width and 24 pt rail padding follow the approved expanded spacing rules and the desktop rails; no phone-native claim is made for the rail.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "MCsNJ",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "xFOio",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Floating rounded capsule dock with raised centre action (R13b) — five tabs and a raised action conflict with four peer destinations and the flat default. More than four destinations (R6, R9) — approved navigation fixes four. Collapsible groups and secondary rows (R6, R9) — not in any approved screen. Outline icons to mark the active tab (R13) — the approved icon set is solid-only, so active is carried by colour plus label weight instead.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "JqwxM",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YDoFd",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: active, inactive, focus ring (2 px #665DEF with 2 px offset), expanded rail. Open: the width breakpoint switching bottom bar to rail and whether the rail shows the shop name are not fixed by the approved wireframes; notification dots and badges are not evidenced and not proposed.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "u8RPpl",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "c55kB",
+              "name": "03 Button plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HlPT9",
+                  "name": "03 Button overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pOUaN",
+                  "name": "03 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "03 · Button — primary / secondary / destructive",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "sTQRD",
+                  "name": "03 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S0–S9 · References: R5, R3a, R9, f2, f4 · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "dn5Ad",
+                  "name": "03 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qRkxN",
+                      "name": "03 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "kXfFA",
+                          "name": "Phone action stack",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "NBBRk",
+                              "name": "Primary button sample",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#665DEF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bQaJV",
+                                  "name": "Primary button sample label",
+                                  "fill": "#FFFFFF",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Close day"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gQo6b",
+                              "name": "Secondary button sample",
+                              "width": "fill_container",
+                              "height": 48,
+                              "stroke": "#C3C5C3",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LwGaE",
+                                  "name": "Secondary button sample label",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Download corrected template"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FnKer",
+                              "name": "Destructive button sample",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#FFE7F0",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "PiB5Z",
+                                  "name": "Destructive button sample label",
+                                  "fill": "#8F163F",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Archive product"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FDUWg",
+                              "name": "Disabled button sample",
+                              "width": "fill_container",
+                              "height": 48,
+                              "fill": "#ECEAE8",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "ToWVX",
+                                  "name": "Disabled button sample label",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 16,
+                                  "fontWeight": "600",
+                                  "content": "Import"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dONZx",
+                          "name": "Expanded inline actions",
+                          "width": 440,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "muahE",
+                              "name": "Expanded action row",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "justifyContent": "end",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "uArzS",
+                                  "name": "Compact secondary button sample",
+                                  "height": 48,
+                                  "stroke": "#C3C5C3",
+                                  "strokeWidth": 1,
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    20
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "aehgQ",
+                                      "name": "Compact secondary button sample label",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Cancel"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "uMuJe",
+                                  "name": "Compact primary button sample",
+                                  "height": 48,
+                                  "fill": "#665DEF",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    20
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "BtZsU",
+                                      "name": "Compact primary button sample label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Save changes"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "XAOPE",
+                              "name": "Expanded disabled row",
+                              "width": "fill_container",
+                              "gap": 12,
+                              "justifyContent": "end",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Z0ENh3",
+                                  "name": "Compact destructive button sample",
+                                  "height": 48,
+                                  "fill": "#FFE7F0",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    20
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "m7na7o",
+                                      "name": "Compact destructive button sample label",
+                                      "fill": "#8F163F",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Delete product"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "VvvMb",
+                                  "name": "Compact disabled button sample",
+                                  "height": 48,
+                                  "fill": "#ECEAE8",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    0,
+                                    20
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "WYmUO",
+                                      "name": "Compact disabled button sample label",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "Import"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "oretD",
+                      "name": "03 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: phone action stack at 440 px on surface #F8F8F6 — primary, secondary, destructive, disabled, full width. Right: expanded-layout inline actions (content-width pills, trailing-aligned) — secondary + primary and destructive + disabled. Labels 16/20 600; height 48 pt; radius 999. Glyphs are text slots.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "t225zA",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "d10f3",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Phone actions stack full-width at 48 pt tall, pill radius 999, label 16/20 600 centred, 16 pt horizontal padding, 12 pt gap, primary above secondary (R5). Primary: #665DEF fill with #FFFFFF label. Secondary: #FFFFFF fill, 1 px #C3C5C3 stroke, #151515 label. Destructive: #FFE7F0 fill with #8F163F label. Disabled: #ECEAE8 fill with #5B5F66 label, no stroke. Expanded desktop may place content-width pills in one row aligned to the trailing edge (secondary then primary) with 12 pt gap and 20 pt horizontal padding; same heights and variants. Keep destructive actions away from the primary pair (R9). Optional leading glyph is a 20 pt slot with 8 pt gap. Focus: 2 px #665DEF ring at 2 px offset around the pill.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "O1cYo",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "sPOGc",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "R5 (Monzo iOS) supplies the phone pattern: a white sheet with stacked full-width rounded pills, primary above the light Cancel pill; its brand blue and grey fills are mapped to approved action and neutral tokens. f2 (Monzo iOS) confirms filled brand pills and compact secondary pills on a light phone surface; its in-card translucent pills and multi-icon header cluster are not copied. R3a (Medusa desktop) supplies the disabled primary state and the inline Cancel + primary pair used only in expanded layout; its dark theme and square corners are not carried to phone. R9 (Uvodo desktop) shows a filled primary Save and isolates Delete product from primary actions; its desktop form layout is not transferred. f4 (Gumroad desktop) supports the outline pill secondary and filled toolbar primary; desktop scale is not transferred. No reference shows a tinted destructive button; its pair comes from the approved destructive token.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "gFFaP",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "S3ZVCN",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Quiet text-only secondary actions drawn by the approved wireframes (Not yet, Sign in, Download corrected template, Back to findings) — outside the frozen three Button variants, so flagged as an owner question rather than promoted silently. Dark translucent pills on coloured cards (f2) — depend on coloured containers no approved surface uses. Square desktop corners at small heights (R3a, R9, f4) — desktop density not carried to 440. Destructive as the brand-accent primary (R5 uses blue for Yes, remove) — colour comes from the approved destructive token instead. Inline primary pairs on phone — R5 stacks full-width pills; inline pairs stay in expanded layout.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ADC3T",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "GnpKE",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: primary, secondary, destructive, disabled, phone stacked layout, expanded inline pair, focus ring. Open: pressed state is not evidenced in any opened reference; a loading label or spinner inside a button is not evidenced; the quiet text-only actions used in approved wireframes (Sign in, Not yet, Download corrected template, Back to findings, modal Cancel) sit outside the frozen three variants and need an owner decision; whether a destructive action requires a confirmation sheet is handled by #16 Dialog / bottom sheet.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Y96K1l",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BT7GH",
+              "name": "04 Icon button plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "XsdnF",
+                  "name": "04 Icon button overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "c0xX4p",
+                  "name": "04 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "04 · Icon button — circular icon-only",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "p3VYE3",
+                  "name": "04 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S3, S4, S6, S7, S9 · References: f2, f3, R3a, R9 · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "Zir8V",
+                  "name": "04 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "K2zUE",
+                      "name": "04 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cF8ik",
+                          "name": "Compact pushed header sample",
+                          "width": 440,
+                          "height": 56,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "tftnB",
+                              "name": "Header back control",
+                              "width": 44,
+                              "height": 44,
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 999,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "DvYBW",
+                                  "name": "Header back control glyph",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600",
+                                  "content": "‹"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "xYmCL",
+                              "name": "Header title",
+                              "fill": "#151515",
+                              "fontFamily": "Inter",
+                              "fontSize": 17,
+                              "fontWeight": "600",
+                              "content": "Import"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Qs3Ro",
+                              "name": "Trailing 44 slot",
+                              "width": 44,
+                              "height": 44
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "pSDTt",
+                          "name": "Icon button states sample",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "gap": 8,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "x2OFT",
+                              "name": "Back column",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "qJ57O",
+                                  "name": "Back slot",
+                                  "width": 52,
+                                  "height": 52,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "f9TeN9",
+                                      "name": "Back",
+                                      "width": 44,
+                                      "height": 44,
+                                      "stroke": "#DCDFDD",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "b5oBb9",
+                                          "name": "Back glyph",
+                                          "fill": "#151515",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "‹"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SP05t",
+                                  "name": "Back caption",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "content": "Back"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "iN1iH",
+                              "name": "Close column",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "f2M4e",
+                                  "name": "Close slot",
+                                  "width": 52,
+                                  "height": 52,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "e5YDv",
+                                      "name": "Close",
+                                      "width": 44,
+                                      "height": 44,
+                                      "stroke": "#DCDFDD",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "k6Tn8m",
+                                          "name": "Close glyph",
+                                          "fill": "#151515",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "×"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "t4Mec",
+                                  "name": "Close caption",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "content": "Close"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "StA1g",
+                              "name": "Quiet column",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "BfvLi",
+                                  "name": "Quiet slot",
+                                  "width": 52,
+                                  "height": 52,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "WscHk",
+                                      "name": "Quiet",
+                                      "width": 44,
+                                      "height": 44,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "jxb4e",
+                                          "name": "Quiet glyph",
+                                          "fill": "#5B5F66",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "…"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "x1DEfn",
+                                  "name": "Quiet caption",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "content": "Quiet"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ynvDc",
+                              "name": "Disabled column",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "SxyoO",
+                                  "name": "Disabled slot",
+                                  "width": 52,
+                                  "height": 52,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "uCCBL",
+                                      "name": "Disabled",
+                                      "width": 44,
+                                      "height": 44,
+                                      "fill": "#00000000",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "Ug4QQ",
+                                          "name": "Disabled glyph",
+                                          "fill": "#C3C5C3",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "…"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "YKC3c",
+                                  "name": "Disabled caption",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "content": "Disabled"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "wq7IO",
+                              "name": "Focus column",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 6,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "iHTdl",
+                                  "name": "Focus focus ring",
+                                  "width": 52,
+                                  "height": 52,
+                                  "stroke": "#665DEF",
+                                  "strokeWidth": 2,
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "JXQ9n",
+                                      "name": "Focus",
+                                      "width": 44,
+                                      "height": 44,
+                                      "stroke": "#DCDFDD",
+                                      "strokeWidth": 1,
+                                      "fill": "#FFFFFF",
+                                      "cornerRadius": 999,
+                                      "justifyContent": "center",
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "WqFYq",
+                                          "name": "Focus glyph",
+                                          "fill": "#151515",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "‹"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "t8zjR",
+                                  "name": "Focus caption",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "600",
+                                  "content": "Focus"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "hXQlN",
+                      "name": "04 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: compact pushed header strip at 440 px with a 44×44 circular back control, 20 pt glyph slot and centred 17/24 600 title, mirrored trailing 44 pt slot (per plate 01). Right: circular control states — default back and close (white fill, #DCDFDD hairline), quiet more (transparent, #5B5F66 icon), disabled (#C3C5C3 icon), focus (2 px #665DEF ring outside the 44 pt circle). Glyphs are text slots.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "p8BSKY",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "HRpDM",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Circular control 44×44 pt, radius 999, with a 20 pt solid icon centred. Default on light surfaces (#F8F8F6 or #FFFFFF): #FFFFFF fill, 1 px #DCDFDD stroke, #151515 icon. Quiet / inline: transparent fill, no stroke, #5B5F66 icon, same 44×44 hit area. Disabled: transparent fill, no stroke, #C3C5C3 icon, non-interactive. Focus: 2 px #665DEF ring with 2 px offset outside the 44 pt circle. Adjacent targets keep at least 8 pt between them; every control keeps the full 44×44 target even though the icon is 20 pt. Pushed-screen back control follows plate 01: 16 pt inset, circular 44×44, 20 pt back glyph, mirrored trailing 44 pt slot to keep the title centred. Icon-only controls carry an accessible name (back, close, more); no visible text label sits beside the icon.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "CLvnw",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "NEXEI",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "f3 (Notion iOS) supplies the phone pattern of circular icon-only controls with an icon alone inside a round hit area (close on a card, search and compose at the bottom); its tinted grey close disc on a card is not copied. f2 (Monzo iOS) supplies circular icon-only actions in a phone header and inside cards (accent-filled plus, circular overflow); the accent plus and in-card overflow are not adopted because approved primary actions use the Button component. R3a (Medusa desktop) and R9 (Uvodo desktop) show icon-only close and back / forward controls in headers, both as small square bordered buttons — desktop-only anatomy evidence; R9 also shows a circular chat FAB, which is not adopted. No opened reference shows a phone header back button as a 44 pt white circle on a hairline; that combination rests on approved plate 01 and the approved foundations.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "MP2jM",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "mLAco",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Square bordered icon buttons (R3a, R9) — desktop density and corner style; the phone control is circular. Accent-filled circular plus (f2) and chat FAB (R9) — floating primary actions not present in any approved screen; primary actions use the Button component. Tinted grey round close (f3) — fill varies by context without an approved tint token; default and quiet variants cover header and inline use. Icon-only controls smaller than 44 pt — rejected; minimum target is 44×44. Outline-versus-solid icon swap — the approved icon set is solid-only (plate 02).",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qSjde",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "o8XnW",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: default on light surface (back, close), quiet inline (more), disabled, focus ring, compact pushed header placement. Open: pressed state is not evidenced in any opened reference; no capture shows an icon button with a count badge or notification dot; destructive icon-only use (trash) is not proposed because approved wireframes label destructive actions in text and R9 isolates destructive actions as a labelled text action; whether expanded screens need a cluster of two or more icon buttons is not fixed by approved wireframes.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ZbFuI",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "sXLjm",
+              "name": "08 Surface card panel plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "coiNZ",
+                  "name": "08 Surface card overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wuJEy",
+                  "name": "08 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "08 · Surface card / panel",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "RdQgy",
+                  "name": "08 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S4, S6, S7, S9 · References: f3, f2, R4, R11, R12 · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "uFjK0",
+                  "name": "08 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "r4oVo",
+                      "name": "08 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "fS3tv",
+                          "name": "Card with quiet panel sample",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "YpOe2",
+                              "name": "Surface card sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 12,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "c6KTq",
+                                  "name": "Card header block",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "JttwT",
+                                      "name": "Card title sample",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "Day so far",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "INKky",
+                                      "name": "Card supporting sample",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Thu 10 Dec · before close",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "huYS6",
+                                  "name": "Quiet panel sample",
+                                  "width": "fill_container",
+                                  "stroke": "#ECEAE8",
+                                  "strokeWidth": 1,
+                                  "fill": "#F8F8F6",
+                                  "cornerRadius": 12,
+                                  "gap": 16,
+                                  "padding": 12,
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "Nsd31",
+                                      "name": "Quiet stat left",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "U5w0yY",
+                                          "name": "Quiet stat left label",
+                                          "width": "fill_container",
+                                          "fill": "#5B5F66",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "normal",
+                                          "content": "Revenue",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "kwmW8",
+                                          "name": "Quiet stat left value",
+                                          "width": "fill_container",
+                                          "fill": "#151515",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "₦19,200",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "Jdy1Q",
+                                      "name": "Quiet stat right",
+                                      "width": "fill_container",
+                                      "layout": "vertical",
+                                      "gap": 4,
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "RO86v",
+                                          "name": "Quiet stat right label",
+                                          "width": "fill_container",
+                                          "fill": "#5B5F66",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 12,
+                                          "fontWeight": "normal",
+                                          "content": "Units",
+                                          "textGrowth": "fixed-width"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "z1M2C",
+                                          "name": "Quiet stat right value",
+                                          "width": "fill_container",
+                                          "fill": "#151515",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 20,
+                                          "fontWeight": "600",
+                                          "content": "24",
+                                          "textGrowth": "fixed-width"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KiL3l",
+                          "name": "Stacked cards sample",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "xHp6k",
+                              "name": "Stacked card one",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "padding": 16,
+                              "justifyContent": "space_between",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "BQhLC",
+                                  "name": "Stacked card one text",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "y2xyq",
+                                      "name": "Stacked card one title",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "End-of-day report",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "G5PTdC",
+                                      "name": "Stacked card one supporting",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Email · sent to 3 recipients",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "o9l3uT",
+                                  "name": "Stacked card trailing icon",
+                                  "width": 44,
+                                  "height": 44,
+                                  "stroke": "#DCDFDD",
+                                  "strokeWidth": 1,
+                                  "fill": "#FFFFFF",
+                                  "cornerRadius": 999,
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "D3gp1f",
+                                      "name": "Stacked card trailing glyph",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 20,
+                                      "fontWeight": "600",
+                                      "content": "…"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Lyg6X",
+                              "name": "Stacked card two",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "p4a9ec",
+                                  "name": "Stacked card two title",
+                                  "width": "fill_container",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 17,
+                                  "fontWeight": "600",
+                                  "content": "Provisional report",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "L3ZJUa",
+                                  "name": "Stacked card two body",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "2 products have no closing yet. Totals count only rows with a closing.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "o9bbzk",
+                      "name": "08 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: white surface card at 440 px — #FFFFFF fill, 1 px #DCDFDD hairline, 16 pt radius, 16 pt padding, no shadow — with title/supporting header and a nested quiet panel (#F8F8F6 fill, #ECEAE8 hairline, 12 pt radius, 12 pt padding). Right: stacked cards with 12 pt gap; the first carries a 44 pt trailing icon button and the second a supporting body line.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Jxt2d",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "U4LT7J",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Default surface card: #FFFFFF fill, 1 px #DCDFDD hairline, radius 16, no shadow, 16 pt padding on phone and 24 pt on expanded layouts, 12 pt gap between stacked cards. Internal stack: optional header (title 17/24 600 #151515; optional supporting line 14/20 #5B5F66; optional trailing 44 pt icon button or status chip), 8 pt to content, 12 pt between content blocks, body text 14/20 #5B5F66. Quiet nested panel for totals, metadata or caveats: #F8F8F6 fill, 1 px #ECEAE8 hairline, radius 12, padding 12–16 pt; never nest a quiet panel inside another. Do not place a card inside a card — use a quiet panel. Only overlay surfaces (menus, toasts, sheets) carry shadow; see #16. Tappable rows use #11 / #12 and their own target anatomy, not the card itself.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "IIljs",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "efdSR",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "f3 (Notion iOS) supplies the phone pattern of white rounded cards grouped on a calm neutral surface with an optional header, supporting copy and one clear action; its floating intro-card shadow is not copied. f2 (Monzo iOS) shows a flat white activity card grouping rows on a light surface with a section title and trailing controls; its gradient balance cards, coloured panels and floating notification shadow are not copied. R4 (Inventory Management, concept-grade) shows white cards with a subtle outline, a two-part summary card and an inner total panel; anatomy only — concept shot, low resolution, colours and type not transferred. R11 (Zeda Insights, desktop) shows flat white panels with a 1 px border containing smaller metric cards; its multi-column desktop grid is not transferred. R12 (telemetry concept, dark) contributes panel grouping and hairline separation only; dark translucent surfaces, glow and charts are not adopted. No phone-native capture shows a nested quiet summary panel; that piece rests on R4 and the approved wireframes.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "hsSHB",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "aBq62",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Heavy drop shadow on cards (f3 intro card, f2 notification banner) — shadow is reserved for menus, toasts and sheets. Gradient or brand-coloured balance cards (f2 balance cards, R4 blue header) — no approved coloured surface token; cards stay white. Dark translucent panels (R12, R3a) — dark theme is not approved. Desktop multi-column card grid (R11) — phone-first single column; expanded keeps one content column beside the rail. Card nested inside a card — replaced by the quiet #F8F8F6 panel. Square corners or 8 pt radius (R3a) — the approved card radius is 16.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "T2yOK",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "wGiyL",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: default white card, card with header and trailing 44 pt icon button, nested quiet panel, stacked cards with 12 pt gap, expanded padding 24 pt. Open: interactive / selected card state is not evidenced (tappable rows belong to #11 / #12); disabled card state is not evidenced; overlay elevation is deferred to #16; expanded maximum content width is not fixed by the approved wireframes; no dark surface is part of the approved foundations.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "k0did",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KqW27",
+              "name": "10 Status badge chip plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wuc9g",
+                  "name": "10 Status badge overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nWZeQ",
+                  "name": "10 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "10 · Status badge / chip",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "O6QkrU",
+                  "name": "10 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S2, S5, S6, S7, S9 · References: R7, f1, R3d · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "RHb8x",
+                  "name": "10 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "i6UPiM",
+                      "name": "10 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "YhPDD",
+                          "name": "Semantic chip set sample",
+                          "width": 440,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "iFNgW",
+                              "name": "Chip row one",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "kq57W",
+                                  "name": "Success chip sample",
+                                  "fill": "#CFF4B9",
+                                  "cornerRadius": 999,
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "x35LbI",
+                                      "name": "Success chip sample glyph",
+                                      "fill": "#2C4C2A",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "✓"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "W00Qf",
+                                      "name": "Success chip sample label",
+                                      "fill": "#2C4C2A",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Delivered"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "MQQGx",
+                                  "name": "Warning chip sample",
+                                  "fill": "#FBE7B2",
+                                  "cornerRadius": 999,
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "GQPMj",
+                                      "name": "Warning chip sample glyph",
+                                      "fill": "#6B4A00",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "!"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "ziGhB",
+                                      "name": "Warning chip sample label",
+                                      "fill": "#6B4A00",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Low"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "uL0Mn",
+                                  "name": "Destructive chip sample",
+                                  "fill": "#FFE7F0",
+                                  "cornerRadius": 999,
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "nTzVI",
+                                      "name": "Destructive chip sample glyph",
+                                      "fill": "#8F163F",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "×"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "IZXSQ",
+                                      "name": "Destructive chip sample label",
+                                      "fill": "#8F163F",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Failed"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "C3s9F",
+                              "name": "Chip row two",
+                              "width": "fill_container",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Imt9t",
+                                  "name": "Info chip sample",
+                                  "fill": "#E3F3FA",
+                                  "cornerRadius": 999,
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "D2aOk",
+                                      "name": "Info chip sample glyph",
+                                      "fill": "#12506A",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "i"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "BSqSp",
+                                      "name": "Info chip sample label",
+                                      "fill": "#12506A",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Processing"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "KdKuP",
+                                  "name": "Neutral chip sample",
+                                  "fill": "#ECEAE8",
+                                  "cornerRadius": 999,
+                                  "gap": 4,
+                                  "padding": [
+                                    4,
+                                    8
+                                  ],
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "mCnUw",
+                                      "name": "Neutral chip sample glyph",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600",
+                                      "content": "•"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "Bo045",
+                                      "name": "Neutral chip sample label",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Pending"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iDgTB",
+                          "name": "Inline chip placement sample",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oRJxA",
+                              "name": "Inline chip card one",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "zGXdz",
+                                  "name": "Inline chip title row one",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Y1nTmF",
+                                      "name": "Inline chip title one",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "Bread",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "j8Hcld",
+                                      "name": "Inline warning chip sample",
+                                      "fill": "#FBE7B2",
+                                      "cornerRadius": 999,
+                                      "gap": 4,
+                                      "padding": [
+                                        4,
+                                        8
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "GiXKl",
+                                          "name": "Inline warning chip sample glyph",
+                                          "fill": "#6B4A00",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 16,
+                                          "fontWeight": "600",
+                                          "content": "!"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "w4vcE",
+                                          "name": "Inline warning chip sample label",
+                                          "fill": "#6B4A00",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "content": "Low"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "vGeQQ",
+                                  "name": "Inline chip support one",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "₦800 · Alert at 6",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "HFv6j",
+                              "name": "Inline chip card two",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "a8Z2jQ",
+                                  "name": "Inline chip title row two",
+                                  "width": "fill_container",
+                                  "gap": 8,
+                                  "justifyContent": "space_between",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "nfGPy",
+                                      "name": "Inline chip title two",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "Thu 10 Dec",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "frame",
+                                      "id": "NuboO",
+                                      "name": "Inline neutral chip sample",
+                                      "fill": "#ECEAE8",
+                                      "cornerRadius": 999,
+                                      "gap": 4,
+                                      "padding": [
+                                        4,
+                                        8
+                                      ],
+                                      "alignItems": "center",
+                                      "children": [
+                                        {
+                                          "type": "text",
+                                          "id": "n0xdO",
+                                          "name": "Inline neutral chip sample glyph",
+                                          "fill": "#5B5F66",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 16,
+                                          "fontWeight": "600",
+                                          "content": "•"
+                                        },
+                                        {
+                                          "type": "text",
+                                          "id": "gsZym",
+                                          "name": "Inline neutral chip sample label",
+                                          "fill": "#5B5F66",
+                                          "fontFamily": "Inter",
+                                          "fontSize": 13,
+                                          "fontWeight": "600",
+                                          "content": "Pending"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "kPVgz",
+                                  "name": "Inline chip support two",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Entries saved on this phone",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dibvz",
+                      "name": "10 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: the five approved semantic pairs at 13/18 600 with a 16 pt leading glyph or dot, 4 pt gap, 4×8 padding, pill radius 999 — success, warning, destructive, info, neutral. Right: inline placement beside a title in white cards (Low warning chip; Pending neutral chip with dot). Glyphs are text slots.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "S26oE",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "ArabX",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Chip: single-line pill, radius 999, height 26 pt (4 pt vertical padding + 18 pt line), 8 pt horizontal padding, label 13/18 weight 600. Optional leading 16 pt solid glyph or 6 pt dot with 4 pt gap; glyph / dot and label share the state colour. Semantic pairs from the approved foundations only: success #CFF4B9 fill with #2C4C2A label (check glyph); warning #FBE7B2 fill with #6B4A00 label (alert glyph); info #E3F3FA fill with #12506A label (info glyph); destructive #FFE7F0 fill with #8F163F label (cross glyph); neutral #ECEAE8 fill with #5B5F66 label (dot optional, no glyph). No outline-only variant and no free colour. Chip sits inline beside a title or in a card header, vertically centred, 8 pt from adjacent text. Labels stay one line, one or two words. Chips are read-only labels, not tappable filters.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "nDztd",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "kjl4R",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "R7 (Cake web, the same screen as R6) shows short state labels in tinted pills (Sent, New) and tinted Yes / No cells; confirms short one- or two-word labels in soft tinted pills, while its saturated custom hues and dense table-cell use are not copied. f1 (Stripe dashboard, web) shows status pills carrying a label plus check / cross glyph in soft green or pink with matching dark text; supplies the glyph-plus-label anatomy and soft semantic tint approach; its desktop table scale is not transferred and its colours map to approved tokens. R3d (Customer.io, web) shows a Processing chip with a leading dot in soft amber and a green success label; confirms the dot marker and warning / success mapping. All three are desktop web or web-app references; no phone-native status chip capture exists, so the phone size and inline placement rest on the approved foundations and wireframes.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "qRYAe",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "c6ZVFf",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Outline-only filter pills (f1 filter row) — filters are deferred and a chip is a read-only status label. Saturated yellow, lavender, green or pink pills (R7) — replaced by the approved semantic pairs. Yes / No pills in every table cell (R7) — table density is not a phone pattern. Chips carrying counts, metrics or sparklines — no opened reference shows this for a status chip and it overlaps #09 Metric / summary stat. Tappable status chip — no approved screen makes a chip interactive; row actions stay buttons or rows. Multi-line chip — labels stay on one line.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "m5hbk",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "K4WG7d",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: success, warning, info, destructive, neutral; leading glyph and dot; inline beside a title and in a card header. Open: selected / pressed states do not apply to a read-only label; no phone-native capture exists; whether report-delivery outcomes in S4b switch from detail text to chips is an owner decision (the approved wireframe keeps them as detail text); dark theme is not approved; chip treatment on coloured surfaces is undefined because coloured surfaces are not approved.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "mCNOl",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
+                  "textGrowth": "fixed-width"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C4znE",
+              "name": "17 Finding card evidence detail plate",
+              "width": "fill_container",
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "layout": "vertical",
+              "gap": 8,
+              "padding": [
+                14,
+                16
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sG8s6",
+                  "name": "17 Finding card overline",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "PROPOSED 2026-12-18 · NOT APPROVED",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "w8NDqp",
+                  "name": "17 title",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "600",
+                  "content": "17 · Finding card & evidence detail",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "L6yEDN",
+                  "name": "17 meta",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Screens: S9 · References: R11, R11b, R12 · Proposed 2026-12-18",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "frame",
+                  "id": "cHlR6",
+                  "name": "17 specimen",
+                  "width": "fill_container",
+                  "stroke": "#DCDFDD",
+                  "strokeWidth": 1,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "b0xpN4",
+                      "name": "17 specimen row",
+                      "width": "fill_container",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OdKmJ",
+                          "name": "Finding cards sample",
+                          "width": 440,
+                          "fill": "#F8F8F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 12,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "i1gSWG",
+                              "name": "Review finding card sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "gap": 10,
+                              "padding": [
+                                14,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "qSXpC",
+                                  "name": "Review finding card sample leading rule",
+                                  "width": 4,
+                                  "height": 44,
+                                  "fill": "#665DEF",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "z0RQfp",
+                                  "name": "Review finding card sample content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "a7M7We",
+                                      "name": "Review finding card sample title",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "Opening mismatch · Bread · 8 Dec",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "WLEKH",
+                                      "name": "Review finding card sample evidence",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Closing 22 on 7 Dec, opening 24 on 8 Dec",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "NkZJA",
+                                  "name": "Review action pill sample",
+                                  "fill": "#665DEF",
+                                  "cornerRadius": 999,
+                                  "padding": [
+                                    4,
+                                    10
+                                  ],
+                                  "justifyContent": "center",
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "syB5t",
+                                      "name": "Review action label",
+                                      "fill": "#FFFFFF",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Review"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZfkjM",
+                              "name": "Note finding card sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "gap": 10,
+                              "padding": [
+                                14,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "YBHab",
+                                  "name": "Note finding card sample leading rule",
+                                  "width": 4,
+                                  "height": 44,
+                                  "fill": "#C3C5C3",
+                                  "cornerRadius": 2
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "gekVD",
+                                  "name": "Note finding card sample content",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Z4JGn",
+                                      "name": "Note finding card sample title",
+                                      "width": "fill_container",
+                                      "fill": "#151515",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 17,
+                                      "fontWeight": "600",
+                                      "content": "Not enough history · Milk sachet",
+                                      "textGrowth": "fixed-width"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "gHiNi",
+                                      "name": "Note finding card sample evidence",
+                                      "width": "fill_container",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "normal",
+                                      "content": "Needs 7 prior closed days; 3 recorded",
+                                      "textGrowth": "fixed-width"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "IZgrq",
+                                  "name": "Note label slot sample",
+                                  "padding": [
+                                    4,
+                                    10
+                                  ],
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "fL2Qh",
+                                      "name": "Note label sample",
+                                      "fill": "#5B5F66",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 13,
+                                      "fontWeight": "600",
+                                      "content": "Note"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "rWqdl",
+                          "name": "Finding detail sample",
+                          "width": 440,
+                          "stroke": "#DCDFDD",
+                          "strokeWidth": 1,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 16,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rPsvx",
+                              "name": "Finding detail subtitle",
+                              "width": "fill_container",
+                              "fill": "#6B7078",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal",
+                              "content": "Bread · 8 Dec · Review finding",
+                              "textGrowth": "fixed-width"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "x57Li",
+                              "name": "Evidence section sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nzBNw",
+                                  "name": "Evidence section sample title",
+                                  "width": "fill_container",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "600",
+                                  "content": "Evidence",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "qr1x4",
+                                  "name": "Evidence section sample body",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Closing on 7 Dec was 22. Opening recorded for 8 Dec was 24.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ZeURC",
+                              "name": "Baseline section sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "NfQWX",
+                                  "name": "Baseline section sample title",
+                                  "width": "fill_container",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "600",
+                                  "content": "Baseline",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "hUZ0N",
+                                  "name": "Baseline section sample body",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Median closing 22 · MAD 0 · from 7 prior closed days for this product.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zRf2V",
+                              "name": "Limitations quiet panel sample",
+                              "width": "fill_container",
+                              "stroke": "#ECEAE8",
+                              "strokeWidth": 1,
+                              "fill": "#F8F8F6",
+                              "cornerRadius": 12,
+                              "layout": "vertical",
+                              "gap": 4,
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "q7VAsq",
+                                  "name": "Limitations section title",
+                                  "width": "fill_container",
+                                  "fill": "#151515",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "600",
+                                  "content": "Limitations",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "I7zKKP",
+                                  "name": "Limitations section body",
+                                  "width": "fill_container",
+                                  "fill": "#5B5F66",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "normal",
+                                  "content": "Compares this store’s own history only. It does not establish a cause.",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "TImzZ",
+                              "name": "Finding meta card sample",
+                              "width": "fill_container",
+                              "stroke": "#DCDFDD",
+                              "strokeWidth": 1,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 16,
+                              "layout": "vertical",
+                              "gap": 2,
+                              "padding": 12,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "n3UMdt",
+                                  "name": "Finding meta product",
+                                  "width": "fill_container",
+                                  "fill": "#6B7078",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "content": "Product: Bread",
+                                  "textGrowth": "fixed-width"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "fcS27",
+                                  "name": "Finding meta sample",
+                                  "width": "fill_container",
+                                  "fill": "#6B7078",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal",
+                                  "content": "Sample: 1 day · closed days only",
+                                  "textGrowth": "fixed-width"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LuhSa",
+                      "name": "17 specimen caption",
+                      "width": "fill_container",
+                      "fill": "#6B7078",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "content": "Left: finding cards at 440 px on surface #F8F8F6 — 4 pt leading rule (#665DEF for Review, #C3C5C3 for Note), 17/24 600 title, 14/20 #5B5F66 evidence line, compact Review pill or plain Note label in the trailing slot. Right: pushed detail screen at 440 px on white — subtitle, then Evidence, Baseline, Limitations (quiet panel #F8F8F6 / #ECEAE8) and meta in fixed order. Review action keeps a 44×44 pt hit area; glyph-free.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "QqF5f",
+                  "name": "Chosen anatomy label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "CHOSEN ANATOMY",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "Ga5mf",
+                  "name": "Chosen anatomy body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Finding card: white surface card (#FFFFFF, 1 px #DCDFDD hairline, radius 16, padding 16) with a 4 pt leading accent rule inset 14–16 pt from the card edge — #665DEF for a Review finding, #C3C5C3 for a Note. Content sits 8–10 pt right of the rule: title 17/24 600 #151515 (finding · product · day; one or two lines), 4 pt gap, then evidence summary 14/20 #5B5F66 (one or two lines). Trailing slot vertically centred: a Review finding shows a compact pill action (#665DEF fill, #FFFFFF label 13/18 600, padding 4×10, radius 999, minimum 44×44 pt hit area); a Note finding shows a plain non-interactive Note label 13/18 600 #5B5F66. Cards stack with 12 pt gap. Evidence detail (S9b, pushed screen): subtitle 13/18 #6B7078 (Product · Day · Review finding), then fixed order — 1 Evidence, 2 Baseline, 3 Limitations, 4 meta. Evidence and Baseline are white cards (hairline #DCDFDD, radius 16, padding 16, 12 pt gap between cards): section title 15/20 600 #151515, 4 pt gap, body 14/20 #5B5F66. Limitations is a quiet panel (per #08: #F8F8F6 fill, #ECEAE8 hairline, radius 12, 12–16 pt padding). Meta is a flat white card with two 13/18 #6B7078 lines (Product; Sample). No causes, charts or confidence.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "iNu5n",
+                  "name": "Reference adaptation label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REFERENCE ADAPTATION",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "pa41S",
+                  "name": "Reference adaptation body",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "R11b (Longevity Deck iOS) is the phone-native reference for a written finding card: bold lead phrase plus supporting sentence, carrying the figure inside the sentence when relevant (2.9%). Adopted: title plus written evidence line as the card’s primary content. Not adopted: dark theme, grey rounded feature blocks, no action, weekly health framing. R11 (Zeda Insights, web) confirms how a supporting figure or direction sits with a finding, but a figure-only card is not a finding; sparkline and delta chip are not carried. R12 (telemetry concept, dark) shows a detail panel ordered evidence, baseline, current / delta, confidence, possible causes; only the evidence → baseline → limitations-before-meta order transfers. Not adopted: dark surfaces, charts, confidence percentage and Possible causes — S9b states the finding does not establish a cause. The 4 pt leading rule, trailing Review / Note slots and the exact section set follow the approved S9a / S9b wireframes and the approved foundations; no opened capture shows this exact card or detail screen. R12 is concept-grade.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "A4ecK",
+                  "name": "Rejected alternatives label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "REJECTED ALTERNATIVES",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "z2jTaX",
+                  "name": "Rejected alternatives body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Dark insight cards (R11b) — dark theme is not approved; cards become white surface cards with a hairline. Telemetry panel with charts, confidence and possible causes (R12) — causes conflict with the S9b Limitations copy; charts and confidence have no place in the approved screen. Metric-only card with sparkline (R11) — a figure alone is not a written finding. Expanding evidence inside the finding card — approved S9b is a separate pushed screen with the back control; no opened reference shows inline expansion. Putting meta or Limitations before Evidence — R12 puts evidence first; S9b fixes Evidence → Baseline → Limitations → meta. Pill-styled Note control — Note is informational and plain, not a tappable button.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "xyPeR",
+                  "name": "States and open questions label",
+                  "width": "fill_container",
+                  "fill": "#5B5F66",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "700",
+                  "letterSpacing": 1.3,
+                  "content": "STATES AND OPEN QUESTIONS",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "YY2Pu",
+                  "name": "States and open questions body",
+                  "width": "fill_container",
+                  "fill": "#16181D",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "content": "Covered: Review finding card, Note finding card, evidence detail sections (Evidence, Baseline, Limitations, meta), pushed header and back control. Open: the S9b quiet text action Back to findings sits outside the frozen Button variants and needs the owner decision; no phone-native capture shows an evidence-detail screen or a finding card with an explicit action button; R12 is concept-grade; how a section handles more than one evidence item or a long paragraph is not captured (proposal follows the single-paragraph S9b sections); empty, loading and error states belong to #14, #15 and #13; whether a Note finding is tappable at all is not specified — this proposal treats it as informational and non-interactive, matching S9a copy.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "text",
+                  "id": "M2nu2",
+                  "name": "Status",
+                  "width": "fill_container",
+                  "fill": "#6B4A00",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "content": "Status: Proposed 2026-12-18 · awaiting owner decision · Approver: —",
                   "textGrowth": "fixed-width"
                 }
               ]
