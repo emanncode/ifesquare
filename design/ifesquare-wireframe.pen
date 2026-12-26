@@ -20510,49 +20510,10 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Oat3e",
-                      "name": "Error banner",
-                      "width": 392,
-                      "height": 56,
-                      "fill": "#F2F2F7",
-                      "cornerRadius": 8,
-                      "layout": "vertical",
-                      "gap": 2,
-                      "padding": 12,
-                      "justifyContent": "center",
-                      "children": [
-                        {
-                          "type": "text",
-                          "id": "iXBx3",
-                          "name": "Error banner title",
-                          "width": 368,
-                          "fill": "#1C1C1E",
-                          "fontFamily": "Inter",
-                          "fontSize": 13,
-                          "fontWeight": "600",
-                          "content": "Could not sign in",
-                          "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "H9vPb",
-                          "name": "Error banner body",
-                          "width": 368,
-                          "fill": "#6B6B70",
-                          "fontFamily": "Inter",
-                          "fontSize": 11,
-                          "fontWeight": "normal",
-                          "content": "Enter a valid email address and try again.",
-                          "textGrowth": "fixed-width"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "frame",
                       "id": "zsqQT",
                       "name": "Field — Email",
                       "width": 392,
-                      "height": 88,
+                      "height": 64,
                       "layout": "vertical",
                       "gap": 6,
                       "children": [
@@ -20597,7 +20558,10 @@
                         {
                           "type": "text",
                           "id": "ZhF1F",
+                          "x": 0,
+                          "y": 67,
                           "name": "Field error — Email",
+                          "layoutPosition": "absolute",
                           "width": 392,
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
