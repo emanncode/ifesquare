@@ -663,18 +663,6 @@
                       "textGrowth": "fixed-width"
                     },
                     {
-                      "type": "text",
-                      "id": "XPsCW",
-                      "name": "Supporting line",
-                      "width": 392,
-                      "fill": "#6B6B70",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "normal",
-                      "content": "Set up the shop this device will run.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
                       "type": "frame",
                       "id": "e0khgf",
                       "name": "Field — Store name",
@@ -717,7 +705,7 @@
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
-                              "content": "e.g. Ife Square"
+                              "content": "e.g. Corner Store"
                             }
                           ]
                         }
@@ -1247,18 +1235,6 @@
                       "fontSize": 28,
                       "fontWeight": "600",
                       "content": "Welcome back",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Z1Mjk",
-                      "name": "Supporting line",
-                      "width": 392,
-                      "fill": "#6B6B70",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "normal",
-                      "content": "Sign in to run today’s ledger.",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -3903,18 +3879,6 @@
                   "gap": 12,
                   "padding": 20,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "S5oPK",
-                      "name": "Subtitle — add product",
-                      "width": 400,
-                      "fill": "#6B6B70",
-                      "fontFamily": "Inter",
-                      "fontSize": 14,
-                      "fontWeight": "normal",
-                      "content": "Shown in today’s ledger as soon as you save.",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "frame",
                       "id": "eRwHr",
@@ -11640,7 +11604,7 @@
                               "fontFamily": "Inter",
                               "fontSize": 14,
                               "fontWeight": "normal",
-                              "content": "Ife Square"
+                              "content": "Corner Store"
                             }
                           ]
                         }
@@ -11705,18 +11669,6 @@
                       "textGrowth": "fixed-width"
                     },
                     {
-                      "type": "text",
-                      "id": "TWUAd",
-                      "name": "Report copy",
-                      "width": 400,
-                      "fill": "#6B6B70",
-                      "fontFamily": "Inter",
-                      "fontSize": 11,
-                      "fontWeight": "normal",
-                      "content": "The end-of-day report is emailed automatically when you close a day. SMS is optional.",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
                       "type": "frame",
                       "id": "LCf0s",
                       "name": "Row — SMS",
@@ -11745,18 +11697,6 @@
                               "fontSize": 13,
                               "fontWeight": "600",
                               "content": "Send the report by SMS too",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
-                              "id": "ZDyPM",
-                              "name": "SMS hint",
-                              "width": 320,
-                              "fill": "#6B6B70",
-                              "fontFamily": "Inter",
-                              "fontSize": 10,
-                              "fontWeight": "normal",
-                              "content": "Only sent when a phone number is set.",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -13487,7 +13427,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 13,
                       "fontWeight": "normal",
-                      "content": "Bread · 8 Dec · Review finding",
+                      "content": "8 Dec · Review finding",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -20009,18 +19949,6 @@
                           "fontWeight": "600",
                           "content": "Analysing…",
                           "textGrowth": "fixed-width"
-                        },
-                        {
-                          "type": "text",
-                          "id": "U7No5m",
-                          "name": "Loading body",
-                          "width": 376,
-                          "fill": "#6B6B70",
-                          "fontFamily": "Inter",
-                          "fontSize": 12,
-                          "fontWeight": "normal",
-                          "content": "Checking closed days against this store’s own history.",
-                          "textGrowth": "fixed-width"
                         }
                       ]
                     },
@@ -20606,18 +20534,6 @@
                       "fontSize": 28,
                       "fontWeight": "600",
                       "content": "Welcome back",
-                      "textGrowth": "fixed-width"
-                    },
-                    {
-                      "type": "text",
-                      "id": "Q7bg5u",
-                      "name": "Supporting line",
-                      "width": 392,
-                      "fill": "#6B6B70",
-                      "fontFamily": "Inter",
-                      "fontSize": 15,
-                      "fontWeight": "normal",
-                      "content": "Sign in to run today’s ledger.",
                       "textGrowth": "fixed-width"
                     },
                     {
