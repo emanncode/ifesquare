@@ -5763,9 +5763,9 @@
                           "name": "Checkbox — Recipient 2",
                           "width": 20,
                           "height": 20,
-                          "stroke": "#C7C7CC",
+                          "stroke": "#3C3C43",
                           "strokeWidth": 1,
-                          "fill": "#FFFFFF",
+                          "fill": "#3C3C43",
                           "cornerRadius": 5
                         },
                         {
@@ -5799,7 +5799,7 @@
                               "fontFamily": "Inter",
                               "fontSize": 11,
                               "fontWeight": "normal",
-                              "content": "not configured",
+                              "content": "recipient2@shop.com",
                               "textGrowth": "fixed-width"
                             }
                           ]
@@ -7164,7 +7164,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 14,
                       "fontWeight": "normal",
-                      "content": "Thu 10 Dec · 3 products · 2 without a closing",
+                      "content": "Thu 10 Dec · 3 products · all closings entered",
                       "textGrowth": "fixed-width"
                     },
                     {
@@ -12005,7 +12005,8 @@
                                       "fill": "#8E8E93",
                                       "fontFamily": "Inter",
                                       "fontSize": 14,
-                                      "fontWeight": "normal"
+                                      "fontWeight": "normal",
+                                      "content": "Assistant"
                                     }
                                   ]
                                 }
@@ -12050,13 +12051,48 @@
                                       "fill": "#8E8E93",
                                       "fontFamily": "Inter",
                                       "fontSize": 14,
-                                      "fontWeight": "normal"
+                                      "fontWeight": "normal",
+                                      "content": "recipient2@shop.com"
                                     }
                                   ]
                                 }
                               ]
                             }
                           ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xLr10",
+                      "name": "Row — Investigator",
+                      "width": 400,
+                      "height": 44,
+                      "layout": "none",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "iZCfp",
+                          "x": 0,
+                          "y": 14,
+                          "name": "Entry title — Investigator",
+                          "fill": "#1C1C1E",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600",
+                          "content": "Investigator"
+                        },
+                        {
+                          "type": "text",
+                          "id": "OE3OQ",
+                          "x": 386,
+                          "y": 12,
+                          "name": "Entry chevron — Investigator",
+                          "fill": "#1C1C1E",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "normal",
+                          "content": "›"
                         }
                       ]
                     },
@@ -12611,7 +12647,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 10,
                           "fontWeight": "normal",
-                          "content": "No request was made. These findings are calculated by IfeSquare itself.",
+                          "content": "No request was made. These findings are calculated from this store's own history.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -13529,7 +13565,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
-                          "content": "Median closing 22 · MAD 0 · from 7 prior closed days for this product.",
+                          "content": "Closing stock was 22 on at least half of the last 7 closed days for this product.",
                           "textGrowth": "fixed-width"
                         }
                       ]
@@ -19303,27 +19339,15 @@
                   "type": "frame",
                   "id": "DhxpW",
                   "x": 0,
-                  "y": 62,
+                  "y": 106,
                   "name": "Content",
                   "width": 440,
-                  "height": 811,
+                  "height": 767,
                   "fill": "#FFFFFF",
                   "layout": "vertical",
                   "gap": 10,
                   "padding": 20,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "PvUJX",
-                      "name": "Title — Investigator empty",
-                      "width": 400,
-                      "fill": "#1C1C1E",
-                      "fontFamily": "Inter",
-                      "fontSize": 24,
-                      "fontWeight": "600",
-                      "content": "Investigator",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "text",
                       "id": "yhY5C",
@@ -19569,6 +19593,56 @@
                           "content": "Settings"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FWQE6",
+                  "x": 0,
+                  "y": 105,
+                  "name": "Nav rule",
+                  "width": 440,
+                  "height": 1,
+                  "fill": "#E5E5EA"
+                },
+                {
+                  "type": "frame",
+                  "id": "f3pf3C",
+                  "x": 0,
+                  "y": 62,
+                  "name": "Nav bar",
+                  "width": 440,
+                  "height": 44,
+                  "fill": "#FFFFFF",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "a9pTg",
+                      "x": 14,
+                      "y": 2,
+                      "name": "Nav back",
+                      "fill": "#1C1C1E",
+                      "fontFamily": "Inter",
+                      "fontSize": 26,
+                      "fontWeight": "normal",
+                      "content": "‹"
+                    },
+                    {
+                      "type": "text",
+                      "id": "s1Snv6",
+                      "x": 0,
+                      "y": 11,
+                      "name": "Nav title",
+                      "width": 440,
+                      "fill": "#1C1C1E",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                      "content": "Investigator",
+                      "textGrowth": "fixed-width"
                     }
                   ]
                 }
@@ -19888,27 +19962,15 @@
                   "type": "frame",
                   "id": "R5FfCO",
                   "x": 0,
-                  "y": 62,
+                  "y": 106,
                   "name": "Content",
                   "width": 440,
-                  "height": 811,
+                  "height": 767,
                   "fill": "#FFFFFF",
                   "layout": "vertical",
                   "gap": 10,
                   "padding": 20,
                   "children": [
-                    {
-                      "type": "text",
-                      "id": "pC9VE",
-                      "name": "Title — Investigator loading",
-                      "width": 400,
-                      "fill": "#1C1C1E",
-                      "fontFamily": "Inter",
-                      "fontSize": 24,
-                      "fontWeight": "600",
-                      "content": "Investigator",
-                      "textGrowth": "fixed-width"
-                    },
                     {
                       "type": "text",
                       "id": "wyw2x",
@@ -20156,6 +20218,56 @@
                           "content": "Settings"
                         }
                       ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F7VNiM",
+                  "x": 0,
+                  "y": 105,
+                  "name": "Nav rule",
+                  "width": 440,
+                  "height": 1,
+                  "fill": "#E5E5EA"
+                },
+                {
+                  "type": "frame",
+                  "id": "mh5RQ",
+                  "x": 0,
+                  "y": 62,
+                  "name": "Nav bar",
+                  "width": 440,
+                  "height": 44,
+                  "fill": "#FFFFFF",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gwOA9",
+                      "x": 14,
+                      "y": 2,
+                      "name": "Nav back",
+                      "fill": "#1C1C1E",
+                      "fontFamily": "Inter",
+                      "fontSize": 26,
+                      "fontWeight": "normal",
+                      "content": "‹"
+                    },
+                    {
+                      "type": "text",
+                      "id": "y4kR2W",
+                      "x": 0,
+                      "y": 11,
+                      "name": "Nav title",
+                      "width": 440,
+                      "fill": "#1C1C1E",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "textAlign": "center",
+                      "content": "Investigator",
+                      "textGrowth": "fixed-width"
                     }
                   ]
                 }
