@@ -3122,7 +3122,7 @@
                           "fontSize": 12,
                           "fontWeight": "normal",
                           "lineHeight": 1.45,
-                          "content": "120ms state change · 180ms small enter/exit · 240ms sheet/dialog · ease-out cubic-bezier(0.2, 0, 0, 1) · honour prefers-reduced-motion by removing non-essential motion · no decorative loops.",
+                          "content": "120ms state change · 180ms small enter/exit · 240ms sheet/dialog · ease-out cubic-bezier(0.2, 0, 0, 1) · honour prefers-reduced-motion by removing non-essential motion · no decorative loops. · skeleton delay 300 ms — show nothing for loads under 300 ms · skeletons mirror only the real content shapes (no photo squares on a text list), one sweep across one block inside the same card the content sits in, skipping what is already on screen (the title) · skeletons do not pulse or loop; under reduced motion they are static blocks",
                           "textGrowth": "fixed-width"
                         }
                       ]
