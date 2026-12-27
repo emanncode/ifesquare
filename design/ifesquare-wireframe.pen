@@ -649,6 +649,7 @@
                   "layout": "vertical",
                   "gap": 16,
                   "padding": 24,
+                  "justifyContent": "center",
                   "children": [
                     {
                       "type": "text",
@@ -659,6 +660,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 28,
                       "fontWeight": "600",
+                      "textAlign": "center",
                       "content": "Create your shop",
                       "textGrowth": "fixed-width"
                     },
@@ -765,7 +767,7 @@
                       "id": "Varmg",
                       "name": "Field — Password",
                       "width": 392,
-                      "height": 64,
+                      "height": 88,
                       "layout": "vertical",
                       "gap": 6,
                       "children": [
@@ -803,9 +805,21 @@
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
-                              "content": "At least 8 characters"
+                              "content": "Enter password"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "F8Etd",
+                          "name": "Hint — Password",
+                          "width": 392,
+                          "fill": "#6B6B70",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "At least 8 characters",
+                          "textGrowth": "fixed-width"
                         }
                       ]
                     },
@@ -1224,6 +1238,7 @@
                   "layout": "vertical",
                   "gap": 16,
                   "padding": 24,
+                  "justifyContent": "center",
                   "children": [
                     {
                       "type": "text",
@@ -1234,6 +1249,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 28,
                       "fontWeight": "600",
+                      "textAlign": "center",
                       "content": "Welcome back",
                       "textGrowth": "fixed-width"
                     },
@@ -1291,7 +1307,7 @@
                       "id": "fj3wr",
                       "name": "Field — Password",
                       "width": 392,
-                      "height": 64,
+                      "height": 88,
                       "layout": "vertical",
                       "gap": 6,
                       "children": [
@@ -1329,9 +1345,21 @@
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
-                              "content": "At least 8 characters"
+                              "content": "Enter password"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "IqWPg",
+                          "name": "Hint — Password",
+                          "width": 392,
+                          "fill": "#6B6B70",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "At least 8 characters",
+                          "textGrowth": "fixed-width"
                         }
                       ]
                     },
@@ -14638,6 +14666,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 15,
                           "fontWeight": "600",
+                          "textAlign": "center",
                           "content": "No products yet",
                           "textGrowth": "fixed-width"
                         },
@@ -14650,6 +14679,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "Today’s ledger builds itself from your product list. Add a product, or import a CSV.",
                           "textGrowth": "fixed-width"
                         },
@@ -14686,6 +14716,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "Import from CSV",
                           "textGrowth": "fixed-width"
                         }
@@ -18212,6 +18243,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 15,
                           "fontWeight": "600",
+                          "textAlign": "center",
                           "content": "No products yet",
                           "textGrowth": "fixed-width"
                         },
@@ -18224,6 +18256,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "Add your first product, or import a CSV with the template columns.",
                           "textGrowth": "fixed-width"
                         },
@@ -18260,6 +18293,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "Import from CSV",
                           "textGrowth": "fixed-width"
                         }
@@ -18792,6 +18826,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 15,
                           "fontWeight": "600",
+                          "textAlign": "center",
                           "content": "Nothing to show yet",
                           "textGrowth": "fixed-width"
                         },
@@ -18804,6 +18839,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "A day appears here once you close it. Today is still open.",
                           "textGrowth": "fixed-width"
                         }
@@ -19365,6 +19401,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 15,
                           "fontWeight": "600",
+                          "textAlign": "center",
                           "content": "No closed days to review",
                           "textGrowth": "fixed-width"
                         },
@@ -19377,6 +19414,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 12,
                           "fontWeight": "normal",
+                          "textAlign": "center",
                           "content": "Close a day and the checks run against it the next time you open this card.",
                           "textGrowth": "fixed-width"
                         }
@@ -20523,6 +20561,7 @@
                   "layout": "vertical",
                   "gap": 16,
                   "padding": 24,
+                  "justifyContent": "center",
                   "children": [
                     {
                       "type": "text",
@@ -20533,6 +20572,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 28,
                       "fontWeight": "600",
+                      "textAlign": "center",
                       "content": "Welcome back",
                       "textGrowth": "fixed-width"
                     },
@@ -20605,7 +20645,7 @@
                       "id": "WKWFS",
                       "name": "Field — Password",
                       "width": 392,
-                      "height": 64,
+                      "height": 88,
                       "layout": "vertical",
                       "gap": 6,
                       "children": [
@@ -20638,14 +20678,26 @@
                               "id": "dvvCv",
                               "x": 12,
                               "y": 12,
-                              "name": "Value — Password",
-                              "fill": "#1C1C1E",
+                              "name": "Placeholder — Password",
+                              "fill": "#8E8E93",
                               "fontFamily": "Inter",
                               "fontSize": 15,
                               "fontWeight": "normal",
-                              "content": "At least 8 characters"
+                              "content": "Enter password"
                             }
                           ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "BGtfv",
+                          "name": "Hint — Password",
+                          "width": 392,
+                          "fill": "#6B6B70",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal",
+                          "content": "At least 8 characters",
+                          "textGrowth": "fixed-width"
                         }
                       ]
                     },
@@ -20670,6 +20722,7 @@
                           "fontFamily": "Inter",
                           "fontSize": 16,
                           "fontWeight": "600",
+                          "textAlign": "center",
                           "content": "Sign in",
                           "textGrowth": "fixed-width"
                         }
@@ -20684,6 +20737,7 @@
                       "fontFamily": "Inter",
                       "fontSize": 14,
                       "fontWeight": "normal",
+                      "textAlign": "center",
                       "content": "New shop — Create an account",
                       "textGrowth": "fixed-width"
                     }
