@@ -13867,6 +13867,28 @@
                       "children": [
                         {
                           "type": "frame",
+                          "id": "z7iUn",
+                          "name": "Progress track",
+                          "width": 392,
+                          "height": 4,
+                          "fill": "#E5E5EA",
+                          "cornerRadius": 2,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "yTrDr",
+                              "name": "Progress fill",
+                              "width": 131,
+                              "height": 4,
+                              "fill": "#1C1C1E",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "b3XRm",
                           "name": "Welcome top bar",
                           "width": 392,
@@ -13876,21 +13898,9 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "u37YP",
-                              "name": "Wordmark — IfeSquare",
-                              "width": 240,
-                              "fill": "#1C1C1E",
-                              "fontFamily": "Inter",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "content": "IfeSquare",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
                               "id": "y1OA8",
                               "name": "Skip",
-                              "width": 60,
+                              "width": 392,
                               "fill": "#3C3C43",
                               "fontFamily": "Inter",
                               "fontSize": 14,
@@ -14473,50 +14483,10 @@
                       "id": "lYFHb",
                       "name": "Welcome footer",
                       "width": 392,
-                      "height": 68,
+                      "height": 48,
                       "layout": "vertical",
-                      "gap": 14,
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "frame",
-                          "id": "z7iUn",
-                          "name": "Progress dots",
-                          "width": 392,
-                          "height": 6,
-                          "gap": 6,
-                          "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "zKcyc",
-                              "name": "Dot 1 — active",
-                              "width": 22,
-                              "height": 6,
-                              "fill": "#1C1C1E",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "d3HlwU",
-                              "name": "Dot 2",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "wD52F",
-                              "name": "Dot 3",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            }
-                          ]
-                        },
                         {
                           "type": "frame",
                           "id": "k4PNB",
@@ -14880,6 +14850,28 @@
                       "children": [
                         {
                           "type": "frame",
+                          "id": "ixSuL",
+                          "name": "Progress track",
+                          "width": 392,
+                          "height": 4,
+                          "fill": "#E5E5EA",
+                          "cornerRadius": 2,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "RdxL8",
+                              "name": "Progress fill",
+                              "width": 261,
+                              "height": 4,
+                              "fill": "#1C1C1E",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "a2UZjT",
                           "name": "Welcome top bar",
                           "width": 392,
@@ -14889,21 +14881,9 @@
                           "children": [
                             {
                               "type": "text",
-                              "id": "l42ub",
-                              "name": "Wordmark — IfeSquare",
-                              "width": 240,
-                              "fill": "#1C1C1E",
-                              "fontFamily": "Inter",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "content": "IfeSquare",
-                              "textGrowth": "fixed-width"
-                            },
-                            {
-                              "type": "text",
                               "id": "H9A67b",
                               "name": "Skip",
-                              "width": 60,
+                              "width": 392,
                               "fill": "#3C3C43",
                               "fontFamily": "Inter",
                               "fontSize": 14,
@@ -15177,50 +15157,10 @@
                       "id": "F9EwRB",
                       "name": "Welcome footer",
                       "width": 392,
-                      "height": 68,
+                      "height": 48,
                       "layout": "vertical",
-                      "gap": 14,
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "frame",
-                          "id": "ixSuL",
-                          "name": "Progress dots",
-                          "width": 392,
-                          "height": 6,
-                          "gap": 6,
-                          "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "KqXOb",
-                              "name": "Dot 1",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "NsNuq",
-                              "name": "Dot 2 — active",
-                              "width": 22,
-                              "height": 6,
-                              "fill": "#1C1C1E",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "JligU",
-                              "name": "Dot 3",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            }
-                          ]
-                        },
                         {
                           "type": "frame",
                           "id": "BUSXq",
@@ -15584,26 +15524,34 @@
                       "children": [
                         {
                           "type": "frame",
+                          "id": "a2OdyT",
+                          "name": "Progress track",
+                          "width": 392,
+                          "height": 4,
+                          "fill": "#E5E5EA",
+                          "cornerRadius": 2,
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "id": "ESHPA",
+                              "name": "Progress fill",
+                              "width": 392,
+                              "height": 4,
+                              "fill": "#1C1C1E",
+                              "cornerRadius": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
                           "id": "XGeLz",
                           "name": "Welcome top bar",
                           "width": 392,
                           "height": 20,
                           "justifyContent": "space_between",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "text",
-                              "id": "c3iJrX",
-                              "name": "Wordmark — IfeSquare",
-                              "width": 240,
-                              "fill": "#1C1C1E",
-                              "fontFamily": "Inter",
-                              "fontSize": 15,
-                              "fontWeight": "600",
-                              "content": "IfeSquare",
-                              "textGrowth": "fixed-width"
-                            }
-                          ]
+                          "alignItems": "center"
                         },
                         {
                           "type": "frame",
@@ -15909,50 +15857,10 @@
                       "id": "QbCsI",
                       "name": "Welcome footer",
                       "width": 392,
-                      "height": 68,
+                      "height": 48,
                       "layout": "vertical",
-                      "gap": 14,
                       "alignItems": "center",
                       "children": [
-                        {
-                          "type": "frame",
-                          "id": "a2OdyT",
-                          "name": "Progress dots",
-                          "width": 392,
-                          "height": 6,
-                          "gap": 6,
-                          "justifyContent": "center",
-                          "alignItems": "center",
-                          "children": [
-                            {
-                              "type": "rectangle",
-                              "id": "GdBNl",
-                              "name": "Dot 1",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "I6xwwe",
-                              "name": "Dot 2",
-                              "width": 6,
-                              "height": 6,
-                              "fill": "#C7C7CC",
-                              "cornerRadius": 3
-                            },
-                            {
-                              "type": "rectangle",
-                              "id": "fTUO3",
-                              "name": "Dot 3 — active",
-                              "width": 22,
-                              "height": 6,
-                              "fill": "#1C1C1E",
-                              "cornerRadius": 3
-                            }
-                          ]
-                        },
                         {
                           "type": "frame",
                           "id": "YImAN",
@@ -23615,7 +23523,7 @@
         },
         {
           "type": "frame",
-          "id": "PLGw7f",
+          "id": "aJIGx",
           "x": 0,
           "y": 0,
           "name": "S3g · Catalog loading",
@@ -23626,7 +23534,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "HRpyVR",
+              "id": "j5of5n",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -23638,7 +23546,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "CGvtj1",
+                  "id": "J6gMiu",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -23649,7 +23557,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "R0xYpJ",
+                  "id": "OP9bq",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -23660,7 +23568,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "Tn9PbQ",
+                      "id": "gySG2",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -23673,7 +23581,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "F2QP0X",
+                  "id": "tMwgY",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -23686,7 +23594,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "7xnLqE",
+                      "id": "xmgVL",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -23696,7 +23604,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "gHeXpt",
+                      "id": "fC2jJ",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -23706,7 +23614,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "gcSP4A",
+                      "id": "c3AX0d",
                       "name": "Skeleton — summary",
                       "width": 400,
                       "height": 72,
@@ -23715,7 +23623,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "wfF1x1",
+                      "id": "izPr0",
                       "name": "Skeleton — row 1",
                       "width": 400,
                       "height": 96,
@@ -23724,7 +23632,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "D84EOf",
+                      "id": "WV29N",
                       "name": "Skeleton — row 2",
                       "width": 400,
                       "height": 96,
@@ -23735,7 +23643,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "q3CypU",
+                  "id": "XQNkj",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -23745,7 +23653,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "iOqF8q",
+                  "id": "B0LKz",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -23757,7 +23665,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "aZEZQ4",
+                      "id": "OIIAv",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -23768,7 +23676,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "TIS7yt",
+                          "id": "C5J17",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -23777,7 +23685,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "4avPnl",
+                          "id": "OsIvf",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -23789,7 +23697,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "jSwZcH",
+                      "id": "pjXnd",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -23800,7 +23708,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "EAMH3T",
+                          "id": "TUh8k",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -23809,7 +23717,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "nyFIA2",
+                          "id": "zvgGt",
                           "name": "Tab label — Catalog",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -23821,7 +23729,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "YNdWnW",
+                      "id": "qpjtm",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -23832,7 +23740,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "7ap8Gh",
+                          "id": "nFn22",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -23841,7 +23749,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "aMG6Te",
+                          "id": "H0XxwS",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -23853,7 +23761,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "DNsH58",
+                      "id": "SjRim",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -23864,7 +23772,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "4kZq8b",
+                          "id": "WWjQQ",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -23873,7 +23781,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "lC266u",
+                          "id": "pOLqM",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -23891,7 +23799,7 @@
         },
         {
           "type": "frame",
-          "id": "JLppGt",
+          "id": "Xyq1v",
           "x": 0,
           "y": 0,
           "name": "S3h · Catalog error",
@@ -23902,7 +23810,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "bOrIR7",
+              "id": "CrcgJ",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -23914,7 +23822,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "jeAFdb",
+                  "id": "NEU6n",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -23925,7 +23833,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "1lLzXw",
+                  "id": "AFjXW",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -23936,7 +23844,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "4uVgEq",
+                      "id": "r8r3Oi",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -23949,7 +23857,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "CEamZS",
+                  "id": "E8P7dX",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -23962,7 +23870,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "56kHu3",
+                      "id": "mInwR",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -23972,7 +23880,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "ABMuNX",
+                      "id": "sThdi",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -23982,7 +23890,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Cv6pyY",
+                      "id": "a2vqG8",
                       "name": "Error block",
                       "width": 400,
                       "stroke": "#F5C2C7",
@@ -23996,7 +23904,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "osZWz4",
+                          "id": "ZzN6y",
                           "name": "Error icon",
                           "width": 40,
                           "height": 40,
@@ -24007,7 +23915,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "ezPeOc",
+                          "id": "D4rLr",
                           "name": "Error title",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24017,7 +23925,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "lEoC2a",
+                          "id": "hyB4j",
                           "name": "Error body",
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
@@ -24029,7 +23937,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "gEbxit",
+                      "id": "lO2sg",
                       "name": "Primary action — Retry",
                       "width": 400,
                       "height": 48,
@@ -24040,7 +23948,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "hWumB3",
+                          "id": "aAw8T",
                           "name": "Button label — Retry",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24054,7 +23962,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "hZWhtY",
+                  "id": "M8xLo",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -24064,7 +23972,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Ba5QcB",
+                  "id": "e2fxJ",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -24076,7 +23984,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "Q1T9O9",
+                      "id": "ZGsRU",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -24087,7 +23995,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "YNGyei",
+                          "id": "evnnO",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -24096,7 +24004,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "c0TMeM",
+                          "id": "Gfs0f",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24108,7 +24016,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "w0Vmqm",
+                      "id": "O1o6h",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -24119,7 +24027,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "yzrqCF",
+                          "id": "T8tVxn",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -24128,7 +24036,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "SdXy59",
+                          "id": "wn6KU",
                           "name": "Tab label — Catalog",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24140,7 +24048,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ReJ6iX",
+                      "id": "pwqbW",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -24151,7 +24059,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "7wqfE7",
+                          "id": "d2K6V",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -24160,7 +24068,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "MrrNCf",
+                          "id": "VAv0t",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24172,7 +24080,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "528c1D",
+                      "id": "QLmh9",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -24183,7 +24091,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "qdIN42",
+                          "id": "J67SuQ",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -24192,7 +24100,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "xeakdT",
+                          "id": "K4oF2",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24210,7 +24118,7 @@
         },
         {
           "type": "frame",
-          "id": "kfKGjU",
+          "id": "yrPmz",
           "x": 0,
           "y": 0,
           "name": "S3i · Catalog offline",
@@ -24221,7 +24129,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "DERoTa",
+              "id": "LXSeh",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -24233,7 +24141,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "9K9IXR",
+                  "id": "Pfe4x",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -24244,7 +24152,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Npcp9b",
+                  "id": "W3x7k6",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -24255,7 +24163,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "Am08bp",
+                      "id": "JZMrC",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -24268,7 +24176,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "EjuAzh",
+                  "id": "t45nI",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -24281,7 +24189,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "8zwNmu",
+                      "id": "O6sCxA",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -24291,7 +24199,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "ix6LpB",
+                      "id": "az7HH",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -24301,7 +24209,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "l2gTyY",
+                      "id": "J0sJR",
                       "name": "Banner — offline",
                       "width": 400,
                       "height": 40,
@@ -24315,7 +24223,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "HcCk4n",
+                          "id": "wBozE",
                           "name": "Banner body",
                           "fill": "#3C3C43",
                           "fontFamily": "Inter",
@@ -24327,7 +24235,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "K4rH5y",
+                      "id": "dgIec",
                       "name": "Note — offline",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -24339,7 +24247,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "2L4iw9",
+                  "id": "wyKEo",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -24349,7 +24257,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "qQa6cm",
+                  "id": "jvSX2",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -24361,7 +24269,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "aJip1U",
+                      "id": "g4TV4",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -24372,7 +24280,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "puuFIQ",
+                          "id": "J6Ogxq",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -24381,7 +24289,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "X48TDP",
+                          "id": "Y8e7C",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24393,7 +24301,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "u9zPyl",
+                      "id": "k8lAb",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -24404,7 +24312,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "s4lbrm",
+                          "id": "cxLCF",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -24413,7 +24321,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "iqSy8k",
+                          "id": "D3wUf",
                           "name": "Tab label — Catalog",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24425,7 +24333,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "aS8IOW",
+                      "id": "GcVO4",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -24436,7 +24344,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "9ZPa6u",
+                          "id": "A4ev6",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -24445,7 +24353,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "2MQZr4",
+                          "id": "nayU3",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24457,7 +24365,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "OL3xnc",
+                      "id": "ulSbr",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -24468,7 +24376,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "caJW2h",
+                          "id": "zH6oY",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -24477,7 +24385,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "k9L9bW",
+                          "id": "LsGVy",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24495,7 +24403,7 @@
         },
         {
           "type": "frame",
-          "id": "6LvdUp",
+          "id": "vEwSx",
           "x": 0,
           "y": 0,
           "name": "S7e · History loading",
@@ -24506,7 +24414,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "ummUmt",
+              "id": "derRj",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -24518,7 +24426,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "49YnNo",
+                  "id": "rfM7q",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -24529,7 +24437,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "2jWFWg",
+                  "id": "oUIgp",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -24540,7 +24448,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "2rOKC6",
+                      "id": "FWpxf",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -24553,7 +24461,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Kv8IR0",
+                  "id": "k6h41L",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -24566,7 +24474,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "RSv1mL",
+                      "id": "jwomf",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -24576,7 +24484,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "4Ia1Tk",
+                      "id": "NZuLN",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -24586,7 +24494,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "KVSxcz",
+                      "id": "iX7sB",
                       "name": "Skeleton — summary",
                       "width": 400,
                       "height": 72,
@@ -24595,7 +24503,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "pkfC6F",
+                      "id": "smypd",
                       "name": "Skeleton — row 1",
                       "width": 400,
                       "height": 96,
@@ -24604,7 +24512,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "BBUlsc",
+                      "id": "FFUm8",
                       "name": "Skeleton — row 2",
                       "width": 400,
                       "height": 96,
@@ -24615,7 +24523,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "9f8RVk",
+                  "id": "QVySl",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -24625,7 +24533,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Ih2LA8",
+                  "id": "b0O5c",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -24637,7 +24545,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "0LGZwd",
+                      "id": "DkRSX",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -24648,7 +24556,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "jXjm0t",
+                          "id": "hTks3",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -24657,7 +24565,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "jws2Hx",
+                          "id": "Phi2B",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24669,7 +24577,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "XbNlPt",
+                      "id": "b8N6S",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -24680,7 +24588,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "fxhDRP",
+                          "id": "C7MtA9",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -24689,7 +24597,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "B7HYlM",
+                          "id": "BHPgq",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24701,7 +24609,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "2X5uUv",
+                      "id": "mFNp2",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -24712,7 +24620,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "8gcCLF",
+                          "id": "chNp4",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -24721,7 +24629,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "DhwnrF",
+                          "id": "rmYCQ",
                           "name": "Tab label — History",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24733,7 +24641,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "pJt9MB",
+                      "id": "EgJ6v",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -24744,7 +24652,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "7DN3ms",
+                          "id": "mNC0l",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -24753,7 +24661,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "NR8d3V",
+                          "id": "vAUvw",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24771,7 +24679,7 @@
         },
         {
           "type": "frame",
-          "id": "3t2NBL",
+          "id": "c1ySgl",
           "x": 0,
           "y": 0,
           "name": "S7f · History error",
@@ -24782,7 +24690,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "aQ4UZD",
+              "id": "Tbhn2",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -24794,7 +24702,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "yzl2BZ",
+                  "id": "s01qJc",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -24805,7 +24713,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Yysni8",
+                  "id": "BotT6",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -24816,7 +24724,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "jxUZBG",
+                      "id": "UUi7F",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -24829,7 +24737,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "NOWwPW",
+                  "id": "N3tRh",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -24842,7 +24750,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "4PKrhT",
+                      "id": "VDzDm",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -24852,7 +24760,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "yHN3jT",
+                      "id": "mRd9b",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -24862,7 +24770,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "YoHzXz",
+                      "id": "zqYh3",
                       "name": "Error block",
                       "width": 400,
                       "stroke": "#F5C2C7",
@@ -24876,7 +24784,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "3kAvZT",
+                          "id": "FuS8x",
                           "name": "Error icon",
                           "width": 40,
                           "height": 40,
@@ -24887,7 +24795,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "K3Jo1i",
+                          "id": "bcpof",
                           "name": "Error title",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24897,7 +24805,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "O8fXMl",
+                          "id": "GgYod",
                           "name": "Error body",
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
@@ -24909,7 +24817,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "bO7Tjf",
+                      "id": "g2Jsm8",
                       "name": "Primary action — Retry",
                       "width": 400,
                       "height": 48,
@@ -24920,7 +24828,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "GyHZSK",
+                          "id": "t287v",
                           "name": "Button label — Retry",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -24934,7 +24842,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ukTuot",
+                  "id": "YQe5R",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -24944,7 +24852,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "rPEQgt",
+                  "id": "gGPvr",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -24956,7 +24864,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "8Cs1wQ",
+                      "id": "i63ig",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -24967,7 +24875,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "AAu6vy",
+                          "id": "B1uyOb",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -24976,7 +24884,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "XDKhOZ",
+                          "id": "S5yBSr",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -24988,7 +24896,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "XCxx0M",
+                      "id": "rXojQ",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -24999,7 +24907,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "wFtFuV",
+                          "id": "HLmIc",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -25008,7 +24916,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "AAAYaU",
+                          "id": "y9gr7W",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25020,7 +24928,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "8Ik2ef",
+                      "id": "l4tSO",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -25031,7 +24939,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "2luxrc",
+                          "id": "MMiud",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -25040,7 +24948,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "qUPHfG",
+                          "id": "KS2NY",
                           "name": "Tab label — History",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -25052,7 +24960,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "hqdmZB",
+                      "id": "Gg0mD",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -25063,7 +24971,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "egerzS",
+                          "id": "asVDX",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -25072,7 +24980,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "gwHLf9",
+                          "id": "BRFb3",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25090,7 +24998,7 @@
         },
         {
           "type": "frame",
-          "id": "Rq9ry1",
+          "id": "bT7E5",
           "x": 0,
           "y": 0,
           "name": "S7g · History offline",
@@ -25101,7 +25009,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "5ZGs7t",
+              "id": "sRzH9",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -25113,7 +25021,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "Ox44RE",
+                  "id": "xWPKU",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -25124,7 +25032,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "l9CzRH",
+                  "id": "J4mkI3",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -25135,7 +25043,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "mMuhTX",
+                      "id": "jHuWU",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -25148,7 +25056,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "j77Bqc",
+                  "id": "N3CMP2",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -25161,7 +25069,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "ooE2j7",
+                      "id": "q8XUIg",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -25171,7 +25079,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "r0kgAG",
+                      "id": "INJKK",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -25181,7 +25089,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "5Ala3H",
+                      "id": "erPz2",
                       "name": "Banner — offline",
                       "width": 400,
                       "height": 40,
@@ -25195,7 +25103,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "3r7NPj",
+                          "id": "C9dPJF",
                           "name": "Banner body",
                           "fill": "#3C3C43",
                           "fontFamily": "Inter",
@@ -25207,7 +25115,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "6GVuu1",
+                      "id": "y5GQmZ",
                       "name": "Note — offline",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -25219,7 +25127,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "zcV6MI",
+                  "id": "j21ZIY",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -25229,7 +25137,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "8IObbr",
+                  "id": "FSKyd",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -25241,7 +25149,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "b4YDai",
+                      "id": "rZseZ",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -25252,7 +25160,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "8yYpyW",
+                          "id": "tiTN6",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -25261,7 +25169,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "ycTiHc",
+                          "id": "nlUCW",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25273,7 +25181,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ETlXGq",
+                      "id": "r0QEPu",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -25284,7 +25192,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "cBILEW",
+                          "id": "SRpeX",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -25293,7 +25201,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "e00RRh",
+                          "id": "smlxl",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25305,7 +25213,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "GJZZSs",
+                      "id": "xzwCZ",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -25316,7 +25224,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "AqSYSX",
+                          "id": "pQjVB",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -25325,7 +25233,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "e574WW",
+                          "id": "sOBmB",
                           "name": "Tab label — History",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -25337,7 +25245,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "GotuCl",
+                      "id": "IRX25",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -25348,7 +25256,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "qnVzPj",
+                          "id": "FnvZH",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -25357,7 +25265,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "eNKiVl",
+                          "id": "y6Mp0a",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25375,7 +25283,7 @@
         },
         {
           "type": "frame",
-          "id": "27k9Uz",
+          "id": "oYUZq",
           "x": 0,
           "y": 0,
           "name": "S8b · Settings loading",
@@ -25386,7 +25294,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "Ecc5Tt",
+              "id": "w8000w",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -25398,7 +25306,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "d7sPxw",
+                  "id": "gG1li",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -25409,7 +25317,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "2M1D0a",
+                  "id": "yYnEz",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -25420,7 +25328,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "9deso2",
+                      "id": "B0o6r8",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -25433,7 +25341,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "xVSFZI",
+                  "id": "OuIfl",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -25446,7 +25354,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "Z1Xsv0",
+                      "id": "QfWaH",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -25456,7 +25364,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "fR289m",
+                      "id": "bd4lm",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -25466,7 +25374,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "uhbXUW",
+                      "id": "k9oZz",
                       "name": "Skeleton — summary",
                       "width": 400,
                       "height": 72,
@@ -25475,7 +25383,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "MXpi6D",
+                      "id": "zPPkZ",
                       "name": "Skeleton — row 1",
                       "width": 400,
                       "height": 96,
@@ -25486,7 +25394,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "8Omu12",
+                  "id": "FkcUH",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -25496,7 +25404,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "A5UMls",
+                  "id": "vGPWu",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -25508,7 +25416,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "jSN4vX",
+                      "id": "wxi3P",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -25519,7 +25427,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "HilcEC",
+                          "id": "CdPJo",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -25528,7 +25436,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "2I6AfV",
+                          "id": "Cfgbl",
                           "name": "Tab label — Today",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25540,7 +25448,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "tbM2pO",
+                      "id": "qsWE9",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -25551,7 +25459,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "QS0IFr",
+                          "id": "qCOuj",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -25560,7 +25468,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "24AqLe",
+                          "id": "TFMub",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25572,7 +25480,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "FYknOS",
+                      "id": "LY67O",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -25583,7 +25491,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "5a9Yvk",
+                          "id": "XNk6w",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -25592,7 +25500,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "aJcQwe",
+                          "id": "R7NNE",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25604,7 +25512,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "IpbrgX",
+                      "id": "LjFWK",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -25615,7 +25523,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "KsVsuV",
+                          "id": "ZESOo",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -25624,7 +25532,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "YCezw2",
+                          "id": "BYg6Z",
                           "name": "Tab label — Settings",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -25642,7 +25550,7 @@
         },
         {
           "type": "frame",
-          "id": "0815Ja",
+          "id": "W7JX6V",
           "x": 0,
           "y": 0,
           "name": "S4c · Report delivery sending",
@@ -25653,7 +25561,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "yi7xQc",
+              "id": "k7L6D4",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -25665,7 +25573,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "ydm2Hf",
+                  "id": "WdaAB",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -25676,7 +25584,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "ldEhRH",
+                  "id": "gFbez",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -25687,7 +25595,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "cKC8Rg",
+                      "id": "OkxbF",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -25700,7 +25608,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "w3syXI",
+                  "id": "BGARb",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -25713,7 +25621,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "MZJVrc",
+                      "id": "C9jxF",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -25723,7 +25631,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "iS4IFf",
+                      "id": "UPL0v",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -25733,7 +25641,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "rjuSD2",
+                      "id": "XDzMj",
                       "name": "Skeleton — summary",
                       "width": 400,
                       "height": 72,
@@ -25744,7 +25652,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "0XiWfY",
+                  "id": "uZ0km",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -25754,7 +25662,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "7bWtQQ",
+                  "id": "KnOAQ",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -25764,7 +25672,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "wCH6UC",
+                      "id": "S1YtCR",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -25774,7 +25682,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "boAtfV",
+                      "id": "lkjFE",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -25786,7 +25694,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "eAgJYx",
+                  "id": "i4wHo",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -25796,7 +25704,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "R3obSX",
+                  "id": "GBTON",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -25808,7 +25716,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "w3gyxB",
+                      "id": "SB1Vo",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -25819,7 +25727,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "onj0O5",
+                          "id": "L8lW4y",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -25828,7 +25736,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "axNQWF",
+                          "id": "nQytL",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -25840,7 +25748,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ausATs",
+                      "id": "B0Wul0",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -25851,7 +25759,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "q4W7Oq",
+                          "id": "V4ibA",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -25860,7 +25768,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "SBJrBf",
+                          "id": "jHC6k",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25872,7 +25780,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "zZ7qgj",
+                      "id": "AYRff",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -25883,7 +25791,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "mquur5",
+                          "id": "sqMkx",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -25892,7 +25800,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "jrqebY",
+                          "id": "C3AGnb",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25904,7 +25812,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ubUWzj",
+                      "id": "d3sQcD",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -25915,7 +25823,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "9f6zMn",
+                          "id": "hPct6",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -25924,7 +25832,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "3P6q0V",
+                          "id": "N3NsFv",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -25942,7 +25850,7 @@
         },
         {
           "type": "frame",
-          "id": "z7tv3h",
+          "id": "BxvbW",
           "x": 0,
           "y": 0,
           "name": "S4d · Report delivery offline",
@@ -25953,7 +25861,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "xfRslX",
+              "id": "m02rl",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -25965,7 +25873,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "TRkhnX",
+                  "id": "i8ccr",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -25976,7 +25884,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "EdLXbF",
+                  "id": "bMxVS",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -25987,7 +25895,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "XJfKzZ",
+                      "id": "wRRLp",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -26000,7 +25908,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "6HhFH9",
+                  "id": "Ru4N7",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -26013,7 +25921,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "2xq95m",
+                      "id": "yRRtD",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26023,7 +25931,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "DTuWx9",
+                      "id": "Dm6UW",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -26033,7 +25941,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "1Z4zpq",
+                      "id": "srA1Z",
                       "name": "Banner — offline",
                       "width": 400,
                       "height": 40,
@@ -26047,7 +25955,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "RcebrP",
+                          "id": "c61Lk",
                           "name": "Banner body",
                           "fill": "#3C3C43",
                           "fontFamily": "Inter",
@@ -26059,7 +25967,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "RHEXrE",
+                      "id": "Hmmn4",
                       "name": "Note — offline",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -26071,7 +25979,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "Jo4JPu",
+                  "id": "Gcy3Z",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -26081,7 +25989,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "BcIJjB",
+                  "id": "EuIaz",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -26091,7 +25999,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "CUu7cT",
+                      "id": "OBHAb",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26101,7 +26009,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "mB1Hxi",
+                      "id": "psjLz",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26113,7 +26021,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "QR2Y9s",
+                  "id": "Dc6TF",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -26123,7 +26031,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "NTgE2A",
+                  "id": "stGJ6",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -26135,7 +26043,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "bxWibE",
+                      "id": "K4o5kB",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -26146,7 +26054,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "8LoD5U",
+                          "id": "oaLZ5",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -26155,7 +26063,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "MjfKLC",
+                          "id": "VtcLr",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -26167,7 +26075,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ieMijA",
+                      "id": "XjsPv",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -26178,7 +26086,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "EidYVi",
+                          "id": "jAGpx",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -26187,7 +26095,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "op590K",
+                          "id": "Thx7G",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26199,7 +26107,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "xsz4zJ",
+                      "id": "XcrnR",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -26210,7 +26118,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "oUc8tb",
+                          "id": "fxYl9",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -26219,7 +26127,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "vtBIGH",
+                          "id": "QxPr1",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26231,7 +26139,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "FQM5oW",
+                      "id": "n1aiGC",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -26242,7 +26150,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "ZRXSEI",
+                          "id": "TCwQr",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -26251,7 +26159,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "AE1Oa9",
+                          "id": "D9d7wv",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26269,7 +26177,7 @@
         },
         {
           "type": "frame",
-          "id": "Ll04nz",
+          "id": "fMwKB",
           "x": 0,
           "y": 0,
           "name": "S6b · End-of-day report sending",
@@ -26280,7 +26188,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "qG4CxR",
+              "id": "FFYGn",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -26292,7 +26200,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "1kvWC1",
+                  "id": "gyjVI",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -26303,7 +26211,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "avNxGh",
+                  "id": "ycEbr",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -26314,7 +26222,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "WMYGiJ",
+                      "id": "W32iK4",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -26327,7 +26235,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "uoHUkg",
+                  "id": "gwWRC",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -26340,7 +26248,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "xe6Nev",
+                      "id": "Qg0Yf",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26350,7 +26258,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "VqlaVl",
+                      "id": "f0VYMw",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -26360,7 +26268,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "h8Nxno",
+                      "id": "J2XMa",
                       "name": "Skeleton — summary",
                       "width": 400,
                       "height": 72,
@@ -26371,7 +26279,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "w9ogoZ",
+                  "id": "A0PBd",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -26381,7 +26289,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "g4jfew",
+                  "id": "oqwmO",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -26391,7 +26299,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "VrPpbf",
+                      "id": "e6U4FD",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26401,7 +26309,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "PB43SR",
+                      "id": "j09vK",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26413,7 +26321,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "oO3JUc",
+                  "id": "SHyNv",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -26423,7 +26331,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Aso0ho",
+                  "id": "Dxokc",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -26435,7 +26343,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "ZtUdvS",
+                      "id": "Ab6fZ",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -26446,7 +26354,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "YQKuea",
+                          "id": "NuXLu",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -26455,7 +26363,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "gfwVwq",
+                          "id": "H2pKO",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -26467,7 +26375,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "XYLrpd",
+                      "id": "eudXj",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -26478,7 +26386,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "gjaCEv",
+                          "id": "MkyR5",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -26487,7 +26395,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "J2gyy2",
+                          "id": "B41AZ",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26499,7 +26407,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "0cy6wQ",
+                      "id": "bNhTM",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -26510,7 +26418,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "xmpKNu",
+                          "id": "rYgZ1",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -26519,7 +26427,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "pjBMHZ",
+                          "id": "JJgN8",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26531,7 +26439,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "8T1DDk",
+                      "id": "OrpOo",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -26542,7 +26450,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "1Ap4dB",
+                          "id": "qdcbP",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -26551,7 +26459,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "p5TLaJ",
+                          "id": "T5oNjr",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26569,7 +26477,7 @@
         },
         {
           "type": "frame",
-          "id": "JlOyb7",
+          "id": "G7BYDk",
           "x": 0,
           "y": 0,
           "name": "S6c · End-of-day report delivery failed",
@@ -26580,7 +26488,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "bgbsQl",
+              "id": "rGZfP",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -26592,7 +26500,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "0aJc0k",
+                  "id": "E4ci4W",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -26603,7 +26511,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "IGZyna",
+                  "id": "FtmgI",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -26614,7 +26522,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "Mwz8bD",
+                      "id": "R9Miw8",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -26627,7 +26535,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "HfjLAL",
+                  "id": "nFu0Y",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -26640,7 +26548,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "5dlNvb",
+                      "id": "Z2asq",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26650,7 +26558,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "Q4g63e",
+                      "id": "o1Cn8",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -26660,7 +26568,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "NddckH",
+                      "id": "BE5kD",
                       "name": "Error block",
                       "width": 400,
                       "stroke": "#F5C2C7",
@@ -26674,7 +26582,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "7XtFgd",
+                          "id": "t6R83",
                           "name": "Error icon",
                           "width": 40,
                           "height": 40,
@@ -26685,7 +26593,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "3tmuzH",
+                          "id": "X0ugUa",
                           "name": "Error title",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -26695,7 +26603,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "xUUKtJ",
+                          "id": "yCNSJ",
                           "name": "Error body",
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
@@ -26707,7 +26615,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Gawpaa",
+                      "id": "tlPl8",
                       "name": "Primary action — Send now",
                       "width": 400,
                       "height": 48,
@@ -26718,7 +26626,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "VXRI7E",
+                          "id": "Y5fNP5",
                           "name": "Button label — Send now",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -26732,7 +26640,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "zL6Pp8",
+                  "id": "L6Z9f",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -26742,7 +26650,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Yy2Moi",
+                  "id": "tOacZ",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -26752,7 +26660,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "dvqQcL",
+                      "id": "ERAf5",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26762,7 +26670,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "wCL9Bk",
+                      "id": "wsuvJ",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -26774,7 +26682,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "3IsvWR",
+                  "id": "Iau8K",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -26784,7 +26692,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "8BAjPd",
+                  "id": "Nx12N",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -26796,7 +26704,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "ninkst",
+                      "id": "IEdZj",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -26807,7 +26715,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "DP1n4E",
+                          "id": "lRV1v",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -26816,7 +26724,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "rsv6mF",
+                          "id": "J8mEgN",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -26828,7 +26736,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "SJRv26",
+                      "id": "MPoHz",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -26839,7 +26747,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "6vyjxI",
+                          "id": "OQmto",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -26848,7 +26756,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "RHHoqB",
+                          "id": "JG3uX",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26860,7 +26768,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "GyPrOY",
+                      "id": "ad3fw",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -26871,7 +26779,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "0AJt8i",
+                          "id": "Xb3X4",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -26880,7 +26788,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "oJ5SVX",
+                          "id": "NohAb",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26892,7 +26800,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "VNP3zZ",
+                      "id": "JvB6E",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -26903,7 +26811,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "d6R62H",
+                          "id": "zPEgr",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -26912,7 +26820,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "ry2ybI",
+                          "id": "G4pZ1o",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -26930,7 +26838,7 @@
         },
         {
           "type": "frame",
-          "id": "gNM4Jy",
+          "id": "GTAvL",
           "x": 0,
           "y": 0,
           "name": "S6d · End-of-day report offline",
@@ -26941,7 +26849,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "yJiaKu",
+              "id": "uWyaW",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -26953,7 +26861,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "2rjWOI",
+                  "id": "L0wWMY",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -26964,7 +26872,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "2iymCR",
+                  "id": "xVosX",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -26975,7 +26883,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "vSzFbl",
+                      "id": "lm6KI",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -26988,7 +26896,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "4BiFnz",
+                  "id": "x2FMj8",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -27001,7 +26909,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "aF7pCN",
+                      "id": "o4SoyE",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27011,7 +26919,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "IfVPUl",
+                      "id": "uZpvz",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -27021,7 +26929,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "DytcXs",
+                      "id": "QPIBQ",
                       "name": "Banner — offline",
                       "width": 400,
                       "height": 40,
@@ -27035,7 +26943,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "XOqxZG",
+                          "id": "DEdZQ",
                           "name": "Banner body",
                           "fill": "#3C3C43",
                           "fontFamily": "Inter",
@@ -27047,7 +26955,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "1YYRx4",
+                      "id": "fTQbf",
                       "name": "Note — offline",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -27059,7 +26967,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "pG38Ab",
+                  "id": "C4ySgt",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -27069,7 +26977,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "DOA0Zc",
+                  "id": "VwpRv",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -27079,7 +26987,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "nWW7D6",
+                      "id": "XoE2y",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27089,7 +26997,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "I9uQx4",
+                      "id": "wFMVV",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27101,7 +27009,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "TQllr2",
+                  "id": "j7JI5a",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -27111,7 +27019,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Q9hf1p",
+                  "id": "OCHhY",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -27123,7 +27031,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "vYR2V0",
+                      "id": "CMXiE",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -27134,7 +27042,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "M9rgon",
+                          "id": "shEmy",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -27143,7 +27051,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "8HMytr",
+                          "id": "O7nWIT",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -27155,7 +27063,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "GtA0ct",
+                      "id": "yC6hc",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -27166,7 +27074,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "tDteuf",
+                          "id": "y9XyI",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -27175,7 +27083,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "Q5xnyr",
+                          "id": "OFu6R",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27187,7 +27095,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "0aeX3R",
+                      "id": "d416y",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -27198,7 +27106,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "iFvC44",
+                          "id": "XUffn",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -27207,7 +27115,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "UmQnUH",
+                          "id": "XcnCl",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27219,7 +27127,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "RIrz1e",
+                      "id": "IigWU",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -27230,7 +27138,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "WvbOiJ",
+                          "id": "l591HX",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -27239,7 +27147,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "JTb69b",
+                          "id": "F1nSE",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27257,7 +27165,7 @@
         },
         {
           "type": "frame",
-          "id": "V7dK8G",
+          "id": "jTgSu",
           "x": 0,
           "y": 0,
           "name": "S9e · Investigator error",
@@ -27268,7 +27176,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "U5sCbs",
+              "id": "XCsvN",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -27280,7 +27188,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "8wVfup",
+                  "id": "Q7Yntq",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -27291,7 +27199,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "nuIwYy",
+                  "id": "Te0vg",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -27302,7 +27210,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "y9AVlb",
+                      "id": "eS0ZV",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -27315,7 +27223,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "ownXO0",
+                  "id": "Q7ddLj",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -27328,7 +27236,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "ziB2eE",
+                      "id": "C3C1QE",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27338,7 +27246,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "TUJVA0",
+                      "id": "drX7G",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -27348,7 +27256,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "8g6SUA",
+                      "id": "pDN6K",
                       "name": "Error block",
                       "width": 400,
                       "stroke": "#F5C2C7",
@@ -27362,7 +27270,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "zHXsld",
+                          "id": "t48lXl",
                           "name": "Error icon",
                           "width": 40,
                           "height": 40,
@@ -27373,7 +27281,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "zxRibs",
+                          "id": "y4PfSe",
                           "name": "Error title",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -27383,7 +27291,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "GKrBPU",
+                          "id": "xCS58",
                           "name": "Error body",
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
@@ -27395,7 +27303,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "NfYt2C",
+                      "id": "C7ENxN",
                       "name": "Primary action — Retry",
                       "width": 400,
                       "height": 48,
@@ -27406,7 +27314,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "txPU5M",
+                          "id": "ySgeI",
                           "name": "Button label — Retry",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -27420,7 +27328,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "2YmvFy",
+                  "id": "QDeGz",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -27430,7 +27338,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "MDpEeZ",
+                  "id": "ByCS1",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -27440,7 +27348,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "NZxLr0",
+                      "id": "TeWLj",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27450,7 +27358,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "qcOu1U",
+                      "id": "nYmvB",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27462,7 +27370,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ALuNPy",
+                  "id": "D0PdD",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -27472,7 +27380,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "2nSScg",
+                  "id": "xGv9c",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -27484,7 +27392,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "gxw6vf",
+                      "id": "RqSLj",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -27495,7 +27403,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "xc2TLR",
+                          "id": "xfqIf",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -27504,7 +27412,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "kYsKNe",
+                          "id": "Mh9L3",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -27516,7 +27424,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "ngBQav",
+                      "id": "t5Fpv",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -27527,7 +27435,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "pW9fKK",
+                          "id": "u0YEG",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -27536,7 +27444,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "LrqqmB",
+                          "id": "icj0I",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27548,7 +27456,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Al4Fwf",
+                      "id": "jQpPu",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -27559,7 +27467,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "IqbHna",
+                          "id": "n2JvVz",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -27568,7 +27476,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "eyxYaF",
+                          "id": "nFiz8",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27580,7 +27488,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "4hICqQ",
+                      "id": "b3ZLfZ",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -27591,7 +27499,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "EyApcN",
+                          "id": "j0DUg",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -27600,7 +27508,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "gW1EYy",
+                          "id": "h2D2Vk",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27618,7 +27526,7 @@
         },
         {
           "type": "frame",
-          "id": "wRDFOO",
+          "id": "Ua8xF",
           "x": 0,
           "y": 0,
           "name": "S9f · Finding detail loading",
@@ -27629,7 +27537,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "0QkZ6P",
+              "id": "wUXsI",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -27641,7 +27549,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "GrtfBJ",
+                  "id": "R8oChv",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -27652,7 +27560,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "1mCu0A",
+                  "id": "wU9rR",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -27663,7 +27571,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "NBF7x6",
+                      "id": "PTiOB",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -27676,7 +27584,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "mOprF7",
+                  "id": "R6pCj",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -27689,7 +27597,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "y7g5k0",
+                      "id": "xj68C",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27699,7 +27607,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "hc1O0K",
+                      "id": "ojW9B",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -27709,7 +27617,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "iT9wuT",
+                      "id": "YPsBk",
                       "name": "Skeleton — evidence",
                       "width": 400,
                       "height": 76,
@@ -27718,7 +27626,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "0ly7eV",
+                      "id": "g38DBW",
                       "name": "Skeleton — baseline",
                       "width": 400,
                       "height": 76,
@@ -27729,7 +27637,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "QAoMvH",
+                  "id": "cvhkt",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -27739,7 +27647,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "C83lZq",
+                  "id": "XZKGt",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -27749,7 +27657,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "F3dcP1",
+                      "id": "t1Ckh",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27759,7 +27667,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "SwzSZi",
+                      "id": "S60b6x",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -27771,7 +27679,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "ftuYAx",
+                  "id": "Z1EuRQ",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -27781,7 +27689,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "Kfhzv2",
+                  "id": "O9GLLr",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -27793,7 +27701,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "bQMiYP",
+                      "id": "Vzo74",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -27804,7 +27712,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "gISkUg",
+                          "id": "zlVGz",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -27813,7 +27721,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "n8Wpss",
+                          "id": "FXArn",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -27825,7 +27733,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Hd7abl",
+                      "id": "k2SNXY",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -27836,7 +27744,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "kxX3TI",
+                          "id": "xcK98",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -27845,7 +27753,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "4onPYt",
+                          "id": "SeDcp",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27857,7 +27765,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "lLjeMz",
+                      "id": "lp7Hj",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -27868,7 +27776,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "MzVzvo",
+                          "id": "ewU0l",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -27877,7 +27785,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "Yk8HHl",
+                          "id": "Oupxq",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27889,7 +27797,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "Qmxcoc",
+                      "id": "duYnY",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -27900,7 +27808,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "qIfFOC",
+                          "id": "ZeqQJ",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -27909,7 +27817,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "Bbo63L",
+                          "id": "YK9Y1",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -27927,7 +27835,7 @@
         },
         {
           "type": "frame",
-          "id": "nVPahH",
+          "id": "BuzwZ",
           "x": 0,
           "y": 0,
           "name": "S9g · Finding detail error",
@@ -27938,7 +27846,7 @@
           "children": [
             {
               "type": "frame",
-              "id": "E639mi",
+              "id": "ExAFP",
               "x": 0,
               "y": 0,
               "name": "Screen template · 440×956 · light",
@@ -27950,7 +27858,7 @@
               "children": [
                 {
                   "type": "frame",
-                  "id": "6vWaSi",
+                  "id": "XRyIY",
                   "x": 0,
                   "y": 0,
                   "name": "Status bar instance — light",
@@ -27961,7 +27869,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "wDlbZ0",
+                  "id": "K4WaaK",
                   "x": 0,
                   "y": 0,
                   "name": "Home indicator instance — light",
@@ -27972,7 +27880,7 @@
                   "children": [
                     {
                       "type": "rectangle",
-                      "id": "c7R7ai",
+                      "id": "FXGcW",
                       "x": 0,
                       "y": 0,
                       "name": "Home indicator bar — light",
@@ -27985,7 +27893,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "cK3t0J",
+                  "id": "A43E4I",
                   "x": 0,
                   "y": 0,
                   "name": "Content",
@@ -27998,7 +27906,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "PAQFED",
+                      "id": "d4hBhy",
                       "name": "Title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -28008,7 +27916,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "A46kHo",
+                      "id": "k888X",
                       "name": "Subtitle",
                       "fill": "#6B6B70",
                       "fontFamily": "Inter",
@@ -28018,7 +27926,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "uXEiLy",
+                      "id": "RHPm8",
                       "name": "Error block",
                       "width": 400,
                       "stroke": "#F5C2C7",
@@ -28032,7 +27940,7 @@
                       "children": [
                         {
                           "type": "frame",
-                          "id": "RW9c9Y",
+                          "id": "J48nmO",
                           "name": "Error icon",
                           "width": 40,
                           "height": 40,
@@ -28043,7 +27951,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "I4AETN",
+                          "id": "BSOkD",
                           "name": "Error title",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -28053,7 +27961,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "6DodLA",
+                          "id": "yKgg3",
                           "name": "Error body",
                           "fill": "#6B6B70",
                           "fontFamily": "Inter",
@@ -28065,7 +27973,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "eM2Qug",
+                      "id": "SLH3v",
                       "name": "Primary action — Retry",
                       "width": 400,
                       "height": 48,
@@ -28076,7 +27984,7 @@
                       "children": [
                         {
                           "type": "text",
-                          "id": "kX1S1U",
+                          "id": "TPeTF",
                           "name": "Button label — Retry",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -28090,7 +27998,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "2pGSZM",
+                  "id": "ZLE4b",
                   "x": 0,
                   "y": 0,
                   "name": "Nav rule",
@@ -28100,7 +28008,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "vF1tlu",
+                  "id": "bfyar",
                   "x": 0,
                   "y": 0,
                   "name": "Nav bar",
@@ -28110,7 +28018,7 @@
                   "children": [
                     {
                       "type": "text",
-                      "id": "jaNirj",
+                      "id": "r9Ycr",
                       "name": "Nav back",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -28120,7 +28028,7 @@
                     },
                     {
                       "type": "text",
-                      "id": "mp0mfK",
+                      "id": "Uwj1T",
                       "name": "Nav title",
                       "fill": "#1C1C1E",
                       "fontFamily": "Inter",
@@ -28132,7 +28040,7 @@
                 },
                 {
                   "type": "rectangle",
-                  "id": "e2tWkg",
+                  "id": "jnXvG",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar rule",
@@ -28142,7 +28050,7 @@
                 },
                 {
                   "type": "frame",
-                  "id": "1wyymY",
+                  "id": "DV8uj",
                   "x": 0,
                   "y": 0,
                   "name": "Tab bar — app",
@@ -28154,7 +28062,7 @@
                   "children": [
                     {
                       "type": "frame",
-                      "id": "30NZDd",
+                      "id": "j9tmYU",
                       "name": "Tab — Today",
                       "width": 64,
                       "height": 40,
@@ -28165,7 +28073,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "sPdo0S",
+                          "id": "ogHXt",
                           "name": "Tab icon — Today",
                           "width": 22,
                           "height": 22,
@@ -28174,7 +28082,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "U3tgny",
+                          "id": "TYEbU",
                           "name": "Tab label — Today",
                           "fill": "#1C1C1E",
                           "fontFamily": "Inter",
@@ -28186,7 +28094,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "97ZsNK",
+                      "id": "nf0ZV",
                       "name": "Tab — Catalog",
                       "width": 64,
                       "height": 40,
@@ -28197,7 +28105,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "5Zcxik",
+                          "id": "fQ6fc",
                           "name": "Tab icon — Catalog",
                           "width": 22,
                           "height": 22,
@@ -28206,7 +28114,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "kRL4qC",
+                          "id": "F508NQ",
                           "name": "Tab label — Catalog",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -28218,7 +28126,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "4hRHN1",
+                      "id": "Rwo5Z",
                       "name": "Tab — History",
                       "width": 64,
                       "height": 40,
@@ -28229,7 +28137,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "lH2SCi",
+                          "id": "Q7CoP",
                           "name": "Tab icon — History",
                           "width": 22,
                           "height": 22,
@@ -28238,7 +28146,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "vhDIss",
+                          "id": "nDkA4",
                           "name": "Tab label — History",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
@@ -28250,7 +28158,7 @@
                     },
                     {
                       "type": "frame",
-                      "id": "v3mp2f",
+                      "id": "fYMY1",
                       "name": "Tab — Settings",
                       "width": 64,
                       "height": 40,
@@ -28261,7 +28169,7 @@
                       "children": [
                         {
                           "type": "rectangle",
-                          "id": "jyRmlJ",
+                          "id": "yl93i",
                           "name": "Tab icon — Settings",
                           "width": 22,
                           "height": 22,
@@ -28270,7 +28178,7 @@
                         },
                         {
                           "type": "text",
-                          "id": "t7dzFA",
+                          "id": "Uv7UD",
                           "name": "Tab label — Settings",
                           "fill": "#8E8E93",
                           "fontFamily": "Inter",
