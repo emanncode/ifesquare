@@ -12,7 +12,7 @@
           "x": 200,
           "y": 48,
           "name": "Page header — all references",
-          "width": 1600,
+          "width": 2400,
           "layout": "vertical",
           "gap": 8,
           "children": [
@@ -32,12 +32,12 @@
               "type": "text",
               "id": "DkTvh",
               "name": "Board note",
-              "width": 1400,
+              "width": 2400,
               "fill": "#5B5F66",
               "fontFamily": "Inter",
               "fontSize": 14,
               "fontWeight": "normal",
-              "content": "All reference sections for IfeSquare combined on one page, separated by section. Read top to bottom. This page is reference evidence only — no component, motion, or visual decision is approved by it.",
+              "content": "All reference sections for IfeSquare combined on one page, arranged left to right in columns. Read the landing reference columns first (Monzo, Revolut, Cash App, then Wise, Chime, PayPal, Klarna, Coinbase, Shopify), then the existing evidence boards. This page is reference evidence only — no component, motion, or visual decision is approved by it.",
               "textGrowth": "fixed-width"
             }
           ]
@@ -545,8 +545,8 @@
         {
           "type": "frame",
           "id": "H9QRi",
-          "x": 2800,
-          "y": 220,
+          "x": 200,
+          "y": 1871,
           "name": "Reference column — Cash App — P2P, banking, Bitcoin, stocks",
           "width": 1240,
           "layout": "vertical",
@@ -794,9 +794,1221 @@
         },
         {
           "type": "frame",
-          "id": "K4q2XL",
-          "x": 4100,
+          "id": "NwTaN",
+          "x": 1500,
+          "y": 1871,
+          "name": "Reference column — Wise — money without borders",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "bzikS",
+              "name": "Column heading — Wise",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "Wise — money without borders",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "r4BMZ",
+              "name": "Column source — Wise",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/wise · iOS mobile app · 780+ screens · 170+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "TudSm",
+              "name": "Screenshots — Wise",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "cGQ07",
+                  "name": "Shot — Wise — p7-wise-160-countries.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bsV6Y",
+                      "name": "Capture — Wise — p7-wise-160-countries.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-wise-160-countries.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "z5FUpO",
+                      "name": "Caption — Wise — p7-wise-160-countries.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “160 countries. 40 currencies. One account.” jars illustration + Check our rates + Get started",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "DKUji",
+                  "name": "Shot — Wise — p7-wise-disappoint-thieves.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gGaEV",
+                      "name": "Capture — Wise — p7-wise-disappoint-thieves.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-wise-disappoint-thieves.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "TYuti",
+                      "name": "Caption — Wise — p7-wise-disappoint-thieves.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “Disappoint thieves” lock illustration + Get started",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "pykuL",
+                  "name": "Shot — Wise — p7-wise-one-account.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pvLwf",
+                      "name": "Capture — Wise — p7-wise-one-account.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-wise-one-account.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "ynKcj",
+                      "name": "Caption — Wise — p7-wise-one-account.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “One account for all the money in the world” + Log in / Register / Sign in with Apple",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "cH6PO",
+              "name": "Evidence label — Wise",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "FY1Ns",
+              "name": "Observation — Wise — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — three white landing cards with a thin progress bar at top, centered 3D illustration, heavy uppercase statement, and one light-green pill action; the last card stacks Log in / Register pills with Sign in with Apple.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "xmEov",
+              "name": "Observation — Wise — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: one sentence-sized claim per card with a single high-contrast green CTA; the top progress bar signals a short set; Log in / Register stay visible on the landing.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "jr0zn",
+              "name": "Observation — Wise — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: a promise split across three carousel taps; decorative 3D objects unrelated to a shop ledger; multi-currency claims are Wise-specific.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "X0m3j",
+              "name": "Observation — Wise — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: keep the one-statement + one-CTA hierarchy and pill button proportions, but land in one screen with Create account primary and Sign in secondary; swap illustrative objects for a real closed-day ledger specimen.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "w38R4",
+              "name": "Observation — Wise — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: take the one-statement + one-CTA hierarchy; reject illustrated-object hero and multi-card carousel for S0.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "y5OGgW",
+          "x": 2740,
           "y": 220,
+          "name": "Reference column — Chime — fee-free banking app",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "xZchv",
+              "name": "Column heading — Chime",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "Chime — fee-free banking app",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "ZSM5i",
+              "name": "Column source — Chime",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/chime · iOS mobile app · 500+ screens · 160+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "jd2vA",
+              "name": "Screenshots — Chime",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wx0h4",
+                  "name": "Shot — Chime — p7-chime-welcome.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "s2POwy",
+                      "name": "Capture — Chime — p7-chime-welcome.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-chime-welcome.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "YyT9M",
+                      "name": "Caption — Chime — p7-chime-welcome.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Welcome landing — product preview with balance cards + “Welcome to fee-free banking and more” + Sign up / Log in",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GDE36",
+                  "name": "Shot — Chime — p7-chime-pay-anyone.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FTXTN",
+                      "name": "Capture — Chime — p7-chime-pay-anyone.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-chime-pay-anyone.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "gBHHn",
+                      "name": "Caption — Chime — p7-chime-pay-anyone.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Carousel card — “Pay (literally) anyone” with phone preview, dots, Sign up / Log in",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Oi4qp",
+              "name": "Evidence label — Chime",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "QcgIp",
+              "name": "Observation — Chime — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — welcome screen: green brand surface, product preview with balance cards and notification, headline “Welcome to fee-free banking and more”, benefit line, Sign up primary + Log in secondary, then small-print disclosures. Second screen: carousel card with notification + phone preview, dots, Sign up / Log in.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "ahK5J",
+              "name": "Observation — Chime — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: a product preview carries the hero; the primary/secondary action stack is unmistakable; brand colour is used as the surface.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Pqk7t",
+              "name": "Observation — Chime — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: long benefit and disclosure copy in small type; full-saturation brand field; multi-card carousel; fee/APY claims are Chime-specific.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Cr0br",
+              "name": "Observation — Chime — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: show real product output as the hero (closed-day summary or stock card) with one short line and a stacked Create account / Sign in pair; drop disclosures and the carousel.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "cmIqh",
+              "name": "Observation — Chime — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: take product-preview hero + stacked actions; reject dense disclosure copy and carousel.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "sDTPb",
+          "x": 3980,
+          "y": 220,
+          "name": "Reference column — PayPal — pay, send, earn",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "Zwfk1",
+              "name": "Column heading — PayPal",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "PayPal — pay, send, earn",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "pDTbu",
+              "name": "Column source — PayPal",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/paypal · iOS mobile app · 640+ screens · 190+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "v6Y2EK",
+              "name": "Screenshots — PayPal",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EyJdE",
+                  "name": "Shot — PayPal — p7-paypal-pay.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ex1tm",
+                      "name": "Capture — PayPal — p7-paypal-pay.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-paypal-pay.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "vaICu",
+                      "name": "Caption — PayPal — p7-paypal-pay.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — full-bleed photo, oversized “Pay”, supporting line, dots, Get Started pill",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aKn1x",
+                  "name": "Shot — PayPal — p7-paypal-send.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T4tx0",
+                      "name": "Capture — PayPal — p7-paypal-send.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-paypal-send.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "WCNfr",
+                      "name": "Caption — PayPal — p7-paypal-send.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “Send” on friends photo + Get Started",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UyrdY",
+                  "name": "Shot — PayPal — p7-paypal-earn.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "VKGO9",
+                      "name": "Capture — PayPal — p7-paypal-earn.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-paypal-earn.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "RYkzP",
+                      "name": "Caption — PayPal — p7-paypal-earn.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “Earn” on product photo + Get Started",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ypncA",
+              "name": "Evidence label — PayPal",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "g9DzZ0",
+              "name": "Observation — PayPal — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — full-bleed photography with wordmark at top, one oversized white verb (Pay / Send / Earn), one short supporting line, pagination dots, and a white Get Started pill anchored at the bottom; no returning-user action on these screens.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "RIAz7",
+              "name": "Observation — PayPal — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: the oversized single verb is a real type moment; the CTA keeps the same bottom position; dots tell the user there is more.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "B8Z8l",
+              "name": "Observation — PayPal — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: lifestyle stock photography unrelated to a small-shop ledger; a single CTA gives returning owners no path; white text over arbitrary photos risks contrast.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "pOjdV",
+              "name": "Observation — PayPal — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: take the oversized type scale and bottom-anchored primary CTA, skip the photos, and pair the primary with a quiet Sign in route.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "XrECb",
+              "name": "Observation — PayPal — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: partly — take type scale and CTA anchor; reject photography and the one-CTA dead end.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LobQ8",
+          "x": 2740,
+          "y": 1871,
+          "name": "Reference column — Klarna — payments and shopping",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "IZt5d",
+              "name": "Column heading — Klarna",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "Klarna — payments and shopping",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "V362y",
+              "name": "Column source — Klarna",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/klarna · iOS mobile app · 540+ screens · 130+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "lDyH4",
+              "name": "Screenshots — Klarna",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FE8ub",
+                  "name": "Shot — Klarna — p7-klarna-splash.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ex8uN",
+                      "name": "Capture — Klarna — p7-klarna-splash.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-klarna-splash.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "dB0Lv",
+                      "name": "Caption — Klarna — p7-klarna-splash.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Splash — centered pink Klarna wordmark on near-black screen",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JfMdX",
+                  "name": "Shot — Klarna — p7-klarna-smarter-secure.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lpl3q",
+                      "name": "Capture — Klarna — p7-klarna-smarter-secure.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-klarna-smarter-secure.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "z7orau",
+                      "name": "Caption — Klarna — p7-klarna-smarter-secure.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — “A smarter and more secure experience”, three icon trust rows, consent checkbox + Continue",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "bJgDG",
+              "name": "Evidence label — Klarna",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "sVZEB",
+              "name": "Observation — Klarna — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — near-black splash with only the centered pink Klarna wordmark; next screen is white with a US selector, centered heading, three icon trust rows, a consent checkbox and a black Continue pill.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "gLsCy",
+              "name": "Observation — Klarna — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: calm centered brand moment with nothing competing; centered headline; one primary action.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "Mlygq",
+              "name": "Observation — Klarna — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: trust checklist and consent checkbox are a legal gate, not a value proposition; pink-on-dark brand expression; no product evidence.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "mQjCz",
+              "name": "Observation — Klarna — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: keep the calm centered brand moment and single primary action; replace the checklist with one product-truth line and place Create account + Sign in beneath it; no consent gate on landing.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "R78CFu",
+              "name": "Observation — Klarna — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: take centered brand moment + single primary; reject trust checklist and consent gate.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "b1lKj",
+          "x": 4131,
+          "y": 1794,
+          "name": "Reference column — Coinbase — crypto trading app",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "y57q6v",
+              "name": "Column heading — Coinbase",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "Coinbase — crypto trading app",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "WfcH7",
+              "name": "Column source — Coinbase",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/coinbase · iOS mobile app · 470+ screens · 120+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "kvj6U",
+              "name": "Screenshots — Coinbase",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "XwEa8",
+                  "name": "Shot — Coinbase — p7-coinbase-trusted-account.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pp8g4",
+                      "name": "Capture — Coinbase — p7-coinbase-trusted-account.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-coinbase-trusted-account.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "HVt7D",
+                      "name": "Caption — Coinbase — p7-coinbase-trusted-account.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Landing — dot-matrix icon, “The trusted account for you and your agents”, Create account / Sign in, social sign-in",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Qm1ov",
+                  "name": "Shot — Coinbase — p7-coinbase-trade-assets.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jUzgd",
+                      "name": "Capture — Coinbase — p7-coinbase-trade-assets.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-coinbase-trade-assets.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "uRpNN",
+                      "name": "Caption — Coinbase — p7-coinbase-trade-assets.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Value slide — “Trade millions of crypto assets” with the same two-action stack",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "epWlW",
+              "name": "Evidence label — Coinbase",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "OHQLV",
+              "name": "Observation — Coinbase — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — deep blue landing with one centered pixel-matrix icon, a two-line headline, pill Create account (primary) + Sign in (secondary), OR divider, Google/Apple sign-in, fine print and pagination dots.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "hbKeB",
+              "name": "Observation — Coinbase — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: a single focal figure; the same primary/secondary action stack repeats on every value slide; clear hierarchy.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "hH6iO",
+              "name": "Observation — Coinbase — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: deep blue brand field; crypto and agent claims; third-party social auth only if the S1 contract includes it; legal fine print.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "fpKfH",
+              "name": "Observation — Coinbase — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: one focal figure + short centered line + stacked Create account / Sign in on a light surface, with only the auth methods approved in S1.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "GRmyZ",
+              "name": "Observation — Coinbase — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: take the two-action hierarchy and one-figure hero; reject the dark palette, fine print and unapproved social auth.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "e5mkp",
+          "x": 8000,
+          "y": 1871,
+          "name": "Reference column — Shopify — small-business commerce platform",
+          "width": 1240,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 48,
+          "children": [
+            {
+              "type": "text",
+              "id": "XBPF2",
+              "name": "Column heading — Shopify",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700",
+              "content": "Shopify — small-business commerce platform",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "VBZE1",
+              "name": "Column source — Shopify",
+              "width": 1144,
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Pixlpin — https://pixlpin.com/apps/shopify · iOS mobile app · 460+ screens · 110+ flows · accessed 2026-12-28 via curl of public page",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "r267Q",
+              "name": "Screenshots — Shopify",
+              "width": 1144,
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ao8tY",
+                  "name": "Shot — Shopify — p7-shopify-set-up-fast.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Y7J7M",
+                      "name": "Capture — Shopify — p7-shopify-set-up-fast.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-shopify-set-up-fast.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "X7UlBg",
+                      "name": "Caption — Shopify — p7-shopify-set-up-fast.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Splash/landing — near-black screen, small centered bag mark, “Set up fast. Sell sooner.”, white Continue pill",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "TtF1O",
+                  "name": "Shot — Shopify — p7-shopify-first-sale.png",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "QlQQ1",
+                      "name": "Capture — Shopify — p7-shopify-first-sale.png",
+                      "width": 360,
+                      "height": 809,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "references/p7-shopify-first-sale.png",
+                        "mode": "cover"
+                      },
+                      "clip": true
+                    },
+                    {
+                      "type": "text",
+                      "id": "XNbgF",
+                      "name": "Caption — Shopify — p7-shopify-first-sale.png",
+                      "width": 360,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "content": "Onboarding card — phone illustration, “Next stop? Your first sale.”, three short steps, Get started / Log in",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "n2rKg",
+              "name": "Evidence label — Shopify",
+              "width": 1144,
+              "fill": "#FB7A7A",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "content": "STILLS ONLY — Pixlpin Videos tab not played; motion evidence NOT captured.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "oGwTm",
+              "name": "Observation — Shopify — 1",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Observed — near-black splash with a small centered bag logo, the two-line outcome headline “Set up fast. Sell sooner.” and a white Continue pill; white card: phone illustration, “Next stop? Your first sale.”, three one-line steps and Get started primary + Log in secondary.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "pT6fY",
+              "name": "Observation — Shopify — 2",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What works: outcome-led four-word headline; a three-step list explains the mechanism in one line each; clean Get started / Log in pair; closest audience match (small merchants).",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "zgAzw",
+              "name": "Observation — Shopify — 3",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "What does not fit: dark splash; generic phone illustration; later sign-up screens hand off to web accounts.shopify.com, which is not a mobile landing.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "ZhlRy",
+              "name": "Observation — Shopify — 4",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Adaptation: take the outcome headline + three-step path (open stock → record receipts → close day, email summary) and the Get started / Log in pair on one light surface, using a real ledger specimen instead of an illustration.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "V2fo3",
+              "name": "Observation — Shopify — 5",
+              "width": 1144,
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal",
+              "content": "Verdict: take the outcome headline and three-step path; reject the dark splash and web sign-up screens.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "K4q2XL",
+          "x": 9300,
+          "y": 1871,
           "name": "Reference column — Existing references + motion gap note",
           "width": 1240,
           "layout": "vertical",
@@ -844,7 +2056,7 @@
         {
           "type": "frame",
           "id": "N9VQp",
-          "x": 5500,
+          "x": 13200,
           "y": 220,
           "name": "Section 2 — Reference library",
           "width": 4272,
@@ -3511,7 +4723,7 @@
         {
           "type": "frame",
           "id": "BDp9A",
-          "x": 9932,
+          "x": 17632,
           "y": 220,
           "name": "Section 3 — Foundations evidence",
           "width": 3488,
@@ -4175,7 +5387,7 @@
         {
           "type": "frame",
           "id": "T1qKPh",
-          "x": 13580,
+          "x": 21280,
           "y": 220,
           "name": "Section 4 — Leading set",
           "width": 1080,
@@ -6211,7 +7423,7 @@
         {
           "type": "frame",
           "id": "l820vK",
-          "x": 14820,
+          "x": 22520,
           "y": 220,
           "name": "Section 5 — Component sweep",
           "width": 1080,
