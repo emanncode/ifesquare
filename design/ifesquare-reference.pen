@@ -13844,6 +13844,488 @@
               ]
             }
           ]
+        },
+        {
+          "type": "frame",
+          "id": "lcLI5",
+          "x": 20600,
+          "y": -69,
+          "name": "Section 7 — S0 welcome hero references — 2026-12-29",
+          "width": 3816,
+          "layout": "vertical",
+          "gap": 24,
+          "children": [
+            {
+              "type": "text",
+              "id": "QhQhV",
+              "name": "Section 7 heading",
+              "width": "fill_container",
+              "fill": "#16181D",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "lineHeight": 1.2857142857142858,
+              "content": "Section 7 — S0 welcome hero references — 2026-12-29 · evidence only, no direction approved",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "text",
+              "id": "WJSp3",
+              "name": "Section 7 note",
+              "width": "fill_container",
+              "fill": "#5B5F66",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 1.4285714285714286,
+              "content": "Opened and inspected 2026-12-29. Source: Pixlpin public app pages (LG captures from the public page JSON-LD, converted WebP to PNG). Purpose: find real references for the S0 welcome slides after the fabricated ledger-preview hi-fi hero cards were rejected. Rules applied: Emanncode personal book — visual.use-real-product-output-as-proof, screens.give-each-onboarding-slide-one-truth-and-action, visual.extract-mechanisms-never-copy-screens; Daniel design rules — Never invent product screens, References first, A new screen needs a signature moment, When a design exists, the app is that design, measured. Reference evidence only; no direction, component, screen or motion is approved.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "eWI36",
+              "name": "S0 welcome hero reference columns",
+              "width": "fill_container",
+              "gap": 48,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z0g6fM",
+                  "name": "Reference column — Starling — real app dashboard as welcome hero",
+                  "width": 1240,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "T3LbxU",
+                      "name": "Column heading — Starling — real app dashboard as welcome hero",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 26,
+                      "fontWeight": "700",
+                      "content": "Starling — real app dashboard as welcome hero",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hqPUT",
+                      "name": "Column source — Starling — real app dashboard as welcome hero",
+                      "width": 1144,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Pixlpin — https://pixlpin.com/apps/starling · iOS mobile app, Welcome & Get Started (Onboarding flow) · LG capture 1179×2650 px incl. gallery footer · extracted from public page JSON-LD · accessed 2026-12-29.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "npIId",
+                      "name": "Screenshots — Starling — real app dashboard as welcome hero",
+                      "width": 1144,
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "J5Zce",
+                          "name": "Shot — Starling — real app dashboard as welcome hero — p8-starling-welcome-app-mockup.png",
+                          "width": 360,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "RImX3",
+                              "name": "Capture — Starling — real app dashboard as welcome hero — p8-starling-welcome-app-mockup.png",
+                              "width": 360,
+                              "height": 809,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "references/p8-starling-welcome-app-mockup.png",
+                                "mode": "cover"
+                              },
+                              "clip": true
+                            },
+                            {
+                              "type": "text",
+                              "id": "wkaeD",
+                              "name": "Caption — Starling — real app dashboard as welcome hero — p8-starling-welcome-app-mockup.png",
+                              "width": 360,
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400",
+                              "content": "Welcome screen — phone mockup containing the real Starling dashboard (balance, spending summary, transaction list); large STARLING wordmark above; single Get started pill.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "hp4Dq",
+                      "name": "Evidence label — Starling — real app dashboard as welcome hero",
+                      "width": 1144,
+                      "fill": "#FB7A7A",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "STILLS ONLY — single still from the Pixlpin public page; source metadata listed a video clip but it was not played; motion and transition evidence NOT captured.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "r414go",
+                      "name": "Observation — Starling — real app dashboard as welcome hero — 1",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Observed — off-white canvas; real Starling home dashboard sits inside a phone-frame mockup as the only hero (Personal selector, £1,234.56 balance, spent-today figures, Today/Yesterday transaction rows with merchant tiles, bottom tab bar); the app wordmark “STARLING” is set large above the mockup; one mint Get started pill sits at the bottom with no second action.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LAms8",
+                      "name": "Observation — Starling — real app dashboard as welcome hero — 2",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "What works — the shipped product screen itself is the proof; the transaction list and balance are real app UI, not an invented preview card; one bottom primary action; generous whitespace separates wordmark, mockup and action.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ESvSl",
+                      "name": "Observation — Starling — real app dashboard as welcome hero — 3",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "What does not fit — the large brand wordmark conflicts with screens.no-app-name-inside-app-screens (owner removed the IfeSquare wordmark from S0); the hero sits inside a device frame with its own status bar; Starling’s white canvas and mint accent are not IfeSquare’s approved surface #F8F8F6 or action #665DEF; no progress indicator here (IfeSquare already uses the Wise-style top dash).",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "XoN9O",
+                      "name": "Observation — Starling — real app dashboard as welcome hero — 4",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Adaptation — only valid when the real IfeSquare screens exist (Today’s ledger open, Day closed summary, Offline ledger pending): reuse the actual designed screen or crop as the hero focal subject; never redraw or fabricate a ledger card; keep no wordmark and one primary action per slide.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PCh3S",
+                      "name": "Observation — Starling — real app dashboard as welcome hero — 5",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Verdict — strongest reference for the real-app-output-as-hero mechanism. Usable only after the real in-app screens are designed through the normal screen stage; do not copy the wordmark, mint accent or device-frame chrome.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "A83cc9",
+                  "name": "Reference column — MacroFactor — onboarding hero showing a real dashboard",
+                  "width": 1240,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "J17HQ2",
+                      "name": "Column heading — MacroFactor — onboarding hero showing a real dashboard",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 26,
+                      "fontWeight": "700",
+                      "content": "MacroFactor — onboarding hero showing a real dashboard",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "cgk8W",
+                      "name": "Column source — MacroFactor — onboarding hero showing a real dashboard",
+                      "width": 1144,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Pixlpin — https://pixlpin.com/apps/macrofactor · iOS mobile app, Welcome & Get Started / Feature Info onboarding carousel · LG capture 1179×2650 px incl. gallery footer · via Pixlpin MCP search result and public media URL · accessed 2026-12-29.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IWwLg",
+                      "name": "Screenshots — MacroFactor — onboarding hero showing a real dashboard",
+                      "width": 1144,
+                      "gap": 32,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "zvnET",
+                          "name": "Shot — MacroFactor — onboarding hero showing a real dashboard — p8-macrofactor-feature-showcase.png",
+                          "width": 360,
+                          "layout": "vertical",
+                          "gap": 10,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mWQke",
+                              "name": "Capture — MacroFactor — onboarding hero showing a real dashboard — p8-macrofactor-feature-showcase.png",
+                              "width": 360,
+                              "height": 809,
+                              "fill": {
+                                "type": "image",
+                                "enabled": true,
+                                "url": "references/p8-macrofactor-feature-showcase.png",
+                                "mode": "cover"
+                              },
+                              "clip": true
+                            },
+                            {
+                              "type": "text",
+                              "id": "K8XUR",
+                              "name": "Caption — MacroFactor — onboarding hero showing a real dashboard — p8-macrofactor-feature-showcase.png",
+                              "width": 360,
+                              "fill": "#5B5F66",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "400",
+                              "content": "Onboarding feature showcase — phone mockup containing the real weekly nutrition dashboard; round previous/next arrows beside the phone; black Continue pill above a supporting line.",
+                              "textGrowth": "fixed-width"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dCrzx",
+                      "name": "Evidence label — MacroFactor — onboarding hero showing a real dashboard",
+                      "width": 1144,
+                      "fill": "#FB7A7A",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "STILLS ONLY — single still from the Pixlpin public page; source metadata listed a video clip but it was not played; motion and transition evidence NOT captured.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "hynnW",
+                      "name": "Observation — MacroFactor — onboarding hero showing a real dashboard — 1",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Observed — light canvas; headline “TRACK MACRO & MICRONUTRIENTS” above a phone mockup showing a real dashboard (weekly nutrition bars, Consumed/Remaining segmented control, insights cards, search); round carousel arrows sit beside the phone mockup, while the three dots under Consumed/Remaining are inside the shown dashboard; one black Continue pill sits at the bottom with a supporting line.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Hjicx",
+                      "name": "Observation — MacroFactor — onboarding hero showing a real dashboard — 2",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "What works — short job-naming headline; a real shipped dashboard is framed as the hero inside a phone mockup; one primary Continue action; carousel navigation sits outside the mockup.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xNVrd",
+                      "name": "Observation — MacroFactor — onboarding hero showing a real dashboard — 3",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "What does not fit — black filled Continue button, carousel arrows beside the mockup and dense tiny in-phone text; health/macro domain does not transfer; IfeSquare already chose the Wise-style top progress dash, not in-phone or carousel dots; our welcome slides use the approved pill button and one action, no carousel arrows.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ptIRL",
+                      "name": "Observation — MacroFactor — onboarding hero showing a real dashboard — 4",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Adaptation — same condition as Starling: the hero must be an actual designed IfeSquare screen, framed honestly only after that screen exists. Take only the mechanism (headline + real screen preview + one action), keep our surface, accent, type scale and top dash.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aXzMY",
+                      "name": "Observation — MacroFactor — onboarding hero showing a real dashboard — 5",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Verdict — second independent shipped example of the real-screen-in-phone mockup mechanism; confirms the pattern is real, but its style and carousel arrows do not transfer.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "g2MwD",
+                  "name": "Reference column — S0 direction synthesis 2026-12-29",
+                  "width": 1240,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "padding": 48,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Xe2BP",
+                      "name": "Column heading — S0 direction synthesis",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 26,
+                      "fontWeight": "700",
+                      "content": "S0 welcome — what the references support (2026-12-29)",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "AVQeF",
+                      "name": "Column source — S0 direction synthesis",
+                      "width": 1144,
+                      "fill": "#5B5F66",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Synthesis of existing reference columns (Corvo, Wise, Cash App, Chime, PayPal, Shopify) plus the new Starling and MacroFactor captures. Reference evidence only — no direction, component, screen or motion is approved.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ANKb7",
+                      "name": "Warning label — S0 direction synthesis",
+                      "width": 1144,
+                      "fill": "#FB7A7A",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600",
+                      "content": "NO DIRECTION APPROVED — nothing here enters ifesquare-components.pen or ifesquare-screens.pen.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "gWnrM",
+                      "name": "Synthesis — 1",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Finding 1 — Real-app-output welcome is a shipped pattern: Starling and Chime put an actual dashboard UI in the hero; Cash App floats real product cards; MacroFactor frames a real dashboard inside a phone. None invents a ledger-preview card to prove the product; each shows real output or a real product object.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vhYmc",
+                      "name": "Synthesis — 2",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Finding 2 — IfeSquare has no real designed app screen yet: ifesquare-screens.pen is empty and the S0 wireframe previews are low-fidelity structure only. A hero-card direction cannot be drawn honestly now; it would need real in-app screens (Today’s ledger open, Day closed summary, Offline ledger with pending state) built through contract → wireframe → component sweep → assembly first, then reused as actual output in S0.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SxVcY",
+                      "name": "Synthesis — 3",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Option A — Real app output as hero (Starling + Chime + MacroFactor mechanism): keep the Corvo welcome anatomy and Wise top dash, but pause S0 hi-fi until the real in-app screens exist; then the hero is the actual designed screen or crop. Most faithful to the owner’s condition; longest route because real screens must be designed first.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JvSen",
+                      "name": "Synthesis — 4",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Option B — No hero card; typographic welcome (Shopify dark “Set up fast. Sell sooner.” + PayPal single-action rhythm adapted to approved light foundations): one short truth headline and supporting line per slide, no UI mockup and no fabricated card, top progress dash and one pill action. Needs a reference-led focal idea (e.g. one owned type moment) and proof it does not read as plain rows; fastest honest direction change if the owner drops the card.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "uyahJ",
+                      "name": "Synthesis — 5",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Option C — Photo/object-led welcome (PayPal full-bleed photography; Cash App keychain object): would need real owned photography or product objects with provenance. No such IfeSquare asset exists; not recommended unless the owner supplies real photos.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oVE3e",
+                      "name": "Synthesis — 6",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Open gaps — motion/transition evidence remains uncaptured (stills only; Pixlpin public pages listed video metadata but clips were not played or inspected); no reference shows IfeSquare’s offline pending state; Pixlpin has no Square, SumUp or Loyverse app page, so POS-specific daily-ledger heroes are absent from this pass.",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PsdHv",
+                      "name": "Synthesis — 7",
+                      "width": 1144,
+                      "fill": "#16181D",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "400",
+                      "content": "Recommendation — pause S0 hi-fi and let the owner choose Option A (design real in-app screens first, then reuse them as the hero) or Option B (drop the hero card; reference-led typographic welcome). No component, screen or motion approval recorded.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
